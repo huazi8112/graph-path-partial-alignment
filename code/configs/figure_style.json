@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-10-23",
+  "default_profile": "nature_main",
+  "sources": [
+    "https://research-figure-guide.nature.com/figures/preparing-figures-our-specifications/",
+    "https://research-figure-guide.nature.com/figures/building-and-exporting-figure-panels/"
+  ],
+  "profiles": {
+    "nature_main": {
+      "single_width_mm": 89,
+      "double_width_mm": 183,
+      "max_height_mm": 170,
+      "font_family": "Arial",
+      "min_font_pt": 5,
+      "max_font_pt": 7,
+      "body_font_pt": 6.5,
+      "tick_font_pt": 6,
+      "panel_font_pt": 8,
+      "line_width_pt": 0.6,
+      "preview_dpi": 450,
+      "submission_note": "Main figure: editable vector PDF preferred; PNG is a preview."
+    },
+    "nature_extended_data": {
+      "single_width_mm": 89,
+      "double_width_mm": 180,
+      "max_height_mm": 240,
+      "font_family": "Arial",
+      "min_font_pt": 5,
+      "max_font_pt": 7,
+      "body_font_pt": 6.5,
+      "tick_font_pt": 6,
+      "panel_font_pt": 8,
+      "line_width_pt": 0.6,
+      "preview_dpi": 300,
+      "submission_note": "Archive exports are not an Extended Data submission package; verify JPEG/TIFF/EPS rules."
+    }
+  },
+  "method_colors": {
+    "independent_geometry": "#56B4E9",
+    "profile": "#E69F00",
+    "evidence": "#D55E00",
+    "expression": "#0072B2",
+    "gw": "#E69F00",
+    "fgw": "#009E73",
+    "affine_profile": "#CC79A7",
+    "orientation": "#D55E00",
+    "none": "#000000",
+    "directed": "#0072B2",
+    "symmetric": "#E69F00",
+    "shuffled": "#D55E00",
+    "neighborhood": "#009E73",
+    "signature": "#CC79A7",
+    "fgw_25": "#56B4E9",
+    "fgw_50": "#E69F00",
+    "fgw_75": "#009E73",
+    "one_step": "#999999",
+    "hard_precision": "#000000",
+    "soft_precision": "#D55E00"
+  },
+  "seed_styles": {
+    "11": {"color": "#0072B2", "marker": "o"},
+    "23": {"color": "#E69F00", "marker": "s"},
+    "37": {"color": "#009E73", "marker": "^"},
+    "51": {"color": "#CC79A7", "marker": "D"},
+    "71": {"color": "#D55E00", "marker": "v"}
+  }
+}

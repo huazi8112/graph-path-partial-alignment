@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "scope": "Generate reader tables from completed scientific stage outputs, without manuscript inputs or refitting.",
+  "tables": [
+    {
+      "number": 1,
+      "submission_filename": "table_d01.csv",
+      "title": "Mean point-pair F1 by technical condition",
+      "columns": [
+        "Method",
+        "Fixed H (n=32)",
+        "Fixed N (n=32)",
+        "Exposed H (n=20)",
+        "Exposed N (n=20)"
+      ],
+      "producer_tasks": [
+        "technical_baselines",
+        "technical_exposure",
+        "technical_native"
+      ],
+      "units_and_conventions": "H: exact hard optimum; N: decoded numerical output. Display: three decimals, round half up at ties."
+    },
+    {
+      "number": 2,
+      "submission_filename": "table_d02.csv",
+      "title": "Paired point-pair and support recovery contrasts on the same technical endpoints",
+      "columns": [
+        "Design",
+        "Method minus comparator",
+        "Mean Delta pair",
+        "Mean Delta support",
+        "Both higher",
+        "Pair only higher"
+      ],
+      "producer_tasks": [
+        "technical_baselines",
+        "technical_exposure",
+        "technical_native"
+      ],
+      "units_and_conventions": "Pair and support F1 contrasts on the same fixed endpoints."
+    },
+    {
+      "number": 3,
+      "submission_filename": "table_d03.csv",
+      "title": "Objective preference and numerical recovery on fixed and exposed technical panels",
+      "columns": [
+        "Paired technical readout",
+        "Fixed (32)",
+        "Exposed (20)"
+      ],
+      "producer_tasks": [
+        "technical_baselines",
+        "technical_exposure"
+      ],
+      "units_and_conventions": "Strict objective comparisons use the recorded 1e-10 margin."
+    },
+    {
+      "number": 4,
+      "submission_filename": "table_d04.csv",
+      "title": "Solver attainment by initialization and geometric objective",
+      "columns": [
+        "Panels",
+        "Objective",
+        "Fits",
+        "Product",
+        "Three starts",
+        "Lower loss"
+      ],
+      "producer_tasks": [
+        "audit_solver_records"
+      ],
+      "units_and_conventions": "Attainment uses the original fixed and exposed panel cohorts and three stored starts."
+    },
+    {
+      "number": 5,
+      "submission_filename": "table_d05.csv",
+      "title": "Endpoint scale on measured DLPFC geometry",
+      "columns": [
+        "Donor",
+        "Section",
+        "Endpoints",
+        "Longer source pairs",
+        "Identity mass P/S",
+        "Identity mass S/S",
+        "Identity mass E/E",
+        "Witness"
+      ],
+      "producer_tasks": [
+        "endpoint_scale"
+      ],
+      "units_and_conventions": "Unordered finite endpoint pairs; identity mass is a transported-mass fraction."
+    },
+    {
+      "number": 6,
+      "submission_filename": "table_d06.csv",
+      "title": "All 768-endpoint results",
+      "columns": [
+        "Section",
+        "Configuration",
+        "I (%)",
+        "e_T",
+        "e_S",
+        "Seconds",
+        "MiB"
+      ],
+      "producer_tasks": [
+        "endpoint_baselines"
+      ],
+      "units_and_conventions": "Errors are native array pitches on common covered known identities. Seconds/MiB are original machine observations, including all starts."
+    },
+    {
+      "number": 7,
+      "submission_filename": "table_d07.csv",
+      "title": "Structural-reference coverage and common-set errors by mass and configuration",
+      "columns": [
+        "Mass",
+        "Configuration",
+        "Forward covered",
+        "Forward common mean",
+        "Bidirectional common mean",
+        "Common pairs"
+      ],
+      "producer_tasks": [
+        "merfish_sensitivity"
+      ],
+      "units_and_conventions": "Reference error is divided by the target-frame diagonal. Common pairs are intersected across methods."
+    },
+    {
+      "number": 8,
+      "submission_filename": "table_d08.csv",
+      "title": "DLPFC regional readouts",
+      "columns": [
+        "Donor",
+        "Direction",
+        "Exposed",
+        "Same layer P/P:S/S",
+        "Difference",
+        "Coverage P/P:S/S"
+      ],
+      "producer_tasks": [
+        "dlpfc_paths"
+      ],
+      "units_and_conventions": "Same-layer and coverage values are percentages; differences are percentage points."
+    },
+    {
+      "number": 9,
+      "submission_filename": "table_d09.csv",
+      "title": "DLPFC molecular readouts",
+      "columns": [
+        "Donor",
+        "Direction",
+        "Exposed",
+        "Covered",
+        "MAE P/P:S/S",
+        "All exposed",
+        "Common"
+      ],
+      "producer_tasks": [
+        "dlpfc_expression"
+      ],
+      "units_and_conventions": "Standardized expression MAE; differences are S/S minus P/P."
+    },
+    {
+      "number": 10,
+      "submission_filename": "table_d10.csv",
+      "title": "Objective-selected plan displacement at exposed queries",
+      "columns": [
+        "Donor",
+        "Query to receiver",
+        "Common / exposed",
+        "Mean",
+        "Median",
+        "Maximum"
+      ],
+      "producer_tasks": [
+        "dlpfc_displacement"
+      ],
+      "units_and_conventions": "Displacement is in native array pitches on jointly covered exposed queries."
+    },
+    {
+      "number": 11,
+      "submission_filename": "table_d11.csv",
+      "title": "Queries jointly covered across all stored starts and ties at any matched start",
+      "columns": [
+        "Donor",
+        "Query to receiver",
+        "Exposed",
+        "Common at all starts",
+        "Tied at any start"
+      ],
+      "producer_tasks": [
+        "dlpfc_displacement"
+      ],
+      "units_and_conventions": "Joint coverage across all matched starts; numerical zero-displacement tolerance 1e-10 pitch."
+    },
+    {
+      "number": 12,
+      "submission_filename": "table_d12.csv",
+      "title": "Baseline contrasts on all exposed endpoints",
+      "columns": [
+        "Plan selection and comparator",
+        "Transport MAE higher",
+        "Mean W>T",
+        "W/(W+O), range"
+      ],
+      "producer_tasks": [
+        "dlpfc_expression_decomposition"
+      ],
+      "units_and_conventions": "W: wrong-direction contribution; O: overshoot; T: toward-observation contribution."
+    },
+    {
+      "number": 13,
+      "submission_filename": "table_d13.csv",
+      "title": "Coverage contributions to reversals in the S/S-P/P MAE contrast",
+      "columns": [
+        "Donor and prediction direction",
+        "Start",
+        "Common / exposed",
+        "Overall",
+        "Both covered",
+        "One covered"
+      ],
+      "producer_tasks": [
+        "dlpfc_expression_decomposition"
+      ],
+      "units_and_conventions": "Contributions to all-exposed S/S minus P/P standardized MAE, including one-covered observations."
+    },
+    {
+      "number": 14,
+      "submission_filename": "table_d14.csv",
+      "title": "Longer finite paths in the external Xenium regions",
+      "columns": [
+        "Region",
+        "Nominal Rep1",
+        "Nominal Rep2",
+        "Inward Rep1",
+        "Inward Rep2",
+        "Structural pairs"
+      ],
+      "producer_tasks": [
+        "xenium_paths",
+        "xenium_controls"
+      ],
+      "units_and_conventions": "Counts among 18,336 fixed unordered endpoint pairs; structural-reference membership is separate."
+    },
+    {
+      "number": 15,
+      "submission_filename": "table_d15.csv",
+      "title": "Coarse bidirectional landmark errors (\u00b5m)",
+      "columns": [
+        "Panel",
+        "Direction",
+        "Coverage",
+        "Full",
+        "Restricted",
+        "Euclidean"
+      ],
+      "producer_tasks": [
+        "xenium_controls"
+      ],
+      "units_and_conventions": "Micrometers on the common covered coarse-interpolation reference set; component rows are conditional."
+    },
+    {
+      "number": 16,
+      "submission_filename": "table_d16.csv",
+      "title": "Displacement at each arm's objective-selected start on the common exposed endpoints",
+      "columns": [
+        "ROI",
+        "Forward common/exposed",
+        "Forward median",
+        "Forward max.",
+        "Reverse common/exposed",
+        "Reverse median",
+        "Reverse max."
+      ],
+      "producer_tasks": [
+        "xenium_displacement"
+      ],
+      "units_and_conventions": "Median and maximum displacement in target micrometers; each arm selects its own minimum-loss start."
+    },
+    {
+      "number": 17,
+      "submission_filename": "table_d17.csv",
+      "title": "Mean absolute error of nuclear area (\u00b5m\u00b2) at the start originally selected for each geometry",
+      "columns": [
+        "ROI",
+        "Query section",
+        "Common/exposed",
+        "Full",
+        "Nominal",
+        "Inset",
+        "Euclidean",
+        "Median"
+      ],
+      "producer_tasks": [
+        "xenium_features"
+      ],
+      "units_and_conventions": "Nuclear area MAE in square micrometers; median baseline uses the same common queries."
+    },
+    {
+      "number": 18,
+      "submission_filename": "table_d18.csv",
+      "title": "Mean absolute error of transcript density (transcripts per \u00b5m\u00b2) at the start originally selected for each geometry",
+      "columns": [
+        "ROI",
+        "Query section",
+        "Common/exposed",
+        "Full",
+        "Nominal",
+        "Inset",
+        "Euclidean",
+        "Median"
+      ],
+      "producer_tasks": [
+        "xenium_features"
+      ],
+      "units_and_conventions": "Transcript-density MAE in transcripts per square micrometer."
+    },
+    {
+      "number": 19,
+      "submission_filename": "table_d19.csv",
+      "title": "Complete sensitivity readouts at 150 atoms per side",
+      "columns": [
+        "Configuration",
+        "Mass",
+        "F/R",
+        "Common F",
+        "Common F/R",
+        "Rejection loss"
+      ],
+      "producer_tasks": [
+        "merfish_sensitivity"
+      ],
+      "units_and_conventions": "Target-diagonal-normalized reference errors; all 21 configurations at 150 atoms."
+    },
+    {
+      "number": 20,
+      "submission_filename": "table_d20.csv",
+      "title": "Complete sensitivity readouts at 300 atoms per side",
+      "columns": [
+        "Configuration",
+        "Mass",
+        "F/R",
+        "Common F",
+        "Common F/R",
+        "Rejection loss"
+      ],
+      "producer_tasks": [
+        "merfish_sensitivity"
+      ],
+      "units_and_conventions": "Target-diagonal-normalized reference errors; all 21 configurations at 300 atoms."
+    },
+    {
+      "number": 21,
+      "submission_filename": "table_d21.csv",
+      "title": "Complete sensitivity readouts at 600 atoms per side",
+      "columns": [
+        "Configuration",
+        "Mass",
+        "F/R",
+        "Common F",
+        "Common F/R",
+        "Rejection loss"
+      ],
+      "producer_tasks": [
+        "merfish_sensitivity"
+      ],
+      "units_and_conventions": "Target-diagonal-normalized reference errors; all 21 configurations at 600 atoms."
+    },
+    {
+      "number": 22,
+      "submission_filename": "table_d22.csv",
+      "title": "Complete case\u2013configuration results for the 48-case controlled benchmark",
+      "columns": [
+        "case",
+        "section",
+        "donor",
+        "family",
+        "mass",
+        "delta",
+        "replicate",
+        "method",
+        "status",
+        "exit_code",
+        "wall_seconds",
+        "identity_mass",
+        "support_mass",
+        "source_rejection_loss",
+        "target_rejection_loss",
+        "feasibility_residual",
+        "source_known_n",
+        "source_covered_known_n",
+        "target_known_n",
+        "target_covered_known_n",
+        "returned_geometric_loss",
+        "identity_reference_loss",
+        "objective_status",
+        "all_nine_source_common_n",
+        "all_nine_source_common_error",
+        "all_nine_target_common_n",
+        "all_nine_target_common_error",
+        "four_arms_source_common_n",
+        "four_arms_source_common_error",
+        "four_arms_target_common_n",
+        "four_arms_target_common_error"
+      ],
+      "producer_tasks": [
+        "controlled_noise"
+      ],
+      "units_and_conventions": "All 432 controlled result rows at stored precision; machine timings are retained as observations."
+    },
+    {
+      "number": 23,
+      "submission_filename": "table_d23.csv",
+      "title": "Complete geometric objective diagnoses for the controlled benchmark",
+      "columns": [
+        "case",
+        "method",
+        "classification"
+      ],
+      "producer_tasks": [
+        "controlled_noise"
+      ],
+      "units_and_conventions": "All 120 exact diagnoses, counting the shared geometry once at delta=0.1."
+    }
+  ]
+}

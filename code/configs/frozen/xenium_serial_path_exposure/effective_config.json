@@ -1,0 +1,18 @@
+{
+  "scope": "one breast-cancer block, two Xenium slices",
+  "input_sha256": {
+    "domain.json": "ef0797d209765ee6a868e298418cb14266f226a87232149a8a1c8e507053c4d9",
+    "Rep1_native.npz": "2722ed00a224038def5f52204389457d84cedd4b49a9e43289dff1fcb58122fb",
+    "Rep2_native.npz": "8cbe88ab04d61e39522337644837f210a43ee75e3d440ebbd6f8320d465af5c1"
+  },
+  "base_config_sha256": "b7e048c44fde3e77359509ebb5bf2904741ebe537c0d2b86971c0db7ce7be379",
+  "normalization": "native micrometers, path tolerance times ambient median",
+  "path_boundary_inset_native_um": 30.0,
+  "endpoints_per_side": 192,
+  "path_change_tolerance": 1e-09,
+  "nn": 5,
+  "seed": 61116,
+  "full_domain": "all observed original cells",
+  "restricted_domain": "externally published overlapping ROI candidate",
+  "landmarks_used": false
+}

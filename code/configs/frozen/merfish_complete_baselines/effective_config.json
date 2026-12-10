@@ -1,0 +1,71 @@
+{
+  "role": "One prospective300-atom complete-transport baseline development batch; not a new method or native default-pipeline reproduction",
+  "input_run": "runs/quality/merfish_expression_acquisition_001",
+  "frame_run": "runs/research/merfish_molecular_information_001",
+  "reference_run": "runs/research/merfish_image_registration_001",
+  "genes": 483,
+  "atoms": 300,
+  "atom_rule": "Coordinate-only deterministic farthest-point anchors: first nearest coordinate mean; exact ties coordinate lexicographic then original row. Later max nearest squared distance with same tie order. Voronoi ties lowest anchor index; final atom position is assigned-cell mean. All cells/counts retained",
+  "capacity": "a_i=cluster_cells_i/source_cells, b_j=cluster_cells_j/target_cells; separately normalized observed-cell empirical measures, not tissue area or true shared mass",
+  "tracks": {
+    "supplied_100": 1.0,
+    "supplied_075": 0.75
+  },
+  "mass_role": "Externally fixed diagnostic budgets; neither estimated mass nor Oracle. Same normalized fraction on both observed sampling measures need not equal true shared tissue fraction",
+  "effective_mass_rule": "min(nominal_mass,sum(a),sum(b)) only if nominal difference<=1e-12; otherwise fail",
+  "expression_cost": "SquaredHellinger 1-sqrt(P_source)@sqrt(P_target).T from all483 raw atom aggregate RNA compositions; no pseudocount, gene selection or tuning. AnyzeroRNAatom stops input preparation",
+  "spatial_cost": "Euclidean distances between assigned-cell means, divided by within-slice positive-pair-distance median independently",
+  "methods": [
+    "expression_ot",
+    "gw",
+    "partial_fgw_025",
+    "partial_fgw_050",
+    "partial_fgw_075",
+    "paste2_common"
+  ],
+  "alphas": {
+    "expression_ot": 0.0,
+    "gw": 1.0,
+    "partial_fgw_025": 0.25,
+    "partial_fgw_050": 0.5,
+    "partial_fgw_075": 0.75,
+    "paste2_common": 0.5
+  },
+  "objective": "(1-alpha)*<E,P>/m + alpha*sum_ijkl(Dx_ik-Dy_jl)^2 P_ij P_kl/m^2, P1<=a, P^T1<=b, sumP=m",
+  "native_scaling": "Native costs M=m*E, capacities a,b, totalmass m; native objective/m^2. PASTE2-common and FGW050 are the same mathematical objective under two implementations",
+  "starts": [
+    "product",
+    "expression_ot",
+    "geometry_positive",
+    "geometry_negative",
+    "random_ot"
+  ],
+  "geometry_start_maps": [
+    "affine_seed_064",
+    "affine_seed_103"
+  ],
+  "geometry_start_role": "Each parity's pre-existing lowest archived density-loss affine endpoint; only coordinate-derived initialization, not structure-reference selection",
+  "random_seed": 1112301,
+  "warm_start_inward_relative_slack": 1e-12,
+  "warm_start_policy": "Pass each original initial plan*(1-1e-12) to avoid exact floating capacity assertions; fixed numerical mass slack reported. All original feasible initial plans remain candidate incumbents. No old solver source or scientific tolerance changed",
+  "selection": "For each method/track retain all original initial plans and all returned plans; select minimum of that method's own frozen objective, record first fixed-order minimum within1e-12 and every tied record; never select by landmarks",
+  "failed_start_policy": "Preserve invalid native arrays/errors, exclude them from feasible-incumbent selection and continue other fixed starts. Original feasible initials remain; a method selecting only an initial with no valid native result is not certified optimization success",
+  "native_gw_boundary": "POT alpha1 can set dummy-dummy penalty0 and return incorrect partial mass in degenerate cases. Do not silently patch it; apply unchanged feasibility test and preserve failed starts",
+  "tie_atol": 1e-12,
+  "baseline_iteration_limit": 250,
+  "inner_emd_iteration_limit": 1000000,
+  "baseline_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-08,
+  "lp_duality_gap_tolerance": 1e-08,
+  "stationarity_tolerance": 1e-08,
+  "dummy_flow_tolerance": 1e-12,
+  "worker_timeout_seconds": 600,
+  "workers": 2,
+  "evaluation": "After all workers terminal and all available selected/native/initial plans hashed: read13 already-known original structural-reference coordinates from archived CSV. Nearestsourceatom conditionalrowbarycenter, zero/tiny rows abstain. Not point identity, continuous bijection, biological replication or true overlap estimation",
+  "row_mass_atol": 1e-12,
+  "abstention_loss": 1.0,
+  "evaluation_outputs": "All13 errors and rowmass/capacity, conditionalmapping dispersion, source/target nearestatom distances; coverage, coveredmean/median/max and all13mean withunitabstentionloss; evaluate all10 shared initials as well as selected complete plans",
+  "normalization": "Target oldnative-frame diagonal, same stored units as previous structural errors; no micrometer or nearestatom quantization-floor claim",
+  "truth_isolation": "No referencecoordinates/errors read until plans_frozen.json covers allterminal case status and savedplans/initials/input/source hashes; no originalpickle. Prior13references alreadyknown, so this is development only",
+  "stop_rule": "Exactly one300-atom two-budget batch. No600gate, alpha/mass/init sweeps, reruns after scoring, new algorithm module, or historical changes. Timeouts/numerical/high-gap outcomes retained; failed baselines do not themselves establish method novelty"
+}

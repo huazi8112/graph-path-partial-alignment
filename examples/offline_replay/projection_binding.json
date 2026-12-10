@@ -1,0 +1,775 @@
+{
+  "discarded_npz_members_by_name": {
+    "ambient_x.npy": 52,
+    "counts_x.npy": 52,
+    "counts_y.npy": 52,
+    "gene_ids.npy": 52,
+    "restricted_x.npy": 52,
+    "target.npy": 52,
+    "xy_x.npy": 52,
+    "xy_y.npy": 52
+  },
+  "frozen_input_files": 167,
+  "original_and_projected_npz_payload_bytes": [
+    1241066,
+    61090
+  ],
+  "projected_file_hashes": {
+    "bioinformatics_phase2_exposure_001/SHA256_manifest.txt": {
+      "frozen_sha256": "752d722d6ddf280055396afcba82a6ba37fe79df9dbc449e15499f91397c62e1",
+      "projected_sha256": "d1481377dbe12a43c0473116b89a1b947010a1049faf1553ed999998ede115d0"
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151509_x50.npz": {
+      "frozen_sha256": "8f2b518140c349f53d2a24f236fbe980ce526c26869504e425b3e164175cdff4",
+      "projected_sha256": "828417edb90bc88b1e2a4bd7ad81cda4c2b6f4f908484bfc5ccda85d31f72a93",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "8124fca034a1505c91b346bf3a12061c02b29ab32e9ba5d1fd7e646eb62418fa",
+        "euclidean_y.npy": "206c8cbbf1e207a5fd1b2e32e0b7dda7e7dcf503fb03d38e3a49fbd2d255866c",
+        "expression.npy": "00d3f3e1f21e4fc1ab550c5959ab882380add03c6785beffa8ada6b1004444de"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151509_x75.npz": {
+      "frozen_sha256": "9430be4d20348bc8719d5fc02adf11942935dea65c188d7bc01d917327a3d220",
+      "projected_sha256": "9389d6e1ca54b57a591b60af3505b3b8993e6a488bd784abdc47ad6ad7c19661",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "43c903f97e2b8f56fba1742595fe6660e449f2dacce4507a4b4a82d3584b7157",
+        "euclidean_y.npy": "d123825ddf2bdefd16cb2cfb84b891dd97617819a9a02de06b7d77ee9d188ed2",
+        "expression.npy": "7cc7f3f784c2788b1bd550f1cb0a984257fe9110af09004c6b714a86a6867984"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151509_y75.npz": {
+      "frozen_sha256": "d157095f3e7287c1cbda9b9ee4e1d009457ad0a07af9cb404878088562cab859",
+      "projected_sha256": "281363554ab33407b94c2514d27dfc021812fb3b8da4c606eb1ef179648aadea",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "b47b1a55faf20b95d004365d9b9c96311d29e668ae12720307e8108ff71b6f42",
+        "euclidean_y.npy": "c89aac4bb4e32e446681b580e58470bf152ef01b41c219769a45985e5938c2ac",
+        "expression.npy": "68180c944a0b590e220eb2ce6485bc67ce988fb5cbd9cd2e3b27ea5bf9e12899"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151510_x50.npz": {
+      "frozen_sha256": "2408213c482609c1b0dc391b71f91bb9f1ec566a6570b918cb2e1637a946808c",
+      "projected_sha256": "d7032b2c984a18735dfceafbbba492e1e530f045d2141d038877c71a03624381",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "8dd0d49be77490eef98002dee32d4042567bee0169263880e0d42cfd045bd071",
+        "euclidean_y.npy": "190f7d3538095115b69c69352be7d1d84ca4d3d3884a09a62b447e30b6f81f9d",
+        "expression.npy": "2d8e8296901b08add577d8f34f8523ab51d544832a90c5f3a1af0e6c1a5ac59c"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151510_x75.npz": {
+      "frozen_sha256": "c7552f8fe5b88154e7178ec441e4403148d76a69fc943feff022abf03f615fe0",
+      "projected_sha256": "0c0836f888c64f7bffa6074afe4cee9d668fb8e43a3228a4a02dba94bbfa18db",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "578749abd7afefa61e697abfe1677e4bea32c9a2b71c4b8690bafa36338c252c",
+        "euclidean_y.npy": "f406cf9219c14d796dc5a5ee784ba19199b95434a4f6915d020a05c1cadd14cf",
+        "expression.npy": "74631eb4a8a30a9e38db77244f86e0c0cf8195699dd9882f02525012ec0d2555"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151510_y50.npz": {
+      "frozen_sha256": "d7a55ff156d3a2b3ec3ba966913dde477a3478b1781bd8fd45923ab39d0d4e2b",
+      "projected_sha256": "d543a08d60a4ccfc025905be85df27692ae50e038bf33a39fcb9b131f0ef8d76",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "9c81a6483bca67dfe4805ed42ed9579998155f943fa47c509a9519ded251cd14",
+        "euclidean_y.npy": "11ee9f77f28923f414262a619831d7e579ae292fe68a35369c8e280fdc676051",
+        "expression.npy": "90c00c1118fdd6d724ee2824e87baf5cf5cb885df9490f0121035f7eefb16af3"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151669_x50.npz": {
+      "frozen_sha256": "bb351a1e353eece5d369a482dfed1f138bca437b49dd6a8df47065ae744a0e5e",
+      "projected_sha256": "d37c94094a3d85322839aeb65910674010adb7d4b49a28450118bfac6ff01217",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "ee544e6ca05858f596576aebdabade5ad1cde36204f9f5074a8770ec551285a3",
+        "euclidean_y.npy": "278b9d2b8c6bd79c542fdd53d6b0b393a36097fc419361355d9fe68fb27234f3",
+        "expression.npy": "f75003d8d8de8832524427a99356209721a3d7dbd53fec9ce3bdc9516d1c515e"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151669_x75.npz": {
+      "frozen_sha256": "7edbae749ea1b3d4c9ebb409f6b6fd3f36500051cfdbb52157301d906a4a720f",
+      "projected_sha256": "8f5c5299f8564d20b7630f6e780fa86cea6e256c979651285faf1d2a90b98ccf",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "3907d2d90681458a50ecab6c9a46ec828f62e29f8865421ca699703988263c2b",
+        "euclidean_y.npy": "4db4c8446934d9b4997736776a6ddf2c32b368382fc94e77d901c0c08f4ac3be",
+        "expression.npy": "d43e406d98f8185e42ee06bf37f1d2aa0f65a9426f262e7595192058a574fa75"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151670_x50.npz": {
+      "frozen_sha256": "214fd28b14c2823f784f667f66d308defc36b2ea920dc1a5bbd382cba1c7e893",
+      "projected_sha256": "e8da6641ed56b0887ff586d560b7726de210aaea1a8f85ff9a3598f09110d1bc",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "68a158d65bc7afdfd73b9614bee9328fa8c5eb8f000e813afdf3c4319d60688e",
+        "euclidean_y.npy": "7200ff8a83c5909c3c7e89ba6239ab3be94948c7bd800ee3f3cc53f11821d1fe",
+        "expression.npy": "0586b1b6ec2beaba7a990c25f66ee740134ff44b1a168224d6a72b67c0baf556"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151670_x75.npz": {
+      "frozen_sha256": "0aca2793b7df78c2b62df5393e4c6044fabb94d7020b7da80535f6e4208e6d22",
+      "projected_sha256": "f188c91740624e1403d19898d1a9fcb12f718de4e27d486f556b13e48d0464b1",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "fa6320df1cebc9ba3f0cb8ec4a9f73076ed84128b83d5460d13016a53b4ca759",
+        "euclidean_y.npy": "9dfda0287d150e0e8c2abb96ae35c1464113e381ebd708ffa6f0aa43ecf488a3",
+        "expression.npy": "d6afd0b1e4758d985fb0af0a47c62e92efcc0875b9c70f49f91bd317ba8ceb8c"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151673_x50.npz": {
+      "frozen_sha256": "6e24001f91614f5a8f538d0c8569725c5d9cbded78c61d44ee26dd20a0c110b1",
+      "projected_sha256": "fba070af942a9efd68f20747088dbce05769d4353b80abdccd236cdaafa37d89",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "034486a5a1e30463c60dce6cd483211a563e65753a0c82d20db232193888d960",
+        "euclidean_y.npy": "daf80b2e723dd14ffd63935006024ce0c01b1911706698942b3f561a262b8b31",
+        "expression.npy": "8b992162410b95af130a82bb398630e9465d2c0312d205a626c3ae61442c3b33"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151673_x75.npz": {
+      "frozen_sha256": "ef62d419e046d0b12e9d19d9e798926f2878fb926b20046d6e30b5dc23562878",
+      "projected_sha256": "6374918a27c9cd77915bf17a7fcf019379b546e74b80a8dbf3b7bd662c70f28d",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "f6134fffc6b013f97f6240082f28f3e80da5a9aa04073412b53bfd0f83a0e99d",
+        "euclidean_y.npy": "64180e19ce36d71ef71a9a5bc100e24c5554ca23abe8dc147ea344220a826d13",
+        "expression.npy": "67e33f6dfdec4397dd802271d65294be099e1880f0e4a3fd1a0969cc4494fb38"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151674_x50.npz": {
+      "frozen_sha256": "65fa21ea103368d42bd81677d6265c2ece005d6161bb366ea9e61b9457e78ec2",
+      "projected_sha256": "c94b6a2c16b966511449b3e706481c0d852ee7d69156cadcd04f4cd06c0096c0",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "4da48ff2bb0b72dff9a4147e2e455882af0c07cbe87b0b2df1ad20d7a3b840e5",
+        "euclidean_y.npy": "be82df84deb936f71b3e98954f8bd6f8821304a398fd819dfb6b00ef17dd8cc5",
+        "expression.npy": "799774530d67c715d0cec71f607358e061a830f5d6e7ed3371924efa33f01224"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/151674_x75.npz": {
+      "frozen_sha256": "06a24a967c531e1386d9d60d1ed455676f6ae5eb883be6b126f82f2fe077fcce",
+      "projected_sha256": "f557d78ae5520625509b7bed7f7d047753ffeb5991c1c912539b1fa9f11adf5a",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "c9b34958f026bfb050ca83ced7939229e80dca0f50fd700170d244fd5a14be0a",
+        "euclidean_y.npy": "2af3713818c7f5cd3efde0a06aac6383f2a47f7d95bca829e5abde068d636bb9",
+        "expression.npy": "9c1452956833cf194c8fe7228334b28991d7d60623384377155593fb54fd771f"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_1_x50.npz": {
+      "frozen_sha256": "de24d76278735e14363e3b7bcedc7844a25b28e401a0b3df6da39a4e6783aae7",
+      "projected_sha256": "805eb83a4024e1dd024fb0078fc2a081f4e917db103e3a1a722a8f285c41ddda",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "8f67899818490cf788278ae39e168ee80578184a4de9e295cba08862a6554b74",
+        "euclidean_y.npy": "39acb3dd0ddfd17abf3725b0f02fc98dd193d8ba20ccd331a9f9c1e2681a679c",
+        "expression.npy": "ee8e9f90f46500ee934168468ff186886ab3547b025718a844f80054508685c6"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_1_x75.npz": {
+      "frozen_sha256": "30f99f26c67c13d8fa63f4bc0fba370537eae6b563d6c2b7fabfc159ae2dad1c",
+      "projected_sha256": "bb87e61f7383b35c89503891dc1d7bdc420b924c4b72c01a1b2c49b5ab6c713a",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "40206c4635b9371c8f52ac0c2b8d1b37b588e9dd459295ab9f0daea9afd27517",
+        "euclidean_y.npy": "40f950601ff1191ef1081e690f43ca0005405a733202fe1cdc4980eabc18ff66",
+        "expression.npy": "a14ed896114bb5bf445b74d7aed23ed911a5342dc2c3125fdbbb604150efbd46"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_1_y50.npz": {
+      "frozen_sha256": "1d3cd49a03f2d67ee2b4a5a07e56ae363a38a2ed89ca19e3da117c7373319863",
+      "projected_sha256": "4ed67a4bd1f8f440bd3996a2ea09530729e53b9971e138c6edce4c7131d35534",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "2661772d6f37e8ae80f5e5a53df52713bfb2b89c0d0f6d58972f3065ee1abd64",
+        "euclidean_y.npy": "277db98954c882d71b61f80467168f91ada111a10af342cd72ec0a155d423190",
+        "expression.npy": "00b3e0fa14f50060c1bbe8a748d1ee6f545b86d73d679b6f10683b1f822a5f8d"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_1_y75.npz": {
+      "frozen_sha256": "b82be1dda1b9a80a6ae4414592797f940111c7b2aaee1a68eac3b1dedb5d3146",
+      "projected_sha256": "484dcc823d623bca5a89c6cb6d762161df2060db177bde839a14d00205a90857",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "b334a41592855181a7cea52086632ded51271bc53f27f17254bf0ddeef662b19",
+        "euclidean_y.npy": "9625addfcef4f541ee7764ae2dae7581e43bd0ca85facd2a07dfa8786049a652",
+        "expression.npy": "451a9c54c92a83e73335d89ed4e6a3aadd600c41c4d993fefa7f33e66988d235"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_2_x50.npz": {
+      "frozen_sha256": "7088d0353781a9639b3fa981db6bd94033d2e6dc2893a51b96b7597110e83139",
+      "projected_sha256": "bf7d365ac49bb9ef3b2ec9c421c085ead6c25eb7af3e87ec75cdaa3cb197cd71",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "8c5d938eb761150a139deefefe11830128dadad473cf4b3f6beacabe83c755bd",
+        "euclidean_y.npy": "28f08822a066109470dfcfbbd85a7f57561493df62e308554bd02aa4a40f44c2",
+        "expression.npy": "e1a60c8dc60cb878f1e7e91c66429e6a31246362029948760cf9bcecb46c9510"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/case_inputs/section_2_x75.npz": {
+      "frozen_sha256": "5ee4fad6b9a64a6b40203f858ca3c0382c9f52e08425bb34c3333fe5bcd4cb1f",
+      "projected_sha256": "f34cb96bd63d42a66a238c300669f782cfe4723e463c3c39c4c7b1a3946e432c",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "11f6fcdf47ca26bb2354bba959d7328839b9666ac00062c41df6112775601027",
+        "euclidean_y.npy": "4d28d18d05d6c78c5255b28c11be91f33708c5f321af3774e44d3c7e09583920",
+        "expression.npy": "dbd21e5f0caf8bb8f0e00a2104e577971ee36239682d7046ec710d0a07429a1b"
+      }
+    },
+    "bioinformatics_phase2_exposure_001/input_seal.json": {
+      "frozen_sha256": "06c3ab891137bdc2b43b523933db4cdb6c90a64822667c6cf481c2b64f0b0c92",
+      "projected_sha256": "99c7d4efd4c6e676bfacc331d0dbaaa5a6852fb65eb38122911b0fb1f0022d3b"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151509_x50.json": {
+      "frozen_sha256": "c8381ece7a6ad6b16ecd5246ee0b9353b8a698a0d8b60012e08f692065e140ea",
+      "projected_sha256": "fb9af77ff33da7d39e985a69c19a21f5928b9fd20b88ec52aabfeb8db1dc3a22",
+      "retained_reference_sha256": "2621a63cb27a9270fb0c75d9aa33072b31de27d9a39257b9ee1fd13b46936d7d"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151509_x75.json": {
+      "frozen_sha256": "801ec9b5e2da361ce8aa39a220c08223793919a87b98059022961379121d7127",
+      "projected_sha256": "5ffdeb6655c9633523f909a6b73923d032ae73ee1265a204f80a4c3e526e10a6",
+      "retained_reference_sha256": "fd7a8f59f345428bb204a0deca4eff62201a3c73164dc985eef90979e8beb2f2"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151509_y75.json": {
+      "frozen_sha256": "af42aa28f4cdcd840b03b4d8777d67b91e4f9c4d226b8e90fe9e0fcdd95d89d0",
+      "projected_sha256": "be0e117306e92eda8b6b64bfb6e22c10a1ee4a53aed66267a5d13057244fb431",
+      "retained_reference_sha256": "4fda1b2895cc4a3b21126c2470ce4e4b95482245ee069bb25edbc4f74f4e641d"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151510_x50.json": {
+      "frozen_sha256": "ffa795e9f7aea745aa580f491f4b84290649ec0f4ea170ff5cb9c6b665c0b88a",
+      "projected_sha256": "5dba4888a16b256164a8095336b719db8dcfabc1ae8f1db6b6b1162f94e01c21",
+      "retained_reference_sha256": "ae5df51a1487cd65147d2d4d857b7d82357bc11ac40120d5fa22b14161c1ce8a"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151510_x75.json": {
+      "frozen_sha256": "4075fe1ee7478275b58b8102347bf1ae47f5155371206b25b317b689e38776be",
+      "projected_sha256": "5f9038ffd150c6bf53ce1d537f3c50195203c6f494d0f0114498a0a6ede5a66c",
+      "retained_reference_sha256": "0193abbfe32024071b084414ebcada3121fce9e6e34110af56f1e7d74f1dea85"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151510_y50.json": {
+      "frozen_sha256": "cb88b4a59dba3c38ec3bfc9bf325205db9d364d79d738e6eaf0d1994a33255f2",
+      "projected_sha256": "b3b4e2afe773bbfc01799f15115df1d9db15631418fcbc97d3f31f97a76a8de6",
+      "retained_reference_sha256": "8449542817b6643f67153237895c3c18701c68a94f528f533670ff3def665236"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151669_x50.json": {
+      "frozen_sha256": "ed9f6c953ecf4c23db2d8bdbc918d7e4761667ee71f090be9571fb1ff503f28d",
+      "projected_sha256": "eda74a8022fd69506eaf8cdecfe3e3e7a9918dc45af38e57d6f34a3b98c504a7",
+      "retained_reference_sha256": "4afbfab449e99dc172551b835d1d65828c69da6c50ef425e2fa6217f3c7a831a"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151669_x75.json": {
+      "frozen_sha256": "d4b670bb6e27762cf03125f5969fc53e0ea8e97671cd36412632224053545e5f",
+      "projected_sha256": "db3eac33b7e3a3aebfa0aa7fe6b0fcbde5b4b4cd22a78079f064b59e4cef4411",
+      "retained_reference_sha256": "2a515603ffb331a2ad81ce40fc47e96d54426ac5ab57b3c11fa5df24899ab69a"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151670_x50.json": {
+      "frozen_sha256": "297cb6f769411160fb2350e4e1bd5efb211a206407e045125fc6e2d585348a6c",
+      "projected_sha256": "83eacc3cf469ea04d17c17eb8f28cc0289e7764eb8ac122fed31e3e99438bc29",
+      "retained_reference_sha256": "a2743ecf24b088d45c55dd9e4cbe8bb40faabec8622c8c7a6671af46bd8b7a82"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151670_x75.json": {
+      "frozen_sha256": "d266d4a3c841a1661b643054019e05c72a4306c11bc4945465b945e6c1f99346",
+      "projected_sha256": "831cc54467935311241a237fb508c68baa53c76dbb90b29c3daaf2fc13e2c2bf",
+      "retained_reference_sha256": "65bb1f901f0b4f6bff7b7ffbc0814077b58fd262bc79ea248a033528bf03f5b5"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151673_x50.json": {
+      "frozen_sha256": "2a928a19c1c9f1a5cca8a4394a4078a5a5d23c160e622ad3ca11d6d0d9af1747",
+      "projected_sha256": "3f58427c66e86206b26707f1b899f8e9d4d563933bc6bf6eb0875f11a5113209",
+      "retained_reference_sha256": "a43710b7ecac2d58db9f5c4d0b34aabc78a4716764d3c9b86889087d1e19d3db"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151673_x75.json": {
+      "frozen_sha256": "2b2e6410b39c6469967276dd0773c35607eb4cefaaefda9b7771ce952e190000",
+      "projected_sha256": "ecce80f9ce9c06e63dc5c6dba614e2a18bf7d8750c1caa4e09498a40e9a43643",
+      "retained_reference_sha256": "bcd1f251dd69569d757d8c00ea48f869bb4ea3546a5919e72126c59618b59369"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151674_x50.json": {
+      "frozen_sha256": "eb40ae33e452245dccf71902fef814c01919cc5805ebc1426c35c36710d00ad5",
+      "projected_sha256": "ffec9e3e08ebece85a0884e1cfbd6b0b57679804b73328471c97c1a2a62a8c14",
+      "retained_reference_sha256": "f8abc556f001432eb10961a827c353d3c7ece02f9d1b13f7ecd70ba4aa335b0b"
+    },
+    "bioinformatics_phase2_exposure_001/reference/151674_x75.json": {
+      "frozen_sha256": "3300e2e73c3130d8b5663de2e066fc47d98112c1491abf9536153533eccd4f52",
+      "projected_sha256": "ac6e9f0712d75da0be0a094103deed69ee2ecce37960de4ac8646b03fa52e011",
+      "retained_reference_sha256": "51b25298b701c85545c82593a72618ecebf75ea04d262a5462cf4b720b7ae85b"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_1_x50.json": {
+      "frozen_sha256": "207feb92827275cc404425603cc3acdb972d862d9bb068e2c24d37ff89392c62",
+      "projected_sha256": "6b4d0f525e44ba1ac7355648122a1d3be5abb7c2de3ac6fd99d1007473087572",
+      "retained_reference_sha256": "8e5bf8bedb28e298d7e1f1db1c1a4176c456d170fcfb0ed592f59440b6e1b537"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_1_x75.json": {
+      "frozen_sha256": "01d8cc3a81b33892d70d2341b956c89121acb9d3afcb196952b143c80ab9e686",
+      "projected_sha256": "e3dde5fa4bdc4910bcf987defca99e383b31fdedd14682883db8dbc0993af609",
+      "retained_reference_sha256": "cf2c39a526213ff5813cb332881bc1629d399d5a951677491e20ea9faa181181"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_1_y50.json": {
+      "frozen_sha256": "59fdc9bc197f75dd92bddb4b23d0d031b7e56a2a50bac94c95e2b93c7a45be26",
+      "projected_sha256": "686f402f387b4721810228345269af4ea9eea008eea65382a595cd2d06eee6f3",
+      "retained_reference_sha256": "a5a6724d58933cbdef0db8772157ea3f5ea0e951c65af317bb4a246d12fbe924"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_1_y75.json": {
+      "frozen_sha256": "e5788745852368799bf6b64201fc6d9fae605084bc9751e8669953e25369bc7b",
+      "projected_sha256": "2babf36812ea4595c42255b3aa567b8a41db80268a1c71cc41b23160be85cc6a",
+      "retained_reference_sha256": "53650305fa1b395f6b6ee9d88e435e07ddefe6ee7dcc043f40a77d489b411ca5"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_2_x50.json": {
+      "frozen_sha256": "82b8fb45b5eae45b91dc80fd7e2817ad4a916d34d0ae4eb647b1635585d1c23b",
+      "projected_sha256": "24cfe7c5b4ef1d14ba391e2572d767e53999be75fef5448bc1cbb5c6a546d189",
+      "retained_reference_sha256": "e32078a0467ae52cca2ee04a8ce2d4a6d68cab54c1e56f6c7e2526928ab5f12e"
+    },
+    "bioinformatics_phase2_exposure_001/reference/section_2_x75.json": {
+      "frozen_sha256": "3e713593b195fef9b0fc29d51ed4a0c95a1f64591d36d8270726828fb26e83a3",
+      "projected_sha256": "d4935722fca527cc9dbc09e0daa8d7dbe40ce490f4d805288ba4ff03f5286613",
+      "retained_reference_sha256": "947463358d5853b63b99132c280a4c7ca9d641718a1e4656c197df52a61ed1ac"
+    },
+    "bioinformatics_phase2_technical_001/SHA256_manifest.txt": {
+      "frozen_sha256": "170879d0f6012e65bf4536fb0090a577f44c44465dc9431cfa29d1bc7347413a",
+      "projected_sha256": "374dfa3a47d50ce82ee7fd17837580033588b4d260247ab0ec0337f8b8583552"
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151509_x50.npz": {
+      "frozen_sha256": "03333f1a0392fd3c4c4b69e89b5c7721ef36b78ab832d78d2676e92b1ae6b789",
+      "projected_sha256": "57964823656f35d9c1f1a81d8166d33719677310dc3bc3c69fe6bafeb6a5921b",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "c9305beb27e4e7826989f1aedb27984d7bc2676e4391b84604c6c8a7c6b98396",
+        "euclidean_y.npy": "8126ca6acfa17f467af2327fd24177fc137fe110a7246269f0029b3413fc0665",
+        "expression.npy": "7248e62a46f032096f11286dcd244afabdd2ec7e4c60203c7319802cfeccab6a"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151509_x75.npz": {
+      "frozen_sha256": "f3ffd109916ad725774ef7eb03d04639ff65a8de09dba88d280f987d713be904",
+      "projected_sha256": "7eb9092901ccffda25eb0d5ae3184084ba880e6f17752306ebcaf60fc8b7dbce",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "c07aeffb70680bca9eea0c2f02c1b1aa2935e319f7ffcd6711244648266f376e",
+        "euclidean_y.npy": "2273e716b08fcbca28a0b5176a76eabc1681471d74869fda208dd9b051a3e7ab",
+        "expression.npy": "d96b075fd07875aca843fcfa6e07a7924831e7e3f9bbdd0cb2eb8925ddf59dcd"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151509_y50.npz": {
+      "frozen_sha256": "9f6c39a64362cda000c65491388d6604e340ce6a26939479e778185fe6bee619",
+      "projected_sha256": "f46cb10159210d445dc8316f9f5437e99311275377a24f1dd6ad34e217bb1c54",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "348ff3a54786516b02aa23f0b6819ff46cb647ce36852aacbe7ed61c4f25f659",
+        "euclidean_y.npy": "521da1bde560772d90b4339f2fa5fe40c5182cee71f8998e6714cccb99757bb6",
+        "expression.npy": "1bba75a175534ffaab7412936d8d50c7c1d838b703c16ea40b57d47abecc4d3d"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151509_y75.npz": {
+      "frozen_sha256": "1e13df3162cd0c3ea7b632cf8d4cb05c56a5956eb0ce20f580f323c590357fa9",
+      "projected_sha256": "58cde73a973864cf7e619e85f513b056654421b36e2569d7ae2a787a2d7bc071",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "0af1d7cc692fbf7fec8bfe14f2fbf431be0588685dec48977226ad4dae4a3c37",
+        "euclidean_y.npy": "a827ada302d7a817edcf30477f793dfd4bc823de18c840f99cb32df400594d3c",
+        "expression.npy": "89f49ebdc9d12d9f443a44424a7fa91cc983c2994ca54e544c2ff11cf3b5220f"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151510_x50.npz": {
+      "frozen_sha256": "c205ff05bb23a5212028202e6c836af86ef99a66d0a231171ca867e910be166d",
+      "projected_sha256": "42650caaf3bbb8b602cd536456a92cf28d7607c2ce12fb9a579f73868fcbe83e",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "59bc0b38f80181e74950c5903ce3b4989d75f4fbcd581b4fb4bfed4f71c86b18",
+        "euclidean_y.npy": "c22f99c2ea7588a3781b11e29ab30288d887c0870c370003ff917cb07d35bd92",
+        "expression.npy": "1e05f5a59be4966662869584ed7eeb11ef9221edf7a613dccf179a67b2e4e1ea"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151510_x75.npz": {
+      "frozen_sha256": "2c654274e31342bf100bcf8ee7052f7e83c2f3c8ac88b900941fda6f7916775e",
+      "projected_sha256": "706287370d50c310fd281f4926f35ed7f1c9a39793ea84b6e3c3461516430046",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "2d489550236d729bc949cf0db64870f772478d67afaca4f6faee68a31e77ff7d",
+        "euclidean_y.npy": "41557b8be82ca4ec7a538fc23309b7615ad37bf8522160c643001c65d236e97a",
+        "expression.npy": "3b76a2f1e14f6427fed3d4d1b20ce474c4627336901f11669b1e7bab4eecad9c"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151510_y50.npz": {
+      "frozen_sha256": "1eaa4800841c2c3f29677aee30ae36e53f03494b0f629031f35bff7e594abccc",
+      "projected_sha256": "3d5c9f01134ea711736d2d32d7f34719c273570bed4c1684f215bee4f7768d18",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "9eef7373cb91221b7c2a6dfeb85d9339d2e3ebbfd0c7d4eef0a6086380445259",
+        "euclidean_y.npy": "cbbbe6b75340788da4ea9c6feaf3ab3f092544aea4e56d9e75640ef3ca8cc89a",
+        "expression.npy": "7fde0f7bfa71b34ca7cf49f171ca8c772b0cd7bb01d2e0e0ef16a2b5d2046c02"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151510_y75.npz": {
+      "frozen_sha256": "f0cdad063426a0b7c3b274f694a1de82fa06041a9b9b59d50e0cca7769362842",
+      "projected_sha256": "462cdc46e17bd889626c40cf68ae53ac5b2237815e159ef0278eb5b91faceec8",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "14c080cff7e31023b08240f653a69db6f1622b9a5cb22e100f406cf15cf0fedb",
+        "euclidean_y.npy": "0abe931cc9a0ae5236e34d3f16cffdba9c0d0a2c5518a1ed1c236ca53d53b09d",
+        "expression.npy": "2d6cc90e3f24ef3b34cbfaaa86e2a6d4c8f67a02769475324a2fc877426b7346"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151669_x50.npz": {
+      "frozen_sha256": "f2f4f9e703831d2b6ff3a66aacc9af4f9f693ee452a25313d8973eda4f9f7ed8",
+      "projected_sha256": "d0391693d8cb4961a3c79f68da6f406860f9817045b86cad52a437f66ba0459d",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "0e9bb835a6b7f12dbc22adcd353ba85f02a170e66da4e411fedf6feb06d88ef7",
+        "euclidean_y.npy": "bdbf30d70991efeb30cb2eb81e04432bf90bd46b40550f0e64277c92a4715be2",
+        "expression.npy": "c7aec1dbb1ce7f84ed9627bd162201c476eecf2bf8258fcfd143291307e1a9e5"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151669_x75.npz": {
+      "frozen_sha256": "d38459254d2f8fc774e4be7b1a11a2b84ece3fba5e7291db32c798e485fde486",
+      "projected_sha256": "483494a519bda7200ac221edd31d7576931547b37b99c8ad41385099286045d8",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "7be7228cf6db73a2d705b47c6caaceb42822f3d99363dd65d361aa21b3ee70cc",
+        "euclidean_y.npy": "86e0503c9ce1a1500b066a50af97ac07c7a3203ec8b51915033d1208a12a166f",
+        "expression.npy": "6590413aefba394965cb6d73b99dc4f90d63800c46f98856a66e0596777a30a4"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151669_y50.npz": {
+      "frozen_sha256": "0d5e56a9147db54d8ec136bd87f3bf35fd3fe0f86ed254074ed82e6c98b69f0c",
+      "projected_sha256": "c065d7ce822d7ef59874bd3e84af03b5ed315aa60b49452b00221b1053622fe9",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "47fc1528726ed7f133444a29902fb36d8d80fcfff29d692d02c72e11a84b3ace",
+        "euclidean_y.npy": "b55d38f416b3546155ff0e05534799b6c1755b6584a4df4e57f80564530421b2",
+        "expression.npy": "7b15f81324eff9371f72faf756d5e304a76089db9cb606d08aad67222787cfb5"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151669_y75.npz": {
+      "frozen_sha256": "69b8d2f164781b8871e6290ce00b362fcf3a2f50989bebb2dc8a6b0c777b6678",
+      "projected_sha256": "a87ef6acc977036826fcc00bf7710acf15914bf9688e0e37385e6fa1dc24e27e",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "b5a42f90fc4fd68e10d5c9fb813c8842ea87ca2ff1e77e398cb844921bf3658d",
+        "euclidean_y.npy": "c2e24ef0f4786b7d49b2361182b97b558688398ce6342a151d872e0b8bc34d70",
+        "expression.npy": "7f5eeeee22f6c8c6fdb7bdad86a84e4a40ebdc34e05faba920dd0f602bb9b70d"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151670_x50.npz": {
+      "frozen_sha256": "125220ca6d09822ce9b563ab48717c22dd978c3ec597187572a890271db0f17f",
+      "projected_sha256": "ffab0a7995c2de57a5bfee3cc95528e7b8036c3a345b258f08e134f5246afd14",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "d90d9598f63cac85cdd742539a865f28d4369093cc7797e84ce35490a68f65b0",
+        "euclidean_y.npy": "881d0d257303c0d50dcd75cf377641f6e4369c0c9eb2a7b4185f8ff3d6dde0ce",
+        "expression.npy": "e790cc5b0fe0581c4fd2dbdeb8f773bd43d424664b32c8d3538d6474c5698363"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151670_x75.npz": {
+      "frozen_sha256": "5f9ec6642fc047f720ff1c6fec5561785dd62f3bebba841b5ead9b298b3c72b7",
+      "projected_sha256": "a1819433d53be76bfdc4663e2e444c3fb90e5353c25ff60561c8faf8893eb006",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "6954ae1a92f66744b605ba0b39dcaf0a3383eea1204d95638ea6ca8132a0f004",
+        "euclidean_y.npy": "3db43a77da8d0becc1cf9e3d37cc32e8f3122d751db4c20721a1dcd816a18643",
+        "expression.npy": "5e45f003388d357647e22fa7e5fc9667c92374d18b73987f36edf11a8e1af7f6"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151670_y50.npz": {
+      "frozen_sha256": "6779e5715908ec142722ba73b3ce6b1bfc3aba5f01d4ebf6b8c299c832736623",
+      "projected_sha256": "43fab2cb561d458d7229bb777f6c9cb725530882e1633502d8fddac7d9b50274",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "903138156e4b9f0aa754d3c21e417e63ec9d9bbac683565aef81f545edae4718",
+        "euclidean_y.npy": "a18dd41b4e6a00a99a412d7bd5d3f255d0ec6f05cc71d43e98802955b4e05c93",
+        "expression.npy": "e48cd9a750622e6a052aa30a8a201eb42154f382fb2c4bb2e6bc0c7be57e8cd4"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151670_y75.npz": {
+      "frozen_sha256": "25f718b08a92a43a6768648bbd53b2230eb231c5fcbf6dcf87d5d849e0a3dcdf",
+      "projected_sha256": "95d47dea9ceaf27b0e15dd14b0795c609445da6e72e5fa63aa4b9711813b6fe9",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "0e14d22bee47e3853742fe247d04777eec1ea4f862865d97c414cebe8a61ecce",
+        "euclidean_y.npy": "a28b0c8d46a41cd8da1f19d8edd37a3cc989e4fc65ec68e6b8edfb075cf564ea",
+        "expression.npy": "04e5f7ea65781e741efa7515d80fe622ab2206b9950290187d6b2cd75974c8fa"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151673_x50.npz": {
+      "frozen_sha256": "4eae06842cedcdb3abd6881d27b84a5228c699faebbe03b811c62be018dae32e",
+      "projected_sha256": "10ed951bea682630d9cf1525929f19e73842499067f79d6d22ece371b36b2d49",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "4514b542938870172c0cc620b170756d8c5738dcfb71cf873e637fb2fb39f4fa",
+        "euclidean_y.npy": "7062902bcba88f604576c54cf45e75d9c23f07989c234f737b364afd619bf13d",
+        "expression.npy": "06c822bc953cfb59054cb10c3e5ebc0e80e8100b953e3383129c51e4d5bdde87"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151673_x75.npz": {
+      "frozen_sha256": "044a764c608aab3cd8b83439290530d6640dd630bf9aef1af5c6393019b82b79",
+      "projected_sha256": "9cba2e678796619db224ac80fa380b265d387673ab87ee378bc0bd48757013ee",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "7ff05ee3e5bff8e1d636f386def77892741bcf01e51b4bd5b9d4d79fee77f062",
+        "euclidean_y.npy": "2684f450c44161716a94c07c4f3f3ac19a8232e27c5d85d70ee452b47592dcc8",
+        "expression.npy": "49d07ee9b731791a028d64603296721305dd08bdb3e3c1b0e1df831aa3b21fe4"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151673_y50.npz": {
+      "frozen_sha256": "52030444b020fc7eaf8dffe20af388aaa603568bc2c8cbf232cf118bc1a5d80c",
+      "projected_sha256": "910b261423e8419a677ef978baf895f542caa2ab89c429dfb34502e7ce7c4757",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "e92930f9725f06c85eefd9ed384fa03fbb28c148905af15b3cffa5beeb2c5a41",
+        "euclidean_y.npy": "5750c4c1115a7c498ae154d2604b08064bae08c14ba13f02cd487cabed754dcc",
+        "expression.npy": "2cbcaed2d659c0fd210563aad2476b79890eaf82cb153eddfaca91ce7a761942"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151673_y75.npz": {
+      "frozen_sha256": "ac41665bca592ed2a71745a107b07a35269f0662d1cf210f41fc8e2f5613e98d",
+      "projected_sha256": "b2e2c72b4b54484bd61c096310d5c69fa05c53306116624af952028a88fc3be2",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "3cd075b032d8dd5676fbc7d903363b4d7c5ba74b0192e71471c4974a5a5ab6bc",
+        "euclidean_y.npy": "298a09f218ed3a67ca884f1e080e3fef3db47a924e86dd461e379d409c254f40",
+        "expression.npy": "8f355fd7a236935445822e4e0c9625a5961a3e1f1f27d4fbdb979f636ab7f9e9"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151674_x50.npz": {
+      "frozen_sha256": "5cbf4b7cae1573d7bd7a39446c76956858557fbd7e6d4a92735292b268e861e9",
+      "projected_sha256": "9d1a10fdd971fbc8ee4d6e5322155d9a4d45eea3b65cd2c0afcbd70ec92287b5",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "fba3ae33964adb59eaa4c366662599c165c5a3a47e6ca11c5b4451e4572a2529",
+        "euclidean_y.npy": "4a456aeedc625b26ec328050cb6af53085ffdf560dd4ae4bdee7db7338133d37",
+        "expression.npy": "dee68549e5a101304620f9629f8468c60b359aacf181da9ff62be86bb18e5982"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151674_x75.npz": {
+      "frozen_sha256": "6f0b8af82e5e5b3813ab075dc06cf5fa5b2acdd0870fd16ae66aad1cc95b8e7f",
+      "projected_sha256": "25af6bfd15e90c72cb86188a07038a94e28017bffd1485c9684bc4215406a279",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "07e2c7cb241a6d45f4be7fc188de2c3ef861f7894b51174b2ba9dbb92a471ad3",
+        "euclidean_y.npy": "50a878f56cf83696a8ce707d0711524915248776e5beb6d25747ad7bc5ce7c03",
+        "expression.npy": "96d5460058f620091cc19a3f5c0dbb5a274cbb0b2eb0cf400bdbcc7538972d48"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151674_y50.npz": {
+      "frozen_sha256": "0d61495148713cf6315e2082bd4773dd8d5fbccaf4e48185ba644050ff1f3937",
+      "projected_sha256": "6db0d526de12100c25d9d2b7c7d5c506fc77de75c995b92d5ff47e94fb983cdd",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "3ab1f80dd41d63b5a66c44f851970949fc7523f1d6e596a0bd01215ec97792d1",
+        "euclidean_y.npy": "90f413b6927f4a9fce5e7395a58baa9337118c9c13b7f114b86de02296f6a6f6",
+        "expression.npy": "639daea87f6c6cfcd3659579d49464c4c8a7a0b87baeccb3d41720ee328f76c9"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/151674_y75.npz": {
+      "frozen_sha256": "4ab4ae616f982e2168683b99848d3c219648ace83a256a683a1b381d1c216135",
+      "projected_sha256": "2d6604852b3f62b8a6ac2b73e74f15be0b8d46c469604a1465574a7422876131",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "b0d34280730a9e39ed2c46428ec4e7c2ee51f9f65b87a8a20e9470a6e1a5e827",
+        "euclidean_y.npy": "22e537ef0a53c32e247f7653005c0d2deb484b00623d80e896aae0bc26569bff",
+        "expression.npy": "40d6191a08b9187e17ecd4c18f3acda2607913dce8359e0d44e27211e02cc0e9"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_1_x50.npz": {
+      "frozen_sha256": "adcaa530d0926af7baaf5041ff3a670a95df287fb7d8555945c4f35eeab6ceeb",
+      "projected_sha256": "6268da45b93486f2571f3f8f49a7368c67eab374722ab5f6c211efebcb932699",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "22182009ff087066427f7953e92bbf418577b4efee0994afc57f6a37c8a55500",
+        "euclidean_y.npy": "51e29a9c4e22b76da74c3706ec144b36274ca411bd4cedb46927cb277d541db8",
+        "expression.npy": "4f79a14fcd8bdbf326756df95f12a2da8aaac84f65c4dda1a1d744f9ae484016"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_1_x75.npz": {
+      "frozen_sha256": "9000a1ec353cd4801c79ee13ac276c24f6ab730fd6cf1b719b9cc2719a3927d5",
+      "projected_sha256": "fd49d8e63529a632189694da4d391fa5266d724079bad4f1426e6ec1af8e261f",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "eb72e8b0547a251c23f332d4a58eb940f2a1b021c5b34452a8589c2663feb8b4",
+        "euclidean_y.npy": "e2407c3fe2d31532a53c25df2da0fada501d67978da3288469087a762cf8c70d",
+        "expression.npy": "14881ad66b4ab3e415635aa665ee194b6bee1b4f9cdc60d4b39aa9683c1f64dd"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_1_y50.npz": {
+      "frozen_sha256": "6334f1c76188593c7eb794c069eec5fc70be82ba5286e81748f7c571c54bc0f1",
+      "projected_sha256": "d78757e77803b33091c78569a53a4ea93709294f17ca56a7673969c02e7860cd",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "e6519d59b579f0c06bfa04fbc71f10a9cab86764da50eedc96919085d65f0956",
+        "euclidean_y.npy": "067a1147a4935fbb4d67d64c6549c515f25c0422b17b7110dd5b600706188b0b",
+        "expression.npy": "1c4e007e5eb19801d4a57a6b78f6c2101570f088a27ec8a4af18d53a5cafe2bb"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_1_y75.npz": {
+      "frozen_sha256": "d06b3e0d5d0287383d9bc6cf2018eddd7eba5f44a4a49ff5b266fe1411ef1c47",
+      "projected_sha256": "91e09093612ffce2c5643790b13ec445f5a4a2d3116135f943752a93a0758537",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "8fb308bb7fa75d26852f7bc5fa835720cde1516161a589a670543c677fb927ea",
+        "euclidean_y.npy": "396d0eeb396db4f0ca50c428b9621ed9f0ce9225dc0e0c96398699c149ecf5e8",
+        "expression.npy": "8f229dad1eb6db1261f47accd55d672f7aac5b7590b93b6281e1d8d1f1bc31d9"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_2_x50.npz": {
+      "frozen_sha256": "66acb05ce439b9185e4ef6863c249c5088bdc9416f22e22816140b970c6cb7d7",
+      "projected_sha256": "8bac881d8f59e1a00290116434ed0ed68b55cb6e2d08b6fac87bbe03939fff6e",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "3cba1718ad7f495ae9b62ce29baf1ba8aa9674c193fc50f82c0bab704b5e3d18",
+        "euclidean_y.npy": "aea612aa35e97658cf9aaf3c88f988b03aebe99154c531acf24ecbadbe6c4f5e",
+        "expression.npy": "84c689469b31192adea942c527099b2702d3d9bd64f1d62f4520ff12e43dfa76"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_2_x75.npz": {
+      "frozen_sha256": "1ff707b3a095ea658f12130fcebfc55663ffa85faace0f57d058f2d9505bbd84",
+      "projected_sha256": "d138ad3999db455e60754bb120ba3c8e5cbd9c4681877fbeaae8f4284dfbed92",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "b804396a794fe71e502ec1cad13a752b984be175df13eee915a546a3051b512e",
+        "euclidean_y.npy": "864f9cc790e1e529e38d601063aa5c102088332efac7f5afd06ae98314a7ddc6",
+        "expression.npy": "4aebe965e8b139e10757faeb0096c1a999198eb911fe3fa885ef57a1e702f737"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_2_y50.npz": {
+      "frozen_sha256": "25da2595b77ff27c1cac56f93ee583d2acb539101c8fca4d4a61353ab790fef6",
+      "projected_sha256": "f5c83b467fc591de6f9d8a7aa5b1e5ecbf049915fe2423ccd72d247c8968cf88",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "aa73f45e624e98dda37b8ab69f7f53a06122ab64e80496d0410f3ab6c71ab7cf",
+        "euclidean_y.npy": "323121560a4e74dd9c15572fe9560802767939a5b74155fb1be6fb8728fdb6f5",
+        "expression.npy": "1ad92cb2d373c59546b664cbc6b76b0613602945b6f614d535c12d0e69ddc1af"
+      }
+    },
+    "bioinformatics_phase2_technical_001/case_inputs/section_2_y75.npz": {
+      "frozen_sha256": "c8935ab1d695d15be4d75844849b0f0b62b29dda2ac23842a212068cc794f707",
+      "projected_sha256": "68d93ea976df27623ec06f35197a1818a82b9513cce3c936ed8393b93564efde",
+      "retained_members_sha256": {
+        "euclidean_x.npy": "5a95c6fa60453e56d3bb6955afb8c694e416d564e91b35aac92d80e8422fb67d",
+        "euclidean_y.npy": "4840a65bc58f8c7f23083ced2ab2e8064fd98c4eff8c1d7916b9cc362789d305",
+        "expression.npy": "265b3806f359233811db2930501ca584292d1d00f7bc0832d525b4d5601673f6"
+      }
+    },
+    "bioinformatics_phase2_technical_001/input_seal.json": {
+      "frozen_sha256": "b8d9c1d716e133ab66e97623fef8c9ac673083dcb99bde3793bb9b21f9159edb",
+      "projected_sha256": "3ae32dde6362616cd19bf774991a5472a226c9b48bc2c546c30764a18a1277db"
+    },
+    "bioinformatics_phase2_technical_001/reference/151509_x50.json": {
+      "frozen_sha256": "95e80534947c25ce027ec793585c32ad557c6373a01a3b45c0cef6ee6dd07505",
+      "projected_sha256": "d7f1a542c65a6962c0cfd38a6688bd372ec4aad590ee130134f4880eda206220",
+      "retained_reference_sha256": "c34a102988043f667bc1c700fd5f104e4eeb0388d89dd41293e4d2c3bdbe6dc8"
+    },
+    "bioinformatics_phase2_technical_001/reference/151509_x75.json": {
+      "frozen_sha256": "49813d12fa4d2090a062af8a3bf5e63d4339b7039e7aaeaf344b306f7c21af0c",
+      "projected_sha256": "619935fe20966ca6c43b7c1d27d90d7d1b379e013849512ff8a3f7f346698dbc",
+      "retained_reference_sha256": "f53ed14dec377bcb7083974f2af3c00c8938f0f0c80884993baf2b348d363dcc"
+    },
+    "bioinformatics_phase2_technical_001/reference/151509_y50.json": {
+      "frozen_sha256": "226a8bfbd5618a803449d6afcc6865b13f668d7ececf09f14e905d3f66d40ca4",
+      "projected_sha256": "fed5bdf568c534266a8cd42f5911a93ca5f00121c16148b838b48d683f643cb6",
+      "retained_reference_sha256": "e2f049b689c01ecc4770bb684cf317fcd714af6c61858d46cecb43e289cf2820"
+    },
+    "bioinformatics_phase2_technical_001/reference/151509_y75.json": {
+      "frozen_sha256": "65a6cadf13aeb68bdb5321426ddfbeb1a086bf0feeb69222bb122efbf4a1c7ce",
+      "projected_sha256": "979ca9abc6658cbb11af51e107b89c1864d92e8c0499084855a1b08b01bc9d40",
+      "retained_reference_sha256": "ccc418d0a97aaa56233a1bfbde1542e42291874745f13d8dcfe84253ed52cb4a"
+    },
+    "bioinformatics_phase2_technical_001/reference/151510_x50.json": {
+      "frozen_sha256": "7289eae24fbfc89c659543a315feeb46a0c66683a4aeeedd8652f80d74a1f208",
+      "projected_sha256": "9c86cbebc74942f43bb2e77bfef77e79ee743d0a57c95414e20f338015072574",
+      "retained_reference_sha256": "1055e09054d4326a7a91ce6dd0995b7e78f2921e5e8a4574435b0734457236b4"
+    },
+    "bioinformatics_phase2_technical_001/reference/151510_x75.json": {
+      "frozen_sha256": "edbee76491c8618c8f8ef1d15d81540f27659311953365155efb2bf17095c575",
+      "projected_sha256": "28fcb339295c4a2945e60aefb64c571f9a6f919f18b9d73a28acdd3245debc1e",
+      "retained_reference_sha256": "2be5b5144c7334f19ce4d99300ea88474a07f87ba4fb89625d584f6a36031849"
+    },
+    "bioinformatics_phase2_technical_001/reference/151510_y50.json": {
+      "frozen_sha256": "cdf0d34e083c5ff37063ba326bfe3c4e242f96e0a2a1d1786988dd84e695601b",
+      "projected_sha256": "6171038c526fe454ece1728d0d9a2f3f1e67cffcdcfac8c92484eff7dba4cdca",
+      "retained_reference_sha256": "afbc894474b505f06ed932899f661b28844da3edac2fe5a304fbafb6a4d06dbc"
+    },
+    "bioinformatics_phase2_technical_001/reference/151510_y75.json": {
+      "frozen_sha256": "984562425f956faba6c6178ee4b7a448d5971493d24ed5477dfeb33a48e75aca",
+      "projected_sha256": "7c209dca28aeaa6d66e93afb3f8a027bbda04dd80d19bcfd30691aefd345a94f",
+      "retained_reference_sha256": "b64cb8ff0e480432feeea6bb19c9f8c461b55021a10d86265e26cf4fb607c894"
+    },
+    "bioinformatics_phase2_technical_001/reference/151669_x50.json": {
+      "frozen_sha256": "75b344c70cc2d1409b1708cc51aa70d5404d3018b65fd568663102ee38544789",
+      "projected_sha256": "666c6a4e4110341e47d5181769fb0994193dfc3328d15493b72b40f860f55c29",
+      "retained_reference_sha256": "627ae12e194ac22b8d8f4c7d6f313290caf6154bbcb0a7fcdf2216da734f22ce"
+    },
+    "bioinformatics_phase2_technical_001/reference/151669_x75.json": {
+      "frozen_sha256": "ba9bb8577bf1ab4a4c6d5dc084e83e9b0d38668d42b4c44fee4ea00fc368930d",
+      "projected_sha256": "9e8cfbd800e1b162b5f6645352bb3de5ec39de89859093fe8215f1a2c8f81247",
+      "retained_reference_sha256": "4102877fd205f34eee3cb5fe7962ae2c985f497d5f7ce20f032d5ecddf501499"
+    },
+    "bioinformatics_phase2_technical_001/reference/151669_y50.json": {
+      "frozen_sha256": "bdc6fc33012ce7b916685ccd40f4a857f50d902d894fd979249d11e033e8e180",
+      "projected_sha256": "e5805a1a58e5c80326a5c4b42a0e4798926e825d9ee8bead6a4e1d14abad81d6",
+      "retained_reference_sha256": "2db76d5d20b5ef6a89055214c787d5b712b01673ad9e58bb067122d0749dbff2"
+    },
+    "bioinformatics_phase2_technical_001/reference/151669_y75.json": {
+      "frozen_sha256": "76dc9160bf33a952f56ded4d4e56eb0736913ce00e23e61ba565f9fe66d7f228",
+      "projected_sha256": "884e013b425f53d2a3b74ab34b74308c7a9fabe7ed06031cfe6265c0266e0f5f",
+      "retained_reference_sha256": "5edb51d8163dc1a922b25a2daf2039c46fd512b00c374c04814f574017e4ddee"
+    },
+    "bioinformatics_phase2_technical_001/reference/151670_x50.json": {
+      "frozen_sha256": "a5f514302ec9babce1bcdecb20afd7560829feb1feff8dcf368f281312502185",
+      "projected_sha256": "f10d1c14801f277a1f0f6492d137d31e4d4a8a7fcec41eab55b528a1d8ad6dfc",
+      "retained_reference_sha256": "d4bb7f8ff8aa2711d83a23de3e07d8f752bb84f41f57fa62c82079cb7cbe18bb"
+    },
+    "bioinformatics_phase2_technical_001/reference/151670_x75.json": {
+      "frozen_sha256": "052280546c83e0903827f74db0ec1bb237349342fd1996ff7e42f11efb7f3214",
+      "projected_sha256": "4583a93e786b4f835c9d8bb15417321db3b8972020e5be6d51cbc14477332cdb",
+      "retained_reference_sha256": "f2fc4b015e85bdf7cdca8aac8bcf1bf9c10b34065e64a33cbac455e603a7ab07"
+    },
+    "bioinformatics_phase2_technical_001/reference/151670_y50.json": {
+      "frozen_sha256": "223d3fb4a9e1e4506480d6332ed3eef4961bff670c21272a13b69b6cdc9d4e25",
+      "projected_sha256": "4a9d30c447e1b8d47e359208b017b252610fff97a26192d7916e8e4d945b7847",
+      "retained_reference_sha256": "9e3ec319254c04e94eda9a7fd48b677682b78f83102c20e3e787e5f8bd772bb4"
+    },
+    "bioinformatics_phase2_technical_001/reference/151670_y75.json": {
+      "frozen_sha256": "9cebad7137cd7ca1580aa1f29be6a0b2eec52813fc0af61a740e72e237ebb5f7",
+      "projected_sha256": "516101c44a2893032fb9ea65e210d75f24eb3792e7ca211afc8651604bce52a8",
+      "retained_reference_sha256": "5058769a2d43c1840a2aba98463abc459573a90e64c8b95e652b421bc62ce7b9"
+    },
+    "bioinformatics_phase2_technical_001/reference/151673_x50.json": {
+      "frozen_sha256": "1a69161bda84c8d604ee9d6cff27adf222cffc5f5d037ba4024f858d83e60183",
+      "projected_sha256": "b20452b126aed1515a47f841b8e5749a8daf17e056520b401ef8c9af695e04fc",
+      "retained_reference_sha256": "0ec5375739665d14237ff30c5a19918f4ce857fcebb7b5e904525ee9ff0cb9a1"
+    },
+    "bioinformatics_phase2_technical_001/reference/151673_x75.json": {
+      "frozen_sha256": "94f03a39471dfdc63d9906da702f562b1d1d58e3ee3ef20f618246bf0a23966f",
+      "projected_sha256": "8fcc847282c04924225ec2a064615bae3b78ae5b53d3e3f3fe60dd08bbf58b04",
+      "retained_reference_sha256": "d5400014e4afe7853eb27685c383c2c4a61cc9481309d294efc7f3a5bec3471a"
+    },
+    "bioinformatics_phase2_technical_001/reference/151673_y50.json": {
+      "frozen_sha256": "faa6213ff254cf2348b0edefca7c93d94dfc0c8a78c9b52d6912f4008111298e",
+      "projected_sha256": "9df855bd707a9d9ed4375f48ee743f2a5edfd5f01b581c1c6fb1af4b07c9e657",
+      "retained_reference_sha256": "ab55f7c3f047847134eacb8f190e4408539d0b906c683e7e20a90affbecc56d0"
+    },
+    "bioinformatics_phase2_technical_001/reference/151673_y75.json": {
+      "frozen_sha256": "c03a3d129ab4d28284fad480914e1b3fa0677d2a8f7e502248ac7beca3ea97f3",
+      "projected_sha256": "bbe945c0c3dfd08370fdf497e5d7f1484ad5de81d310e5a82527d799dccbf899",
+      "retained_reference_sha256": "7ef6fa0b901f3c98a990d52de304458ee2e55a1dceede492f71336de3847ac82"
+    },
+    "bioinformatics_phase2_technical_001/reference/151674_x50.json": {
+      "frozen_sha256": "8d5f41ed1cafbe05e2e2a2e30f770008d123578aaad08512ad5a3481ccc47b93",
+      "projected_sha256": "fe11b015c8cb001f638f34f940713a5b32f2e48ab54aa50c0fd7818a8335a616",
+      "retained_reference_sha256": "a4259afdd3ec8e5979c3969931978adae471267d8bdadbbf67b1b70a8d2e4f19"
+    },
+    "bioinformatics_phase2_technical_001/reference/151674_x75.json": {
+      "frozen_sha256": "abaf3e108a383b46f5ffee3bcfc939a67ddd92f290db58cdc84a31cf73d96cb0",
+      "projected_sha256": "34cd5cb51986ec2985b26d46048f110ca87d5516c35f7c2a9127beaba5b83072",
+      "retained_reference_sha256": "1423397375b9339884b803f66174cfb809fe3279b6b282e24b951f993329762a"
+    },
+    "bioinformatics_phase2_technical_001/reference/151674_y50.json": {
+      "frozen_sha256": "05e7508c42b0ed08f7bf531b24b3f11725f6849d18b8352834604e3ced704a0d",
+      "projected_sha256": "7794119c2eb7e1e2efc89195ca4d92d80066bac2ec0878c37d36fe70abdb9993",
+      "retained_reference_sha256": "e0bf23a2896ed552bd559067b99f6bfeb6a5eea0b9a4b8cd27771e7ff272c4c2"
+    },
+    "bioinformatics_phase2_technical_001/reference/151674_y75.json": {
+      "frozen_sha256": "48836ad3cca3ac6e76f9b9e0fd72ca0a3c7352e1951541ea30ac712009245822",
+      "projected_sha256": "0ce3ed11a8afd7dab0a655e58c943fe662051f5d540f6b65eac9dfc6308dca33",
+      "retained_reference_sha256": "487477df8fd6d192796e7bfd86c89c05308197476c38bb78090893ea8d25f79d"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_1_x50.json": {
+      "frozen_sha256": "c2b14c827c8734bece4191b7556921bd5cd7852f2b636b8953bce10d5cf8fb32",
+      "projected_sha256": "298cca74aa94b4184225e7b98a1dc372761e61c8aaf9d3eabdf00137129aeac3",
+      "retained_reference_sha256": "7bd8ec542ffa899e59fbe5f0d639a028c0db998c69835e5ef44ea5792c368c23"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_1_x75.json": {
+      "frozen_sha256": "b8c8744992371d056b0cedc32907c8bc039bd3e0b6a44d4a8af3991d4a0278bf",
+      "projected_sha256": "40bb76e08ad157d9e33231ec907fc4cc41c973e3d3106214b6a64e93800ba983",
+      "retained_reference_sha256": "e0ea7aa3dee0fb5438f02b58c062f477ee46f8fd77fe65a06d3ea91ce67a6a0a"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_1_y50.json": {
+      "frozen_sha256": "2930e1779dbbf6cfec82f877a7ce3c64251cc88a7792f21c91bb09126e0ed415",
+      "projected_sha256": "f38660bf0bfc0c2fc24fc107294e4f9d0ee7ae5dd192a4fd285e929d93db7546",
+      "retained_reference_sha256": "ab9229a4c043ea8af70116ca05f5c1375dabc1209a99d6e9c140036d460c66d3"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_1_y75.json": {
+      "frozen_sha256": "88914d335c8d181b14c71ab0cd40470f1abad71e847a1e63fc057c5efc089a35",
+      "projected_sha256": "b6ab48b1d2b7681a180c26214d2937db70ca9a1c74e3e0d918fa91d19b0fb32b",
+      "retained_reference_sha256": "7cb62098f4f222c535657ca843372394a1efe359c9ab5cf7d2914ec44246f283"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_2_x50.json": {
+      "frozen_sha256": "5f515f2fca30fff04e2c6b9659e2b975fdee91ba5cdff101d8efa3cc538b4202",
+      "projected_sha256": "b679c96bbcc8fc9a98d2642f150bf92047579aa7eb3c6e498e9fe50ef64ec8ff",
+      "retained_reference_sha256": "b078dba7027f11106be65a26e7c189171503a206427ec6033ea9cbbd1d79f38e"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_2_x75.json": {
+      "frozen_sha256": "bcfce5b9fe4019dcb7599dd7231a03937d56331210527a6026f70d88c3554cd1",
+      "projected_sha256": "d4dabe72bf421406d7bd9aceddd2bc95571c884086d884eb37fa573240a50f23",
+      "retained_reference_sha256": "af950bc2d1814fb7d356fafe1e5e488302a7fc7ef29f5991dbeaf8268b25a811"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_2_y50.json": {
+      "frozen_sha256": "0446a35b56f44f937aed5e3317c6113a3bed63ede4488d72a32f2fd3f05825bb",
+      "projected_sha256": "af4e889f0fdc10d8e9e99970588667e6832e83463744639ac41544dd5547d958",
+      "retained_reference_sha256": "2ddcc47cca2780386ed769001a506998f469ecdbe69d56481378708338c2d66f"
+    },
+    "bioinformatics_phase2_technical_001/reference/section_2_y75.json": {
+      "frozen_sha256": "41c2f7a027007e04b5df806555ec2d2a4d4361502dff5d220a831660089a8067",
+      "projected_sha256": "eeac6ce57363c013fa708a47c53f4a36abd147efaf76e578822764b63e1b09f3",
+      "retained_reference_sha256": "6277acf9b8851602b27ccd5bb8d6f67334ba403c643bc734c63874b0ed8aee2b"
+    },
+    "bioinformatics_solver_accounting_001/SHA256SUMS.txt": {
+      "frozen_sha256": "08fac065f18aebf2737fee9d49c721a01dbf239a078de2d2c7acf37499a8c6e0",
+      "projected_sha256": "0cbff0ccbeeb9ea2f51170a756000adc332ad7f61c782142594d5161fe3ba9d9"
+    }
+  },
+  "source_archive_sha256": {
+    "evidence": "112f4ef1a9b47c8d7401d9673fe4622088a363d265fbd71ae86a8efdd371ac46",
+    "solver": "afa15b062d11c61b97731a4546db57fd5c55d7d30fd59e969c6a7dd85d5dcfa2",
+    "supplementary": "6bd3b386697c204e542e39ddf85dedb8de1d437ac8bfc697a7b3a18b8f5a37af"
+  },
+  "standalone_archive_scope": "two S10 saved-result analyses",
+  "status": "LOCAL_DERIVED_INPUT_REPLAY_CANDIDATE",
+  "verified_replay_bridge_sha256": "765f9544fa11e77826513d1ca201bd0fdf023ad683b4ba14e036e14ec3aca1df"
+}

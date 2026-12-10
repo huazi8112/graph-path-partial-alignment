@@ -1,0 +1,8 @@
+stratum,method,fit_count,comparison,product_above,selected_above,all_within,product_within,selected_within,rescued_from_above,objective_improved_over_product,median_own_objective_spread,max_own_objective_spread
+phase2a_zero_exposure,Ambient graph GW,32,certified_soft,30,25,0,2,7,5,15,0.07547678921318367,0.2737175923199571
+phase2a_zero_exposure,Euclidean GW,32,certified_soft,28,25,0,4,7,3,19,0.06845351547379142,0.28039040346719735
+phase2a_zero_exposure,Partial FGW,32,feasible_hard_witness,19,17,0,13,15,2,8,0.04675284316722762,0.17584246603895698
+phase2b_geometry_exposure,Ambient graph GW,20,certified_soft,19,19,0,1,1,0,14,0.056379713301362176,0.29541063745112606
+phase2b_geometry_exposure,Euclidean GW,20,certified_soft,20,19,0,0,1,1,15,0.06116321530163693,0.26190606895413754
+phase2b_geometry_exposure,Partial FGW,20,feasible_hard_witness,12,10,1,8,10,2,7,0.05746869202419862,0.1501991635113678
+phase2b_geometry_exposure,Restricted graph GW,20,certified_soft,19,19,0,1,1,0,14,0.04330507657496466,0.29541063745112606

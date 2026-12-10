@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61", "wheel>=0.40"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-path-partial-alignment"
+version = "0.1.0"
+description = "Reproduction code for graph-path partial-alignment diagnostics"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+dependencies = ["numpy==1.26.4", "scipy==1.13.1", "POT==0.9.6.post1", "psutil==5.9.0"]
+
+[tool.setuptools.packages.find]
+where = ["code/src"]
+include = ["paper2_alignment*", "third_party*"]
+
+[tool.setuptools.package-data]
+"third_party.paste2" = ["LICENSE"]
+
+[tool.pytest.ini_options]
+testpaths = ["code/tests"]
+pythonpath = [".", "code/src", "code/scripts"]
+addopts = "-q"
+cache_dir = ".local/cache/pytest"
+markers = ["paste2: requires the declared optional native-baseline dependency profile"]
+
+[project.optional-dependencies]
+inputs = ["h5py==3.11.0", "anndata==0.9.2", "scikit-learn==1.4.2"]
+paste2 = ["h5py==3.11.0", "anndata==0.9.2", "scanpy==1.9.8", "statsmodels==0.14.2"]
+dev = ["black==24.4.2", "isort==5.13.2", "flake8==7.0.0", "mypy==1.10.0", "pytest==7.4.4"]
+figures = ["matplotlib==3.8.4", "Pillow==10.3.0", "pypdf==6.16.2", "PyMuPDF==1.28.2"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+extend-exclude = '/(runs|data|manuscript|\.local|\.venv)/'
+
+[tool.isort]
+profile = "black"
+line_length = 100
+py_version = 310
+src_paths = ["code/src", "code/scripts"]
+skip_glob = ["runs/*", "data/*", "manuscript/*", ".local/*", ".venv/*"]
+
+[tool.mypy]
+python_version = "3.10"
+mypy_path = [".", "code/src", "code/scripts"]
+check_untyped_defs = true
+disallow_untyped_defs = true
+warn_unused_ignores = true
+follow_imports = "skip"
+cache_dir = ".local/cache/mypy"
+
+[[tool.mypy.overrides]]
+module = ["matplotlib.*", "PIL.*", "pypdf.*"]
+ignore_missing_imports = true

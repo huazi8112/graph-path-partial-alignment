@@ -1,0 +1,1700 @@
+{
+  "schema_version": 2,
+  "tasks": {
+    "fixed_paths": {
+      "entrypoint": "code/scripts/frozen/bioinformatics_phase1/screen_paths.py",
+      "description": "Frozen coordinate-window path comparison",
+      "environment": "inputs,figures",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/bioinformatics_phase1_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase1/bind_assets.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "screen",
+          "arguments": []
+        },
+        {
+          "name": "verify",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase1/verify_screen.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "All public provider inputs at their identity-bound paths.",
+        "prepare_dlpfc_frames output, prepare_xenium intake, MOSTA public source metadata."
+      ]
+    },
+    "technical_exposure": {
+      "entrypoint": "code/scripts/frozen/bioinformatics_phase2_exposure/run_panels.py",
+      "description": "Path-exposed technical panels",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/bioinformatics_phase2_exposure_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_exposure/prepare_panels.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "fit_core",
+          "arguments": [
+            "core"
+          ]
+        },
+        {
+          "name": "fit_native",
+          "arguments": [
+            "native"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "score"
+          ]
+        },
+        {
+          "name": "audit_stationarity",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_exposure/stationarity_audit.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "audit_bilinear",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_exposure/bilinear_audit.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_exposure/verify_bilinear.py",
+          "adapter": "frozen",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "technical_baselines",
+        "technical_native"
+      ]
+    },
+    "technical_baselines": {
+      "entrypoint": "code/scripts/frozen/bioinformatics_phase2_technical/fit_cases.py",
+      "description": "Fixed technical baseline configurations",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/bioinformatics_phase2_technical_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_technical/prepare_cases.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "fit_core",
+          "arguments": [
+            "core"
+          ]
+        },
+        {
+          "name": "fit_native",
+          "arguments": [
+            "native"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_technical/score_cases.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "summarize",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/bioinformatics_phase2_technical/summarize.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "fixed_paths"
+      ]
+    },
+    "technical_native": {
+      "entrypoint": "code/scripts/frozen/bioinformatics_phase2_native/run_native.py",
+      "description": "Native-preprocessing technical controls",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/bioinformatics_phase2_native_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "technical_baselines"
+      ]
+    },
+    "endpoint_scale": {
+      "entrypoint": "code/scripts/frozen/dlpfc_endpoint_scale/run_endpoint_scale.py",
+      "description": "Endpoint-scale experiment; prepare, predict or score",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/dlpfc_endpoint_scale_002",
+      "configurations": [
+        "code/configs/frozen/dlpfc_endpoint_scale/config.json"
+      ],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "prepare"
+          ]
+        },
+        {
+          "name": "predict",
+          "arguments": [
+            "predict"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "score"
+          ]
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/frozen/dlpfc_endpoint_scale/verify_endpoint_scale.py",
+          "adapter": "frozen",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "fixed_paths",
+        "technical_baselines"
+      ]
+    },
+    "endpoint_baselines": {
+      "entrypoint": "code/scripts/run_endpoint_full_baselines.py",
+      "description": "Complete endpoint baseline configurations",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/endpoint_full_baselines_001",
+      "configurations": [
+        "code/configs/endpoint_full_baselines_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "prepare"
+          ]
+        },
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "run"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "score"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "endpoint_scale"
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "controlled_noise": {
+      "entrypoint": "code/scripts/run_controlled_missingness_noise.py",
+      "description": "Controlled missingness and count-noise configurations",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/controlled_missingness_noise_001",
+      "configurations": [
+        "code/configs/controlled_missingness_noise_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "prepare"
+          ]
+        },
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "run"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--mode",
+            "score"
+          ]
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/verify_controlled_missingness_noise.py",
+          "adapter": "direct",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--output",
+            "{run_directory}/checks/independent_verification.json"
+          ]
+        },
+        {
+          "name": "hard_witness",
+          "entrypoint": "code/scripts/verify_controlled_hard_witnesses.py",
+          "adapter": "direct",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--output",
+            "{run_directory}/checks/exact_hard_witnesses.json"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "endpoint_baselines"
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "merfish_common": {
+      "entrypoint": "code/scripts/run_merfish_complete_baselines.py",
+      "description": "MERFISH common-input baseline comparison",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/merfish_complete_baselines_001",
+      "configurations": [
+        "code/configs/merfish_complete_baselines_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "admit_merfish",
+        "merfish_molecular",
+        "merfish_density"
+      ]
+    },
+    "merfish_native": {
+      "entrypoint": "code/scripts/run_merfish_native_paste2.py",
+      "description": "MERFISH native PASTE2 preprocessing and fits",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/merfish_native_paste2_001",
+      "configurations": [
+        "code/configs/merfish_native_paste2_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "merfish_common"
+      ]
+    },
+    "merfish_sensitivity": {
+      "entrypoint": "code/scripts/run_merfish_mass_aggregation_sensitivity.py",
+      "description": "MERFISH mass and aggregation sensitivity",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/merfish_mass_aggregation_sensitivity_002",
+      "configurations": [
+        "code/configs/merfish_mass_aggregation_sensitivity_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "Freeze predictions and post-scoring derived products; scientific checks remain separately reported."
+        }
+      ],
+      "prerequisites": [
+        "merfish_common",
+        "merfish_native",
+        "merfish_control_audit"
+      ]
+    },
+    "merfish_landmark_uncertainty": {
+      "entrypoint": "code/scripts/run_merfish_landmark_sharp_uncertainty.py",
+      "description": "Compute sharp joint localization bounds and witnesses",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/quality/merfish_landmark_sharp_uncertainty_001",
+      "configurations": [
+        "code/configs/merfish_landmark_sharp_uncertainty_v1.json"
+      ],
+      "prerequisites": [
+        "merfish_landmark_bounds"
+      ],
+      "arguments": "Initialize, then execute named stages; no automatic downloads.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "verify",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/merfish_landmark_sharp_uncertainty/verify_reversal_witnesses.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ]
+    },
+    "historical_real_baselines": {
+      "entrypoint": "code/scripts/run_p11_real_alignment.py",
+      "description": "Saved real-input baseline protocol",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/p11_real_alignment_001",
+      "configurations": [
+        "code/configs/p11_real_alignment_v2.json"
+      ],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "extend600",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--extend600"
+          ]
+        },
+        {
+          "name": "repair_pot",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--repair-pot"
+          ]
+        }
+      ],
+      "prerequisites": []
+    },
+    "dlpfc_paths": {
+      "entrypoint": "code/scripts/frozen/dlpfc_cross_section_path_intervention/run_path_intervention.py",
+      "description": "DLPFC cross-section path intervention",
+      "environment": "paste2",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/dlpfc_cross_section_path_intervention_001",
+      "configurations": [
+        "code/configs/frozen/dlpfc_cross_section_path_intervention/config.json"
+      ],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "prepare"
+          ]
+        },
+        {
+          "name": "predict",
+          "arguments": [
+            "predict"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "score"
+          ]
+        },
+        {
+          "name": "summarize",
+          "entrypoint": "code/scripts/summarize_dlpfc_regional_scores.py",
+          "adapter": "direct",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/frozen/dlpfc_cross_section_path_intervention/verify_regional_scores.py",
+          "adapter": "frozen",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "endpoint_scale"
+      ]
+    },
+    "dlpfc_expression": {
+      "entrypoint": "code/scripts/frozen/dlpfc_path_exposed_expression_audit/score_expression_transfer.py",
+      "description": "DLPFC saved-plan heldout-expression scoring",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/dlpfc_path_exposed_expression_audit_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": []
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/frozen/dlpfc_path_exposed_expression_audit/verify_expression_scores.py",
+          "adapter": "frozen",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "dlpfc_paths"
+      ]
+    },
+    "dlpfc_expression_decomposition": {
+      "entrypoint": "code/scripts/frozen/dlpfc_expression_error_decomposition/decompose_expression_error.py",
+      "description": "DLPFC expression error decomposition",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/dlpfc_expression_error_decomposition_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "dlpfc_expression"
+      ]
+    },
+    "mosta": {
+      "entrypoint": "code/scripts/run_mosta_path_diagnostic.py",
+      "description": "MOSTA path-domain diagnostic",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "--resource-root <provider_root> --output-root <project_output_root> [--verify-inputs-only]; direct task using the bundled fixed configuration, without init or run-stage"
+    },
+    "xenium_paths": {
+      "entrypoint": "code/scripts/frozen/xenium_serial_path_exposure/source_snapshot.py",
+      "description": "Serial Xenium path exposure",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/xenium_serial_path_exposure_001",
+      "configurations": [
+        "code/configs/mosta_path_diagnostic_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": []
+        },
+        {
+          "name": "verify",
+          "entrypoint": "code/scripts/frozen/xenium_serial_path_exposure/verify_saved_exposure.py",
+          "adapter": "frozen",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "prepare_xenium"
+      ]
+    },
+    "xenium_controls": {
+      "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/run_sealed_structural_control.py",
+      "description": "Xenium structural controls",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/research/xenium_serial_external_validation_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "fit_common",
+          "arguments": [
+            "fit"
+          ]
+        },
+        {
+          "name": "score_common",
+          "arguments": [
+            "score"
+          ]
+        },
+        {
+          "name": "audit_roi_geometry",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/audit_published_rois.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "fit_roi",
+          "arguments": [
+            "fit"
+          ],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/run_roi_structural_controls.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "score_roi",
+          "arguments": [
+            "score"
+          ],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/run_roi_structural_controls.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "fit_components",
+          "arguments": [
+            "fit"
+          ],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/run_component_followup.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "score_components",
+          "arguments": [
+            "score"
+          ],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/run_component_followup.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "verify",
+          "arguments": [],
+          "entrypoint": "code/scripts/frozen/xenium_serial_external_validation/verify_external_validation.py",
+          "adapter": "frozen"
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "xenium_paths"
+      ]
+    },
+    "xenium_features": {
+      "entrypoint": "code/scripts/frozen/xenium_observed_feature_transfer/score_features.py",
+      "description": "Xenium observed-feature transfer",
+      "environment": "core",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/xenium_observed_feature_transfer_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "run",
+          "arguments": []
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "xenium_controls"
+      ]
+    },
+    "xenium_witness": {
+      "entrypoint": "code/scripts/frozen/xenium_objective_witness/verify_exact_witness.py",
+      "description": "Xenium exact objective witness",
+      "environment": "core",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Use init and run-stage for the declared stage recipe, or run for explicit original CLI arguments.",
+      "run_directory": "runs/quality/xenium_objective_witness_001",
+      "configurations": [],
+      "stages": [
+        {
+          "name": "verify",
+          "arguments": [
+            "--output",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ],
+      "prerequisites": [
+        "xenium_objectives"
+      ]
+    },
+    "prepare_xenium": {
+      "entrypoint": "code/scripts/prepare_xenium_inputs.py",
+      "description": "Local public Xenium input preparation",
+      "environment": "core",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Pass the entrypoint arguments after --; frozen tasks also accept --resource-root, --output-root and --config."
+    },
+    "prepare_dlpfc": {
+      "entrypoint": "code/scripts/prepare_dlpfc_pair.py",
+      "description": "DLPFC pair preparation and independent row/feature audit",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Pass the entrypoint arguments after --; frozen tasks also accept --resource-root, --output-root and --config."
+    },
+    "admit_merfish": {
+      "entrypoint": "code/scripts/admit_merfish_expression.py",
+      "description": "MERFISH allowlisted centroid/count input admission",
+      "environment": "core",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "Pass the entrypoint arguments after --; frozen tasks also accept --resource-root, --output-root and --config.",
+      "run_directory": "runs/quality/merfish_expression_acquisition_001",
+      "configurations": [
+        "code/configs/merfish_expression_input_roles_v1.json"
+      ],
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ]
+    },
+    "verify_mosta_inputs": {
+      "entrypoint": "code/scripts/frozen/mosta_input_intake/verify_mosta_inputs.py",
+      "description": "Local MOSTA HDF5 input verification",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "arguments": "Pass the entrypoint arguments after --; frozen tasks also accept --resource-root, --output-root and --config."
+    },
+    "prepare_mouse": {
+      "entrypoint": "code/scripts/prepare_p08_natural_pair.py",
+      "description": "Mouse Brain serial-section input preparation",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "--resource-root <provider_root> --output-root <prepared_root>; creates runs/research/p08_natural_pair_inputs_<sequence> with 300-by-300 inputs"
+    },
+    "figure_1": {
+      "entrypoint": "code/scripts/rebuild_workflow_figure.py",
+      "description": "Requires fresh prepare_workflow_figure_inputs; --prepared-inputs <generated_directory>",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required."
+    },
+    "figure_2": {
+      "entrypoint": "code/scripts/rebuild_main_scale_figure.py",
+      "description": "Exact certificate tables, full saved endpoint plans and synthetic results",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required.",
+      "prerequisites": [
+        "support_geometry",
+        "technical_exposure verify",
+        "endpoint_scale verify",
+        "endpoint_baselines"
+      ]
+    },
+    "figure_3": {
+      "entrypoint": "code/scripts/rebuild_controlled_results_figure.py",
+      "description": "432-slot tables, six selected plans and pinned cortical reference labels",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required."
+    },
+    "figure_4": {
+      "entrypoint": "code/scripts/rebuild_merfish_results_figure.py",
+      "description": "Selected common/native plans and independent display-only atlas resources",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required.",
+      "prerequisites": [
+        "merfish_complete_verification"
+      ]
+    },
+    "supplementary_figures": {
+      "entrypoint": "code/scripts/rebuild_paper_figures.py",
+      "description": "Plan or rebuild all 13 supplementary figures",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "argument_prefix": [
+        "--figures",
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7",
+        "s8",
+        "s9",
+        "s10",
+        "s11",
+        "s12",
+        "s13"
+      ],
+      "arguments": "--resource-root R --provider-root P --output-root O [--plan] [--inputs-python <selected_python>] [--mosta-run <relative_run>]",
+      "scope": "Requires completed scientific stage outputs; no model fitting, private manuscripts or previous artwork."
+    },
+    "support_geometry": {
+      "entrypoint": "code/scripts/run_support_geometry_validation.py",
+      "description": "Generate all fixed synthetic support-geometry cases and exact candidate comparisons",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": false,
+      "run_directory": "runs/research/support_geometry_validation_001",
+      "configurations": [
+        "code/configs/support_geometry_validation_v1.json"
+      ],
+      "prerequisites": [],
+      "arguments": "Initialize, then execute named stages; no automatic downloads.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ]
+    },
+    "merfish_landmark_bounds": {
+      "entrypoint": "code/scripts/run_merfish_landmark_uncertainty.py",
+      "description": "Compute saved-plan joint localization bounds",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/quality/merfish_landmark_uncertainty_001",
+      "configurations": [
+        "code/configs/merfish_landmark_uncertainty_v1.json"
+      ],
+      "prerequisites": [
+        "merfish_common",
+        "merfish_complete_verification"
+      ],
+      "arguments": "Initialize, then execute named stages; no automatic downloads.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--verification-run",
+            "runs/quality/merfish_complete_verification_001"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; no convergence or scientific-validity claim."
+        }
+      ]
+    },
+    "xenium_objectives": {
+      "entrypoint": "code/scripts/score_xenium_saved_objectives.py",
+      "description": "Independently recompute saved Xenium ambient/restricted objectives",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/research/xenium_transport_path_exposure_001",
+      "configurations": [],
+      "prerequisites": [
+        "xenium_paths",
+        "xenium_controls"
+      ],
+      "arguments": "Initialize, then execute named stages; no automatic downloads.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--output",
+            "{run_directory}"
+          ]
+        }
+      ]
+    },
+    "prepare_dlpfc_frames": {
+      "entrypoint": "code/scripts/prepare_dlpfc_frames.py",
+      "description": "Rebuild four native pixel frames from pinned public H5, positions, scales and images",
+      "environment": "inputs,figures",
+      "external_inputs_required": true,
+      "adapter": "direct",
+      "arguments": "--resource-root <provider_root> --output <new_resource_root>/runs/quality/dlpfc_native_frame_001",
+      "prerequisites": [
+        "DLPFC provider files declared by data_sources.json; output must not exist."
+      ],
+      "output_role": "Native spatial coordinates in provider H5 row order; no inferred anatomical annotation."
+    },
+    "figure_1_numeric": {
+      "entrypoint": "code/scripts/rebuild_workflow_figure.py",
+      "description": "Compatibility alias for figure_1",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required.",
+      "alias_of": "figure_1"
+    },
+    "figure_2_numeric": {
+      "entrypoint": "code/scripts/rebuild_main_scale_figure.py",
+      "description": "Compatibility alias for figure_2",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use --resource-root R --output-root O and the declared preparation arguments; see --help.",
+      "scope": "Saved-result numerical reconstruction; no new fitting or historical artwork required.",
+      "alias_of": "figure_2"
+    },
+    "prepare_merfish_frames": {
+      "entrypoint": "code/scripts/prepare_merfish_frames.py",
+      "description": "Reconstruct native density from admitted centroids and bind public structural references without fitting",
+      "adapter": "direct",
+      "environment": "core",
+      "external_inputs_required": true,
+      "configurations": [
+        "code/configs/merfish_frame_sources.json"
+      ],
+      "arguments": "--resource-root <public_input_root> --prepared-root <isolated_package_root> [--admission-run <relative_run>]",
+      "prerequisites": [
+        "admit_merfish",
+        "Two public provider landmark files pinned in merfish_frame_sources.json; no coordinates embedded."
+      ]
+    },
+    "merfish_density": {
+      "entrypoint": "code/scripts/run_merfish_image_registration.py",
+      "description": "Fit the fixed 144 initializations and 8 density endpoints, then evaluate provider structural points",
+      "adapter": "direct",
+      "environment": "core",
+      "external_inputs_required": true,
+      "run_directory": "runs/research/merfish_image_registration_001",
+      "configurations": [
+        "code/configs/merfish_image_registration_v1.json"
+      ],
+      "arguments": "Initialize, then run the fixed named stage.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "prepare_merfish_frames"
+      ]
+    },
+    "merfish_molecular": {
+      "entrypoint": "code/scripts/run_merfish_molecular_information.py",
+      "description": "Validate native frame reconstruction and compute fixed-map molecular observations",
+      "adapter": "direct",
+      "environment": "core",
+      "external_inputs_required": true,
+      "run_directory": "runs/research/merfish_molecular_information_001",
+      "configurations": [
+        "code/configs/merfish_molecular_information_v1.json"
+      ],
+      "arguments": "Initialize, then run the fixed named stage.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "prerequisites": [
+        "merfish_density",
+        "admit_merfish"
+      ]
+    },
+    "merfish_control_audit": {
+      "entrypoint": "code/scripts/score_merfish_controls.py",
+      "description": "Independently rescore all saved 300-atom common/native control plans",
+      "adapter": "direct",
+      "environment": "core",
+      "external_inputs_required": true,
+      "run_directory": "runs/quality/paper2_existing_experiment_audit_001",
+      "configurations": [],
+      "arguments": "Initialize, then run the fixed named stage.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--output",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "Freeze predictions and post-scoring derived products; scientific checks remain separately reported."
+        }
+      ],
+      "prerequisites": [
+        "merfish_common",
+        "merfish_native"
+      ]
+    },
+    "prepare_mouse_same_slice": {
+      "entrypoint": "code/scripts/prepare_p07_mouse_inputs.py",
+      "description": "Frozen same-slice Mouse mother input preparation and independent audit",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "arguments": "--task prepare --output <new_bundle> --resource-root <provider_root>; audit: --task audit --output <new_audit> --inputs <bundle> --resource-root <provider_root>",
+      "adapter": "direct"
+    },
+    "prepare_mouse_pilot": {
+      "entrypoint": "code/scripts/prepare_p07_pilot.py",
+      "description": "Frozen identity-hash 600-observation mother subset, without new alignment fitting",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "arguments": "--output <new_pilot_bundle> --parent <fresh_mouse_mother_bundle>",
+      "adapter": "direct"
+    },
+    "prepare_real_600": {
+      "entrypoint": "code/scripts/prepare_p11_real_inputs.py",
+      "description": "Prepare nested 600-observation DLPFC inputs, keeping the 2000-gene panel selected for the adopted 300-observation inputs",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "arguments": "--run <new_run_directory> --resource-root <provider_root> --dlpfc-inputs <fresh_DLPFC300_inputs> --mouse-inputs <fresh_Mouse300_inputs>",
+      "adapter": "direct"
+    },
+    "br5595_regions": {
+      "entrypoint": "code/scripts/run_br5595_regional_validation.py",
+      "description": "Held-out Br5595 public preparation, seven fixed baselines and post-freeze regional scoring",
+      "environment": "paste2",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/research/br5595_regional_validation_001",
+      "configurations": [
+        "code/configs/br5595_regional_validation_v1.json"
+      ],
+      "prerequisites": [
+        "Exact public 151669/151670 HDF5 inputs; references are opened only after prediction sealing."
+      ],
+      "arguments": "Initialize then prepare, fit and score; explicit input-root arguments can be passed through run.",
+      "stages": [
+        {
+          "name": "prepare",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--stage",
+            "prepare"
+          ]
+        },
+        {
+          "name": "fit",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--stage",
+            "fit"
+          ]
+        },
+        {
+          "name": "score",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}",
+            "--stage",
+            "score"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity after independent scoring; no global optimum claim."
+        }
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "dlpfc_displacement": {
+      "entrypoint": "code/scripts/score_dlpfc_displacement.py",
+      "description": "Recompute matched-start conditional-prediction displacement bounds",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/quality/dlpfc_accuracy_readout_001",
+      "configurations": [],
+      "prerequisites": [
+        "dlpfc_paths"
+      ],
+      "arguments": "Initialize a fresh target. Use run-stage run inside a complete isolated resource package, or run with explicit --resource-root and --run-directory. Exposed scores also accepts --exposure-run.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "xenium_native_exposure": {
+      "entrypoint": "code/scripts/score_xenium_native_exposure.py",
+      "description": "Trace all native landmark neighborhoods across common-box and four published ROIs",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/quality/xenium_native_landmark_exposure_001",
+      "configurations": [],
+      "prerequisites": [
+        "xenium_paths",
+        "xenium_controls"
+      ],
+      "arguments": "Initialize a fresh target. Use run-stage run inside a complete isolated resource package, or run with explicit --resource-root and --run-directory. Exposed scores also accepts --exposure-run.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "xenium_exposed_scores": {
+      "entrypoint": "code/scripts/score_xenium_exposed_landmarks.py",
+      "description": "Recompute strict and coarse errors on fixed exposed query sets",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "run_directory": "runs/research/xenium_exposed_landmark_scoring_001",
+      "configurations": [],
+      "prerequisites": [
+        "xenium_native_exposure",
+        "xenium_controls"
+      ],
+      "arguments": "Initialize a fresh target. Use run-stage run inside a complete isolated resource package, or run with explicit --resource-root and --run-directory. Exposed scores also accepts --exposure-run.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--run-directory",
+            "{run_directory}"
+          ]
+        }
+      ],
+      "resource_root_argument": "--resource-root"
+    },
+    "prepare_workflow_figure_inputs": {
+      "entrypoint": "code/scripts/prepare_workflow_inputs.py",
+      "description": "prepare workflow figure inputs",
+      "environment": "inputs",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "--h5 <public_151674_h5> --resource-root <completed_science_root> --output-root <new_outputs>"
+    },
+    "prepare_natural_context": {
+      "entrypoint": "code/scripts/prepare_natural_figure_context.py",
+      "description": "prepare natural context",
+      "environment": "inputs",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "--provider-root <provider_root> --output-root <new_outputs>"
+    },
+    "prepare_xenium_coverage": {
+      "entrypoint": "code/scripts/prepare_xenium_coverage.py",
+      "description": "prepare xenium coverage",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "--resource-root <completed_science_root> --output-root <new_outputs>"
+    },
+    "natural_supplement": {
+      "entrypoint": "code/scripts/rebuild_natural_supplement.py",
+      "description": "natural supplement",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "--resource-root R --context <generated_native_context.npz> --output-root O --figures s9 s10 s12 [--mosta-run <relative_run>]"
+    },
+    "figure_s1": {
+      "entrypoint": "code/scripts/rebuild_workflow_control.py",
+      "argument_prefix": [],
+      "description": "S1 numerical reconstruction",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s2": {
+      "entrypoint": "code/scripts/rebuild_theory_figures.py",
+      "argument_prefix": [],
+      "description": "S2 numerical reconstruction (S2/S3 exported together)",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": false,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s3": {
+      "entrypoint": "code/scripts/rebuild_theory_figures.py",
+      "argument_prefix": [],
+      "description": "S3 numerical reconstruction (S2/S3 exported together)",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": false,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s4": {
+      "entrypoint": "code/scripts/rebuild_endpoint_supplement.py",
+      "argument_prefix": [],
+      "description": "S4 numerical reconstruction",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s5": {
+      "entrypoint": "code/scripts/rebuild_retained_controls.py",
+      "argument_prefix": [],
+      "description": "S5 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s6": {
+      "entrypoint": "code/scripts/rebuild_bilateral_controls.py",
+      "argument_prefix": [],
+      "description": "S6 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s7": {
+      "entrypoint": "code/scripts/rebuild_common_baseline_supplement.py",
+      "argument_prefix": [],
+      "description": "S7 numerical reconstruction",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner.",
+      "prerequisites": [
+        "merfish_common",
+        "merfish_native",
+        "historical_real_baselines",
+        "br5595_regions"
+      ]
+    },
+    "figure_s8": {
+      "entrypoint": "code/scripts/rebuild_merfish_supplement.py",
+      "argument_prefix": [
+        "--figure",
+        "s8"
+      ],
+      "description": "S8 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner.",
+      "prerequisites": [
+        "merfish_complete_verification"
+      ]
+    },
+    "figure_s9": {
+      "entrypoint": "code/scripts/rebuild_natural_supplement.py",
+      "argument_prefix": [
+        "--figures",
+        "s9"
+      ],
+      "description": "S9 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner.",
+      "prerequisites": [
+        "dlpfc_paths",
+        "dlpfc_expression",
+        "dlpfc_expression_decomposition",
+        "dlpfc_displacement",
+        "prepare_natural_context"
+      ]
+    },
+    "figure_s10": {
+      "entrypoint": "code/scripts/rebuild_natural_supplement.py",
+      "argument_prefix": [
+        "--figures",
+        "s10"
+      ],
+      "description": "S10 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s11": {
+      "entrypoint": "code/scripts/rebuild_xenium_coverage.py",
+      "argument_prefix": [],
+      "description": "S11 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner."
+    },
+    "figure_s12": {
+      "entrypoint": "code/scripts/rebuild_natural_supplement.py",
+      "argument_prefix": [
+        "--figures",
+        "s12"
+      ],
+      "description": "S12 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner.",
+      "prerequisites": [
+        "mosta",
+        "xenium_controls",
+        "xenium_native_exposure",
+        "xenium_exposed_scores",
+        "xenium_features",
+        "prepare_natural_context"
+      ]
+    },
+    "figure_s13": {
+      "entrypoint": "code/scripts/rebuild_merfish_supplement.py",
+      "argument_prefix": [
+        "--figure",
+        "s13"
+      ],
+      "description": "S13 numerical reconstruction",
+      "environment": "figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "arguments": "Use the declared resource/preparation/output arguments shown by --help or the all_figures planner.",
+      "prerequisites": [
+        "merfish_complete_verification"
+      ]
+    },
+    "all_figures": {
+      "entrypoint": "code/scripts/rebuild_paper_figures.py",
+      "description": "Plan or rebuild all 17 figures",
+      "environment": "inputs,figures",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "argument_prefix": [],
+      "arguments": "--resource-root R --provider-root P --output-root O [--plan] [--inputs-python <selected_python>] [--mosta-run <relative_run>]",
+      "scope": "Requires completed scientific stage outputs; no model fitting, private manuscripts or previous artwork."
+    },
+    "exact_theory_tables": {
+      "entrypoint": "code/scripts/verify_exact_theory_tables.py",
+      "description": "Recompute complete exact S4/S5 theorem checks and rational table values",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": false,
+      "prerequisites": [],
+      "arguments": "--output-root <new_work_root>; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input.",
+      "configurations": [
+        "code/configs/exact_theory_tables.json"
+      ]
+    },
+    "br8100_image_geometry": {
+      "entrypoint": "code/scripts/score_br8100_image_domains.py",
+      "description": "Rebuild fixed image-domain geometry from exact exploratory contour parameters",
+      "environment": "inputs",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "prepare_dlpfc_frames"
+      ],
+      "arguments": "--resource-root R --provider-root P --output <unused_directory> [--config <json>]; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "br8100_geometry_check": {
+      "entrypoint": "code/scripts/verify_br8100_geometry.py",
+      "description": "Independently verify saved image-domain graph distances",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "br8100_image_geometry"
+      ],
+      "arguments": "--resource-root R --output <unused_directory> [--geometry-run <relative_run>]; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "br8100_footprint": {
+      "entrypoint": "code/scripts/measure_br8100_footprint.py",
+      "description": "Measure fixed contour footprint using all hires pixel centers",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "br8100_image_geometry"
+      ],
+      "arguments": "--resource-root R --output <unused_directory> [--geometry-run <relative_run>] [--frame-run <relative_run>]; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "native_spot_coverage": {
+      "entrypoint": "code/scripts/audit_native_spot_coverage.py",
+      "description": "Recompute exact native observation coverage on fixed coordinate frames",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "prepare_dlpfc_frames"
+      ],
+      "arguments": "--resource-root R --provider-root P --output <unused_directory> [--frame-run <relative_run>]; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "endpoint_reach": {
+      "entrypoint": "code/scripts/audit_endpoint_reach.py",
+      "description": "Recompute endpoint-panel reach against all native observations",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "native_spot_coverage",
+        "endpoint_scale"
+      ],
+      "arguments": "--resource-root R --output <unused_directory> [--frame-run <relative_run>] [--phase-run <relative_run>] [--endpoint-run <relative_run>]; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "audit_solver_records": {
+      "entrypoint": "code/scripts/audit_solver_records.py",
+      "description": "Recompute technical scores, solver workload and iteration-cap records from plans/logs",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "technical_baselines",
+        "technical_exposure",
+        "technical_native"
+      ],
+      "arguments": "--resource-root R --output <unused_directory>; --output selects a new, unused result directory",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "xenium_spatial_controls": {
+      "entrypoint": "code/scripts/score_xenium_spatial_controls.py",
+      "description": "Rescore four 48-endpoint spatial blocks: all 24 block permutations and 511 within-block permutations",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "xenium_controls",
+        "xenium_features"
+      ],
+      "arguments": "--resource-root R --output-root O; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "xenium_median_errors": {
+      "entrypoint": "code/scripts/audit_xenium_median_errors.py",
+      "description": "Decompose feature error relative to the fixed donor median predictor",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "xenium_controls",
+        "xenium_features"
+      ],
+      "arguments": "--resource-root R --output-root O; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "xenium_displacement": {
+      "entrypoint": "code/scripts/score_xenium_displacement.py",
+      "description": "Recompute matched-start and objective-selected ROI prediction displacement",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "xenium_controls"
+      ],
+      "arguments": "--resource-root R --output-root O; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "xenium_sampling": {
+      "entrypoint": "code/scripts/audit_xenium_sampling.py",
+      "description": "Reconstruct native FPS sampling and fixed 30-micrometer endpoint reach",
+      "environment": "inputs",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "xenium_controls",
+        "prepare_xenium"
+      ],
+      "arguments": "--resource-root R --output-root O; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "mosta_regions": {
+      "entrypoint": "code/scripts/score_mosta_regions.py",
+      "description": "Recompute regional vote, same-name mass, independent-marginal and capacity readouts",
+      "environment": "inputs",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "mosta"
+      ],
+      "arguments": "--resource-root R --output-root O [--mosta-run <relative_run>]; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "supplement_data_tables": {
+      "entrypoint": "code/scripts/export_supplement_data_tables.py",
+      "description": "Generate all 23 supplementary data tables and portable offline index from scientific outputs",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "prerequisites": [
+        "technical_baselines",
+        "technical_exposure",
+        "technical_native",
+        "endpoint_scale",
+        "endpoint_baselines",
+        "merfish_sensitivity",
+        "dlpfc_paths",
+        "dlpfc_expression",
+        "dlpfc_expression_decomposition",
+        "dlpfc_displacement",
+        "xenium_paths",
+        "xenium_controls",
+        "xenium_features",
+        "xenium_displacement",
+        "controlled_noise"
+      ],
+      "arguments": "--resource-root R --output-root O [--tables 1 2 ...] [--run-map <alias_to_relative_run.json>]; --output-root selects a project output root for newly numbered runs",
+      "scope": "Explicit local postprocessing; no implicit fitting, network or old manuscript input."
+    },
+    "bilateral_soft_certificates": {
+      "entrypoint": "code/scripts/verify_bilateral_soft_certificates.py",
+      "description": "Certify all 32 eight-window source-quantile soft-GW curve settings from fresh technical graphs",
+      "adapter": "direct",
+      "environment": "core",
+      "external_inputs_required": true,
+      "arguments": "--resource-root <completed_scientific_root> --output-root <new_output_root>",
+      "prerequisites": [
+        "technical_exposure"
+      ],
+      "scope": "Exact full-domain verification; zero-loss convex-hull proof or original bounded cross-term audit. No new fits and no historical certificate input."
+    },
+    "merfish_complete_verification": {
+      "entrypoint": "code/scripts/verify_merfish_complete_baselines.py",
+      "description": "Independently verify newly frozen MERFISH common plans and compute posthoc objective-reference attribution",
+      "environment": "core",
+      "adapter": "direct",
+      "external_inputs_required": true,
+      "resource_root_argument": "--resource-root",
+      "run_directory": "runs/quality/merfish_complete_verification_001",
+      "prerequisites": [
+        "merfish_common"
+      ],
+      "arguments": "Initialize, run with an explicit scientific resource root, then seal; no fitting.",
+      "stages": [
+        {
+          "name": "run",
+          "arguments": [
+            "--source-run",
+            "runs/research/merfish_complete_baselines_001",
+            "--run-directory",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; independent scientific findings remain separately reported."
+        }
+      ]
+    },
+    "mosta_verification": {
+      "entrypoint": "code/scripts/frozen/mosta_path_diagnostic/verify_saved_results.py",
+      "description": "Independently verify every MOSTA start, direct loss and regional projection from a selected fresh run",
+      "environment": "inputs",
+      "external_inputs_required": true,
+      "adapter": "frozen",
+      "run_directory": "runs/quality/mosta_independent_verification_001",
+      "prerequisites": [
+        "mosta"
+      ],
+      "configurations": [],
+      "arguments": "Initialize a new audit run. run-stage verify defaults to fresh MOSTA001; run accepts --mosta-run <relative_selected_run> and --output <initialized_audit_directory>.",
+      "stages": [
+        {
+          "name": "verify",
+          "arguments": [
+            "--mosta-run",
+            "runs/research/mosta_path_diagnostic_001",
+            "--output",
+            "{run_directory}"
+          ]
+        },
+        {
+          "name": "seal",
+          "operation": "seal",
+          "scope": "File identity only; independent numerical findings are in independent_verification.json."
+        }
+      ]
+    }
+  }
+}

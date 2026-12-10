@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "scope": "Public provider and structural-reference input identities and preparation code only; no observations or internal source records are included.",
+  "redistribution_permission": "Not audited for this distribution; public availability alone does not establish permission.",
+  "source_verification": "URLs are transcribed from local source records; no online recheck was performed in this review.",
+  "path_convention": "Paths retain the adopted resource layout under a prepared resource root. Relocated frozen entrypoints accept explicit resource and output roots.",
+  "families": {
+    "dlpfc": {
+      "record": "6334774",
+      "public_sources": [
+        "https://zenodo.org/records/6334774"
+      ],
+      "files": "Six preprocessed HDF5 sections: 151509, 151510, 151669, 151670, 151673, 151674; associated image/spatial metadata where listed.",
+      "preparation_scripts": [
+        "code/scripts/prepare_dlpfc_pair.py",
+        "code/scripts/acquire_dlpfc_histology.py"
+      ],
+      "status": "Selected public HDF5 input preparation, exact-array comparisons and independent AnnData readback passed in an isolated Windows Python 3.10 environment; a continuous complete raw-to-paper workflow on another machine remains unverified."
+    },
+    "merfish": {
+      "record": "8384019",
+      "public_sources": [
+        "https://zenodo.org/records/8384019"
+      ],
+      "files": "STalign_S2R2.csv.gz and STalign_S2R3_to_S2R2.csv.gz.",
+      "preparation_scripts": [
+        "code/scripts/acquire_merfish_expression.py",
+        "code/scripts/admit_merfish_expression.py"
+      ],
+      "input_roles": "code/configs/merfish_expression_input_roles_v1.json",
+      "status": "Original centroid/count columns are allowlisted; aligned coordinates and transferred labels are excluded from algorithm inputs.",
+      "additional_reference_manifest": "code/configs/merfish_frame_sources.json"
+    },
+    "mosta": {
+      "record": "STDS0000058",
+      "public_sources": [
+        "https://db.cngb.org/stomics/mosta/download/",
+        "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E9.5_E1S1.MOSTA.h5ad",
+        "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E10.5_E1S1.MOSTA.h5ad"
+      ],
+      "preparation_scripts": [
+        "code/scripts/frozen/mosta_input_intake/download_mosta_inputs.py",
+        "code/scripts/frozen/mosta_input_intake/verify_mosta_inputs.py"
+      ],
+      "status": "Frozen input verification uses explicit roots and the declared inputs dependency profile; original files are external."
+    },
+    "xenium": {
+      "public_sources": [
+        "https://jef.works/STalign/notebooks/xenium-xenium-alignment.html",
+        "https://github.com/JEFworks-Lab/STalign/tree/main/docs/xenium_data",
+        "https://s3.embl.de/spatialdata/spatialdata-sandbox/generated_data/xenium_visium_integration/sandbox.zarr.zip"
+      ],
+      "files": "Two cell CSVs, two published STalign landmark NPYs and the published SpatialData sandbox.",
+      "preparation_scripts": [
+        "code/scripts/prepare_xenium_inputs.py"
+      ],
+      "status": "Public landmarks are evaluation references, separated from geometry; no original data rows are distributed."
+    },
+    "mouse_brain": {
+      "public_sources": [
+        "https://www.10xgenomics.com/datasets/mouse-brain-serial-section-1-sagittal-anterior-1-standard-1-1-0",
+        "https://www.10xgenomics.com/datasets/mouse-brain-serial-section-2-sagittal-anterior-1-standard-1-1-0"
+      ],
+      "files": "V1_Mouse_Brain_Sagittal_Anterior and V1_Mouse_Brain_Sagittal_Anterior_Section_2; matrix and spatial metadata listed below.",
+      "preparation_scripts": [
+        "code/scripts/prepare_p07_mouse_inputs.py",
+        "code/scripts/acquire_p08_section2.py",
+        "code/scripts/prepare_p08_natural_pair.py"
+      ],
+      "status": "For section 2, the complete HDF5 is from acquisition_001; adopted spatial metadata is from acquisition_002."
+    }
+  },
+  "files": [
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151509_151510/151509_preprocessed.h5",
+      "bytes": 55407438,
+      "sha256": "5de5d6784fb1554a2321cd319917bc018e0a5a425a06952fbd9160882d3af81b",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151509_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151509_151510/151510_preprocessed.h5",
+      "bytes": 50648421,
+      "sha256": "2e5b80045ba09904d18c295ac04af589a9d64737065857fa8d6bff2768ed43ac",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151510_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/151669_preprocessed.h5",
+      "bytes": 52527141,
+      "sha256": "3cc6dc159199d88e038e7d038e81b3832700b3269b9ca8001a9ca8853f1d7a37",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151669_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/151669_tissue_hires_image.png",
+      "bytes": 5639012,
+      "sha256": "7bed057883387d20af5ba8f7dea58d661ebc7cff1e885d755a5b0c9a2c88e254",
+      "source_urls": [
+        "https://spatial-dlpfc.s3.us-east-2.amazonaws.com/images/151669_tissue_hires_image.png"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/151670_preprocessed.h5",
+      "bytes": 46813527,
+      "sha256": "f59e153daff4ae3595b62fb4bf03216f833d57db336266894857c45023156325",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151670_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/151670_tissue_hires_image.png",
+      "bytes": 5585969,
+      "sha256": "a4dcb4b2134414dfd6bfb9d1f88abde16eb0950d5538043d3e04ea031cef0ee2",
+      "source_urls": [
+        "https://spatial-dlpfc.s3.us-east-2.amazonaws.com/images/151670_tissue_hires_image.png"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/spatial/151669/scalefactors_json.json",
+      "bytes": 163,
+      "sha256": "46422f5b8e256c6f532b9e3bd59671a16536bb6e4640f44fbf69fc654b53c5d3",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/7b264410192c8650f14c628d8094113f1f403a59"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/spatial/151669/tissue_positions_list.txt",
+      "bytes": 186818,
+      "sha256": "00147e492d41a3724c413934ef777c94f72f15636933346783fcd3e7903bddb4",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/3d70e605a68437d2d6a0a008e420d2db8210dbd2"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/spatial/151670/scalefactors_json.json",
+      "bytes": 163,
+      "sha256": "125b25b3df2a99c60bc3364c398f0c7cd9ae47401551f87265ed5e580a3fea2f",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/4f75a80ab660a4fb9b9b56add48488f466eec9c2"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151669_151670/spatial/151670/tissue_positions_list.txt",
+      "bytes": 186856,
+      "sha256": "cf1cf68a6efe052f10b86b32c0b7f142d6d4bfcfa107aafa92c56234b08ec25a",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/3f2b3f6a97478a78d7ae9239519cd155a17c2b15"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/151673_preprocessed.h5",
+      "bytes": 64297885,
+      "sha256": "d90b46cf047f4c2592d2e30413d3361fdf9315f199890441a8611451c181910b",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151673_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/151673_tissue_hires_image.png",
+      "bytes": 6148725,
+      "sha256": "547a0ef24c417934b117adeeaa373bc5480113b8c616c17d9f5bf8b4e8e563b0",
+      "source_urls": [
+        "https://spatial-dlpfc.s3.us-east-2.amazonaws.com/images/151673_tissue_hires_image.png"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/151674_preprocessed.h5",
+      "bytes": 79249669,
+      "sha256": "b0cdbe957734443ee05484c310112113e1a7d620fdaf145f0bf99274bc8fd3a8",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/151674_preprocessed.h5/content"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/151674_tissue_hires_image.png",
+      "bytes": 5825181,
+      "sha256": "a00506f3f4b83f31f14be108997921b18d44393daabeb8fa987d5ce386f544a7",
+      "source_urls": [
+        "https://spatial-dlpfc.s3.us-east-2.amazonaws.com/images/151674_tissue_hires_image.png"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/spatial/151673/scalefactors_json.json",
+      "bytes": 162,
+      "sha256": "91c4beb9ca8145855a6a6df0a00eda6541931fc12d82d09cf8f01c9c15179dbc",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/5f0b0b062589517b56aa1b4bca2604f10d87d66d"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/spatial/151673/tissue_positions_list.txt",
+      "bytes": 186583,
+      "sha256": "c1ce0eafc855982bb2a9773f147ce6c5aef68dfd06600caa8a7e7a0e6f7cc5e8",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/7fac0b5a4379a46a85ecd332fe09daec15bd57c3"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/spatial/151674/scalefactors_json.json",
+      "bytes": 162,
+      "sha256": "869be1c7c2bc7722b1858e1f41a491305264208d083d641786e6f102fc723bac",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/38df83a002a63e4d8e4bbf289cc4395c360465a2"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/spatial/151674/tissue_positions_list.txt",
+      "bytes": 186575,
+      "sha256": "bc8738299011382ad81a35d81c5bcb1546b17b5c10a5a6411baf9bc1f58acca7",
+      "source_urls": [
+        "https://api.github.com/repos/LieberInstitute/HumanPilot/git/blobs/bb14cd1dde14a94a7a5ccfdc6b6c802eb79c22ce"
+      ]
+    },
+    {
+      "family": "mosta",
+      "path": "data/raw/mosta/embryo_e9_5_e10_5/E10.5_E1S1.MOSTA.h5ad",
+      "bytes": 1406160351,
+      "sha256": "d43a1bf5c91b6c72195cfd005a69fdafd5a68659e3f4d65e171949df4a6a2614",
+      "source_urls": [
+        "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E10.5_E1S1.MOSTA.h5ad"
+      ]
+    },
+    {
+      "family": "mosta",
+      "path": "data/raw/mosta/embryo_e9_5_e10_5/E9.5_E1S1.MOSTA.h5ad",
+      "bytes": 463449741,
+      "sha256": "2e1745c73fd13bd9ea72d1fb902702acb160b07ab375d24b9f10fdbca0433a86",
+      "source_urls": [
+        "https://ftp.cngb.org/pub/SciRAID/stomics/STDS0000058/stomics/E9.5_E1S1.MOSTA.h5ad"
+      ]
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_1/V1_Mouse_Brain_Sagittal_Anterior_filtered_feature_bc_matrix.h5",
+      "bytes": 20554697,
+      "sha256": "56078d8d6fe6c13de248fdb1c518b691cdef78fb00021b659786b4a47c6656d5",
+      "source_urls": [
+        "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Mouse_Brain_Sagittal_Anterior/V1_Mouse_Brain_Sagittal_Anterior_filtered_feature_bc_matrix.h5"
+      ]
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_1/V1_Mouse_Brain_Sagittal_Anterior_spatial.tar.gz",
+      "bytes": 9233573,
+      "sha256": "5f41a803e2bd69fa4dfca6abc8fa2d4e0d76aeb6c72d7038a5fdcf9cc50a36f8",
+      "source_urls": [
+        "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Mouse_Brain_Sagittal_Anterior/V1_Mouse_Brain_Sagittal_Anterior_spatial.tar.gz"
+      ]
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_1/spatial/scalefactors_json.json",
+      "bytes": 164,
+      "sha256": "ae3dd66e716de94a68382af7f0e0d6e94e2300537f0649ccb42e4d508d521e57",
+      "source_member": "spatial/scalefactors_json.json",
+      "source_description": "Extract from the spatial archive offered on the corresponding 10x provider page; verify these exact extracted member bytes."
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_1/spatial/tissue_positions_list.csv",
+      "bytes": 185306,
+      "sha256": "d54c763713cebef427fcb7ab1fd98515229fa02bf188b8422129130e8d3bea95",
+      "source_member": "spatial/tissue_positions_list.csv",
+      "source_description": "Extract from the spatial archive offered on the corresponding 10x provider page; verify these exact extracted member bytes."
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_2/acquisition_001/V1_Mouse_Brain_Sagittal_Anterior_Section_2_filtered_feature_bc_matrix.h5",
+      "bytes": 19297326,
+      "sha256": "6ffcca5979b722f7f112202a9a8273cdad60a2b40ba4f651d465fbba577b5a5c",
+      "source_urls": [
+        "https://cf.10xgenomics.com/samples/spatial-exp/1.1.0/V1_Mouse_Brain_Sagittal_Anterior_Section_2/V1_Mouse_Brain_Sagittal_Anterior_Section_2_filtered_feature_bc_matrix.h5"
+      ]
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_2/acquisition_002/spatial/scalefactors_json.json",
+      "bytes": 163,
+      "sha256": "d6cb3d49c0b5ac14b1f323a09b511d683d0b945b2b5decb78448a05a89382777",
+      "source_member": "spatial/scalefactors_json.json",
+      "source_description": "Extract from the spatial archive offered on the corresponding 10x provider page; verify these exact extracted member bytes."
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_2/acquisition_002/spatial/tissue_hires_image.png",
+      "bytes": 5231251,
+      "sha256": "d4134c2af9629c6ef63af2edec30829d18cc5f0bd85a01cbaabd4c3607ccd2b2",
+      "source_member": "spatial/tissue_hires_image.png",
+      "source_description": "Extract from the spatial archive offered on the corresponding 10x provider page; verify these exact extracted member bytes."
+    },
+    {
+      "family": "mouse_brain",
+      "path": "data/raw/mouse_brain/section_2/acquisition_002/spatial/tissue_positions_list.csv",
+      "bytes": 185473,
+      "sha256": "37d751deb7060fb150610a2d33c55917ee5f1bd8987e1558d06e06f3d130d611",
+      "source_member": "spatial/tissue_positions_list.csv",
+      "source_description": "Extract from the spatial archive offered on the corresponding 10x provider page; verify these exact extracted member bytes."
+    },
+    {
+      "family": "merfish",
+      "path": "runs/quality/merfish_expression_acquisition_001/quarantine/STalign_S2R2.csv.gz",
+      "bytes": 12517332,
+      "sha256": "cd23e952a7cbecf6ec6eee61c43db2bf80ca59d1eb6a18cc3ef4346d0955408f",
+      "source_urls": [
+        "https://zenodo.org/api/records/8384019/files/STalign_S2R2.csv.gz/content"
+      ]
+    },
+    {
+      "family": "merfish",
+      "path": "runs/quality/merfish_expression_acquisition_001/quarantine/STalign_S2R3_to_S2R2.csv.gz",
+      "bytes": 17110794,
+      "sha256": "cc547c0e41c5c0d5e34705427956a2f268df0eec7fcf7e4a5cedbc97cdaeacd9",
+      "source_urls": [
+        "https://zenodo.org/api/records/8384019/files/STalign_S2R3_to_S2R2.csv.gz/content"
+      ]
+    },
+    {
+      "family": "xenium",
+      "path": "runs/quality/xenium_serial_input_intake_001/original/Xenium_Breast_Cancer_Rep1_points.npy",
+      "bytes": 540,
+      "sha256": "297fe4cfb601f204ba0d62f3466ab8ce285e4a04f6adf59b63c2bb07ee507ffa",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/5dd73d4321548e70cd7bfe9e3b6bc5ff33be7afb"
+      ]
+    },
+    {
+      "family": "xenium",
+      "path": "runs/quality/xenium_serial_input_intake_001/original/Xenium_Breast_Cancer_Rep2_points.npy",
+      "bytes": 540,
+      "sha256": "dbfada339fbdf6becf3bcc294aae6daa21a952de729c652ff2a1a819e832c7c6",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/2592999781d310085fdc51bb3bff63cd772043ef"
+      ]
+    },
+    {
+      "family": "xenium",
+      "path": "runs/quality/xenium_serial_input_intake_001/original/Xenium_FFPE_Human_Breast_Cancer_Rep1_cells.csv.gz",
+      "bytes": 7927497,
+      "sha256": "95b72b30fe8a3f26e92b65aa0da24327a9eb256edc4e885f281e0ac21699b479",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/8cb98a90a3ee6220bb67e7a7cf17c928e2235580"
+      ]
+    },
+    {
+      "family": "xenium",
+      "path": "runs/quality/xenium_serial_input_intake_001/original/Xenium_FFPE_Human_Breast_Cancer_Rep2_cells.csv.gz",
+      "bytes": 5643887,
+      "sha256": "0b35c9c1afc1da17fd862d84a94f1f741e1e7d79e11ddca3871f0c98bf32f102",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/dde16e6d6cd083763ff8005b1dbc91709268b7a2"
+      ]
+    },
+    {
+      "family": "xenium",
+      "path": "runs/quality/xenium_serial_input_intake_001/original/sandbox.zarr.zip",
+      "bytes": 52591,
+      "sha256": "0ef94579e010c173ee8e321c12df3c278f882f45383071930f8bd5a9682d3acc",
+      "source_urls": [
+        "https://s3.embl.de/spatialdata/spatialdata-sandbox/generated_data/xenium_visium_integration/sandbox.zarr.zip"
+      ]
+    },
+    {
+      "family": "dlpfc",
+      "path": "data/raw/dlpfc/pair_151673_151674/spatialLIBD_table_S5.csv",
+      "bytes": 27467,
+      "sha256": "68a21bea4ee8448b6e0de1794306a4e8171df8afd2a3611431662b7e33ab2433",
+      "source_urls": [
+        "https://zenodo.org/api/records/6334774/files/spatialLIBD_table_S5.csv/content"
+      ]
+    },
+    {
+      "family": "merfish",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/target_structural_landmarks.npy",
+      "bytes": 984,
+      "sha256": "8ffa36fffd4969a9f2167f8c5417754445041005e9bea80729ff03588bd82f9b",
+      "input_role": "public_structural_evaluation_reference",
+      "role": "Provider-ordered structural evaluation reference only; not a fitting input.",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/07bcd3dbe1ba0385280f6332b4895e78c4e30e9e"
+      ]
+    },
+    {
+      "family": "merfish",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/source_structural_landmarks.npy",
+      "bytes": 984,
+      "sha256": "98c3f11f9dd89973f29e9ddabac7edc18baf12151c3379b70e61caa2562e195e",
+      "input_role": "public_structural_evaluation_reference",
+      "role": "Provider-ordered structural evaluation reference only; not a fitting input.",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/f96a689049782d9fc0238b720ef5a96a58eb521a"
+      ]
+    },
+    {
+      "family": "merfish",
+      "path": "runs/quality/merfish_context_admission_002/STalign_S2R2_with_structure_id_name.csv.gz",
+      "bytes": 2709913,
+      "sha256": "a2ebe5a629f6b4f49f35b841a1176bb65ee690a27489d67276b6f8592ab42207",
+      "input_role": "public_transferred_atlas_display_context",
+      "role": "Display-only provider-transferred structure labels; never a fitting or evaluation input.",
+      "source_urls": [
+        "https://zenodo.org/records/8384019/files/STalign_S2R2_with_structure_id_name.csv.gz?download=1"
+      ]
+    },
+    {
+      "family": "merfish",
+      "path": "runs/figures/other/merfish_tissue_context_002/reference/allen_ontology.csv",
+      "bytes": 227433,
+      "sha256": "235fcd683a0d01a23381d0a07408d72d334b7721d6547d1c0584c6363b58b4b4",
+      "input_role": "public_atlas_ontology",
+      "role": "Display-only ontology names and hierarchy; never a fitting or evaluation input.",
+      "source_urls": [
+        "https://raw.githubusercontent.com/JEFworks-Lab/STalign/8e8517b232286cd4a5dc2c1166a7fe504c184b8d/docs/notebooks/allen_ontology.csv"
+      ]
+    },
+    {
+      "side": "target",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/target_density_frame.npz",
+      "bytes": 3573676,
+      "sha256": "30f26ef3040bfd960543e03337f19fd2bbf746d2ae4f0c708453b88c1a072e41",
+      "git_blob_sha": "f8bfedae0dba58b5b6f074f911582b6039006153",
+      "repository_path": "docs/merfish_data/Merfish_S2_R2.npz",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode original NPZ bytes before hash verification.",
+      "repository": "JEFworks-Lab/STalign",
+      "role": "Exact provider density raster actually used for fitted geometric initializations; coordinate reconstruction is an independent bridge check.",
+      "family": "merfish",
+      "input_role": "public_native_density_predictor_input",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/f8bfedae0dba58b5b6f074f911582b6039006153"
+      ]
+    },
+    {
+      "side": "source",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/source_density_frame.npz",
+      "bytes": 2758604,
+      "sha256": "d82d15c4fce9f0a2ea4378f1606ff7ac00269005952723f11522e535dde58878",
+      "git_blob_sha": "3b73128483820255b80e13a68ed8a123b2682515",
+      "repository_path": "docs/merfish_data/Merfish_S2_R3.npz",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode original NPZ bytes before hash verification.",
+      "repository": "JEFworks-Lab/STalign",
+      "role": "Exact provider density raster actually used for fitted geometric initializations; coordinate reconstruction is an independent bridge check.",
+      "family": "merfish",
+      "input_role": "public_native_density_predictor_input",
+      "source_urls": [
+        "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/3b73128483820255b80e13a68ed8a123b2682515"
+      ]
+    }
+  ],
+  "additional_requirements": [
+    "Full-paper saved plans and full-precision plotting inputs are separate resources; only the documented small replay subset is bundled.",
+    "Derived input order, feature lists and evaluation references must be reconstructed using the adopted protocol.",
+    "Historical adopted-source identities differ from adapted code; see docs/source_adaptations.md for the stated correspondence scope."
+  ],
+  "raw_provider_data_bundled": false,
+  "validation_example": "examples/offline_replay contains the documented small projected-cost replay; original provider observations are external."
+}

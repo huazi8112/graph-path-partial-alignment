@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "palette": {
+    "reference": "#4F9285",
+    "allowed": "#579B91",
+    "mismatch": "#C76C4E",
+    "neutral": "#A7988E",
+    "ink": "#3C302C",
+    "axis": "#817A73",
+    "context": "#E5E5E0",
+    "uncovered": "#989E99"
+  },
+  "arms": {
+    "P/P": "#B46E95",
+    "S/P": "#D99A65",
+    "P/S": "#6F95B4",
+    "S/S": "#92A774"
+  },
+  "colormaps": {
+    "identity_mass": [
+      "#F7FAFD",
+      "#74ADD1",
+      "#14365D"
+    ],
+    "receiver_identity": [
+      "#C95B5B",
+      "#FCF9F4",
+      "#2B6A94"
+    ],
+    "recovery": [
+      "#F6F2EB",
+      "#B8D8CD",
+      "#2F756D"
+    ],
+    "deviation": [
+      "#F6F0E8",
+      "#DEAB7E",
+      "#9B473D"
+    ],
+    "theory_loss": [
+      "#356F6B",
+      "#609C85",
+      "#D5C298",
+      "#F5E5CC"
+    ],
+    "coordinate": [
+      "#6F95B4",
+      "#F7F3EB",
+      "#D58B72"
+    ]
+  },
+  "typography": {
+    "font_family": "Arial",
+    "min_font_pt": 6.5,
+    "body_font_pt": 7.0,
+    "tick_font_pt": 6.5,
+    "title_font_pt": 7.5,
+    "panel_font_pt": 9.0
+  },
+  "canvas": {
+    "double_width_mm": 178,
+    "max_height_mm": 170,
+    "preview_dpi": 450
+  },
+  "layout": {
+    "panel_titles": "Short titles above each data panel; preserve meaningful axis names and units",
+    "figure_1": "Retain the accepted light section headers and cards",
+    "figures_2_to_7": "White background and open axes without heavy enclosing borders",
+    "legend": "Place near the corresponding data without obscuring observations"
+  },
+  "spatial": {
+    "cortical_layer_colors": [
+      "#D5827F",
+      "#D6AD60",
+      "#83A58C",
+      "#8FAFBB",
+      "#AD95AF",
+      "#C88E7E",
+      "#D8BCA5"
+    ],
+    "cortical_context_alpha": 0.35,
+    "observed_spot_diameter_pitches": 0.92,
+    "covered_marker": {
+      "reference_area_pt2": 8.5,
+      "reference_plot_width_mm": 32,
+      "reference_x_span_pitches": 64,
+      "dense_endpoint_threshold": 384,
+      "dense_diameter_pitches": 1.45,
+      "white_edge_width_pt": 0.25,
+      "rule": "Scale markers with native coordinate pitch; apply the same density setting to every compared map, retain all points"
+    },
+    "unsampled_context": "Retain the same 35% cortical layer background; show the true sampling boundary and a direct label, not an extra opacity reduction",
+    "uncovered_marker": {
+      "diameter_ratio_to_covered": 0.5,
+      "alpha": 0.35,
+      "line_width_pt": 0.4,
+      "edge_color": "#B9C2C8",
+      "zorder": 1.5
+    },
+    "scale_bar_pitches": 10,
+    "context": "Faint observed native tissue coordinates or registered same-source background",
+    "covered": "Equal foreground marker size with a thin white edge",
+    "uncovered": "Small transparent open circles below the covered foreground",
+    "transforms": "Preserve native coordinates and equal aspect; document any display transform"
+  },
+  "merfish_figure": {
+    "source_coordinate": [
+      "#C95B5B",
+      "#FCF9F4",
+      "#2B6A94"
+    ],
+    "cell_density": [
+      "#FAF7F2",
+      "#E4D8CA",
+      "#A69485"
+    ],
+    "initial": "#2A7B76",
+    "expression_ot": "#2B6A94",
+    "geometry": "#C95B5B",
+    "background_rendering": "Native cell points colored by provider-transferred S2R2 atlas labels; context only",
+    "background_opacity": 0.35,
+    "background_neutral": "#F3F1EB",
+    "error_ink": "#3A3F47",
+    "error_line_pt": 0.65,
+    "error_marker_diameter_ratio": 0.7,
+    "mean_line_pt": 1.25,
+    "row_background": "#FAF7F2",
+    "density_grid_bins": 512,
+    "density_sigma_bins": 2.0,
+    "density_display_quantiles": [
+      0.05,
+      0.95
+    ]
+  },
+  "units": [
+    "array pitches",
+    "µm",
+    "frame diagonal"
+  ],
+  "spelling": "American English",
+  "integrity": {
+    "frozen_data_only": true,
+    "change_real_numeric_results": false,
+    "change_data_selection_for_appearance": false,
+    "network_authorized_by_this_config": false
+  },
+  "theory_figure": {
+    "certificate": "#92A774",
+    "analytic_bound": "#A38AB5",
+    "analytic_fill": "#F2EFF6"
+  }
+}

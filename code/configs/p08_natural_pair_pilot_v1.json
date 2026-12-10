@@ -1,0 +1,27 @@
+{
+  "stage": "INPUT_PREPARATION_ONLY_NO_SOLVER",
+  "nodes_per_section": 300,
+  "node_selection_prefix": "p08-natural-pair-v1",
+  "anonymous_order_prefix": "p08-natural-order-v1",
+  "gene_split_prefix": "p08-natural-gene-split-v1",
+  "input_gene_fraction": 0.8,
+  "selected_genes_maximum": 2000,
+  "library_size_target": 10000.0,
+  "analysis_mass": 0.75,
+  "coordinate_unit": "visium_array_lattice_pitch",
+  "geometric_graph_k": 12,
+  "ordinary_prediction_fields": [
+    "xf",
+    "yf",
+    "xz",
+    "yz",
+    "a",
+    "b",
+    "m",
+    "genes"
+  ],
+  "evaluation_metric_label": "heldout_expression_pairwise_cosine_disagreement",
+  "pairwise_expression_cost": "squared_euclidean",
+  "solver_execution_authorized_by_this_config": false,
+  "public_input_identity": "code/configs/data_sources.json"
+}

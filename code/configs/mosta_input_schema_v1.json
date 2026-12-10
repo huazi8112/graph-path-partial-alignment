@@ -1,0 +1,39 @@
+{
+  "role": "Public HDF5 keys and exact container/row/coordinate bindings; no acquisition receipt or data rows.",
+  "files": [
+    {
+      "file_name": "E9.5_E1S1.MOSTA.h5ad",
+      "path": "data/raw/mosta/embryo_e9_5_e10_5/E9.5_E1S1.MOSTA.h5ad",
+      "bytes": 463449741,
+      "sha256": "2e1745c73fd13bd9ea72d1fb902702acb160b07ab375d24b9f10fdbca0433a86",
+      "observation_count": 5913,
+      "obs_index_key": "obs/cell_name",
+      "ordered_observation_id_sha256": "c1ef951fac03e062db7695cf6d2a2336e644dc4499705932afef3ef70c3b9413",
+      "coordinates_key": "obsm/spatial",
+      "coordinate_dtype": "float64",
+      "coordinate_shape": [
+        5913,
+        2
+      ],
+      "coordinate_array_sha256": "f1ca54ec0fdb3ad1e8a8a4e2b3ed60515d6f1db7bb9f51f96a92406e7383c02b",
+      "annotation_key": "obs/annotation"
+    },
+    {
+      "file_name": "E10.5_E1S1.MOSTA.h5ad",
+      "path": "data/raw/mosta/embryo_e9_5_e10_5/E10.5_E1S1.MOSTA.h5ad",
+      "bytes": 1406160351,
+      "sha256": "d43a1bf5c91b6c72195cfd005a69fdafd5a68659e3f4d65e171949df4a6a2614",
+      "observation_count": 18408,
+      "obs_index_key": "obs/cell_name",
+      "ordered_observation_id_sha256": "634c6fa0f04817813a5e715fb68a14439af4083a17fe011eebf37def76274390",
+      "coordinates_key": "obsm/spatial",
+      "coordinate_dtype": "float64",
+      "coordinate_shape": [
+        18408,
+        2
+      ],
+      "coordinate_array_sha256": "78b4fd83c9203187f0c68de2034ea77722806155347cc16dfbc32f79a011e717",
+      "annotation_key": "obs/annotation"
+    }
+  ]
+}

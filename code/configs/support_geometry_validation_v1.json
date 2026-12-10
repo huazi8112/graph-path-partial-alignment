@@ -1,0 +1,13 @@
+{
+  "seeds": [2611108101,2611108102,2611108103,2611108104,2611108105,2611108106,2611108107,2611108108,2611108109,2611108110,2611108111,2611108112],
+  "conditions": ["clean", "external_shortcuts", "internal_deformation", "unmatched_bridge", "symmetry"],
+  "n": 5, "q": 4, "geometry_weight": "1",
+  "expression_rule": "One observed categorical feature, latent shared values uniform integers 0..2; independent additive integer errors -1..1; cost absolute difference /3. Private features independent. Symmetry negative uses zero feature costs explicitly.",
+  "graph_rule": "Random recursive 4-node shared tree, edge weights uniform integers 3..9. One private vertex per side. Clean attaches it as a leaf of length 7; external connects it to two independently selected core nodes with unit edges; internal doubles one target core edge. Bridge negative replaces first core edge with two edges through the unmatched vertex on both sides. Symmetry uses a 4-cycle of weight 5 plus a private leaf of weight 7. Independent observed node permutations on both sides.",
+  "methods": ["expression_common", "fixed_fgw_common", "signature_common", "induced_common", "expression_unrestricted", "fixed_fgw_unrestricted"],
+  "signature_rule": "Sorted rows of support-induced shortest-path distance matrices, including zero diagonal; cost per matched row is mean squared difference. Same connected candidate set and observations as induced method.",
+  "primary": "external_shortcuts: paired worst-optimum point F1, induced_common minus fixed_fgw_common, 12 seed blocks; two-sided exact sign test excluding zero differences; report every case and all ties",
+  "advance_rule": "Positive primary mean and exact sign p<0.05 are only evidence of an external-shortcut mechanism; additional advantage over signature_common must be demonstrated before attributing value to global coupling. No ST deployment or general novelty approval from this graph test.",
+  "failure_rule": "Keep all clean losses, nonisometric failures, symmetric ties and infeasible true supports. No seed replacement, threshold adjustment or graph retuning. No automatic new method if signature matches the candidate.",
+  "source_files": ["code/scripts/run_support_geometry_validation.py", "code/configs/support_geometry_validation_v1.json", "code/tests/test_support_geometry_validation.py", "code/src/paper2_alignment/support_induced_geometry.py", "code/scripts/Start-Research.ps1"]
+}

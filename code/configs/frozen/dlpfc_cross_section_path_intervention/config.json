@@ -1,0 +1,76 @@
+{
+  "salt": "paper2-dlpfc-endpoint-scale-v1",
+  "sections": {
+    "151673": {
+      "donor": "Br8100",
+      "sizes": [
+        192,
+        384
+      ],
+      "sha256": "3bee39f1b33530aeebddb1d4a1a937f969a0d917d62f363b198b361053f3e5b0"
+    },
+    "151674": {
+      "donor": "Br8100",
+      "sizes": [
+        192,
+        384,
+        768
+      ],
+      "sha256": "1ac9ea947fbd0202c615cc0624fe434a30564915c153b3b06a456560771d1665"
+    },
+    "151669": {
+      "donor": "Br5595",
+      "sizes": [
+        192,
+        384
+      ],
+      "sha256": "28d309bf87ed1a56d9b103408db4bd0dd2b2087a00ead95dc4897cdd8aca3096"
+    },
+    "151670": {
+      "donor": "Br5595",
+      "sizes": [
+        192,
+        384,
+        768
+      ],
+      "sha256": "475e593925c6946f4ff2a6f3bd4a94517290144a19d54c7f5f7c4137afd52fa9"
+    }
+  },
+  "arms": [
+    "P/P",
+    "P/S",
+    "S/P",
+    "S/S",
+    "E/E"
+  ],
+  "seed": 61116,
+  "transport_mass": 0.75,
+  "random_starts": 2,
+  "iterations": 150,
+  "inner_emd_iterations": 200000,
+  "solver_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-08,
+  "comparison_tolerance": 1e-09,
+  "path_change_atol": 1e-10,
+  "path_change_rtol": 1e-09,
+  "pot_version": "0.9.6.post1",
+  "pairs": [
+    [
+      "Br8100",
+      "151673",
+      "151674"
+    ],
+    [
+      "Br5595",
+      "151669",
+      "151670"
+    ],
+    [
+      "Br5292",
+      "151509",
+      "151510"
+    ]
+  ],
+  "endpoint_count": 384,
+  "variant": "source_view_both"
+}

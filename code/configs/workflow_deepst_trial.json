@@ -1,0 +1,58 @@
+{
+  "width_mm": 178,
+  "height_mm": 122,
+  "status": "review_candidate_only",
+  "font_family": "Arial",
+  "min_font_pt": 6.5,
+  "palette": {
+    "ink": "#111827",
+    "secondary": "#4B5563",
+    "module": "#1E6B52",
+    "reference": "#0284C7",
+    "path_p": "#0088CC",
+    "path_s": "#E64B35",
+    "mismatch": "#DC2626",
+    "delta": "#8B5CF6",
+    "clique": "#0F766E",
+    "badge": "#FDE047",
+    "flow": "#9CA3AF"
+  },
+  "arms": {
+    "P/P": "#B46E95",
+    "S/P": "#D99A65",
+    "P/S": "#6F95B4",
+    "S/S": "#92A774"
+  },
+  "layer_colors": [
+    "#D5827F",
+    "#D6AD60",
+    "#83A58C",
+    "#8FAFBB",
+    "#AD95AF",
+    "#C88E7E",
+    "#D8BCA5"
+  ],
+  "cost_cmap": [
+    "#FFFFFF",
+    "#BAE6FD",
+    "#0284C7",
+    "#0C4A6E"
+  ],
+  "tissue_scale_mm_per_pitch": 0.31,
+  "tissue_alpha": {
+    "input": 0.88,
+    "path": 0.38,
+    "excluded": 0.22
+  },
+  "scope": "Style-only inheritance from the user-supplied DeepST reference; no DeepST method components or artwork copied.",
+  "frozen_sources_role": "Historical identities for the unregistered archived drawing CLI. The supported figure_1 task reconstructs numerical inputs and does not require these old artifacts.",
+  "frozen_sources": {
+    "runs/figures/other/workflow_reference_012/displayed_arrays.npz": "b034d9fa142cad147c71ba030efcb0ef85b823d08374dba73002cbe67972fd22",
+    "runs/figures/other/workflow_reference_012/tissue_context.npz": "a67790ab71a47c29d1a0d43d64eec1e0ac7f7cb8b6a73efe78b32d4cc16e1bac",
+    "runs/figures/other/workflow_reference_012/readback.json": "af19a5b79711034d4da06bc8623acb3d5d4ca79dd61d4d60cebc6256a94704e6",
+    "runs/figures/other/workflow_open_design_004/artwork/fig_01.svg": "7391a8eefe2f8e63831a695bb1d9e85ed11163ab1f9f824741ec97f948c12f17",
+    "code/scripts/draw_open_reference_workflow.py": "b0ca45030007ff8a8212ba5e288956622c725b13ecd9f0af1236daae0913a252",
+    "runs/quality/bioinformatics_phase1_001/sealed_graphs/151674.npz": "1ac9ea947fbd0202c615cc0624fe434a30564915c153b3b06a456560771d1665",
+    "runs/quality/visium_certificate_replay_001/replay/binding.json": "becd614e800361567071c1819c5bde83f711746719071eb419d41ed5dada3940"
+  }
+}

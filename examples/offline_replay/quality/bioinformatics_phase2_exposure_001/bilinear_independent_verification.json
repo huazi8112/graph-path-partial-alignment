@@ -1,0 +1,102 @@
+[
+  {
+    "case": "151673_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "1001600474254405701725606172393/649037107316853453566312041152512"
+  },
+  {
+    "case": "151673_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "102204130025959384225093399681/162259276829213363391578010288128"
+  },
+  {
+    "case": "151674_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "41025555425460353566241431870425/5192296858534827628530496329220096"
+  },
+  {
+    "case": "151674_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "2602485692145809735468931113/20282409603651670423947251286016"
+  },
+  {
+    "case": "151669_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "1310051831377733172587951164823/324518553658426726783156020576256"
+  },
+  {
+    "case": "151669_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "186109741872533876076087904525/81129638414606681695789005144064"
+  },
+  {
+    "case": "151670_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "150715956530592243407648188237/162259276829213363391578010288128"
+  },
+  {
+    "case": "151670_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "257261788111513866426861085157/649037107316853453566312041152512"
+  },
+  {
+    "case": "151509_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "406670689415648912945662429047/162259276829213363391578010288128"
+  },
+  {
+    "case": "151509_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "46612834481245071236632474665/81129638414606681695789005144064"
+  },
+  {
+    "case": "151509_y75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "172203048513615349728742781627289/332306998946228968225951765070086144"
+  },
+  {
+    "case": "151510_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "35090674054760823516159465961/81129638414606681695789005144064"
+  },
+  {
+    "case": "151510_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "107798550696224902269717696485601/83076749736557242056487941267521536"
+  },
+  {
+    "case": "151510_y50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "83353533047645662236405908940045/10384593717069655257060992658440192"
+  },
+  {
+    "case": "section_1_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "3028493051985272460042769342857/1298074214633706907132624082305024"
+  },
+  {
+    "case": "section_1_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "56479137921769237095639937254177/332306998946228968225951765070086144"
+  },
+  {
+    "case": "section_1_y50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "23897140982221204181851106743153/20769187434139310514121985316880384"
+  },
+  {
+    "case": "section_1_y75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "924709512481381764492741123761/324518553658426726783156020576256"
+  },
+  {
+    "case": "section_2_x50",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "521494461801879662088620873121/162259276829213363391578010288128"
+  },
+  {
+    "case": "section_2_x75",
+    "verified_candidate_count": 5400,
+    "min_other_cross_term_lower_gap": "498433506327924554461405176691/81129638414606681695789005144064"
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "source": "runs/quality/merfish_landmark_uncertainty_001",
+  "sanity_radius": 512,
+  "sqrt_bits": 48
+}

@@ -1,0 +1,13 @@
+{
+  "parent_bundle": "runs/research/p07_mouse_input_seal_001/bundle",
+  "sample_id": "V1_Mouse_Brain_Sagittal_Anterior",
+  "sampling_prefix": "p07-mouse-pilot-v1",
+  "mother_spot_count": 600,
+  "expected_parent_union": 2695,
+  "selected_genes": 2000,
+  "source_spacing_pixels": 137.0,
+  "graph_k": 12,
+  "relative_scale": 1.0,
+  "scope": "One exploratory same-slice pilot; no automatic resampling or expansion",
+  "historical_parent_seal_sha256": "39e6165cbc5de593dfb06bcfb05d3be097ab615cf5ae5ad448c3f146f090bb44"
+}

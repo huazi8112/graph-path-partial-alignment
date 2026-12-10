@@ -1,0 +1,6 @@
+[flake8]
+# One worker avoids multiprocessing pipes and reduces memory use.
+jobs = 1
+max-line-length = 100
+extend-ignore = E203
+exclude = .git,.local,.venv,runs,data,manuscript

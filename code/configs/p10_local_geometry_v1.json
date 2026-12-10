@@ -1,0 +1,62 @@
+{
+  "experiment": "P10-0 local geometry",
+  "conditions": [
+    "rigid",
+    "local_scale",
+    "nonuniform",
+    "anisotropic",
+    "partial_noise"
+  ],
+  "seeds": [
+    2611098101,
+    2611098102,
+    2611098103,
+    2611098104,
+    2611098105,
+    2611098106,
+    2611098107,
+    2611098108,
+    2611098109,
+    2611098110,
+    2611098111,
+    2611098112
+  ],
+  "n_per_slice": 15,
+  "standard_shared_atoms": 12,
+  "noise_shared_atoms": [
+    8,
+    9,
+    10
+  ],
+  "neighbors": 3,
+  "expression_features": 10,
+  "shared_identity_sd": 0.23,
+  "expression_noise_sd": 0.17,
+  "noise_group_expression_sd": 0.27,
+  "noise_group_coordinate_sd": 0.13,
+  "mass_expression_rms_cutoff": 0.34,
+  "local_geometry_weight": 0.5,
+  "fgw_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "random_starts": 4,
+  "baseline_iteration_limit": 250,
+  "baseline_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-8,
+  "bootstrap_seed": 2611098181,
+  "bootstrap_draws": 3000,
+  "gate": {
+    "primary_conditions": [
+      "local_scale",
+      "nonuniform",
+      "anisotropic"
+    ],
+    "minimum_estimated_f1_gain": 0.05,
+    "minimum_paired_lower_bound": 0,
+    "maximum_support_f1_loss": 0.02,
+    "maximum_oracle_f1_loss": 0.02,
+    "maximum_rigid_f1_loss": 0.03
+  }
+}

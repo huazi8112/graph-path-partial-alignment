@@ -1,0 +1,66 @@
+{
+  "study": "P10-2 LAC-OT",
+  "conditions": [
+    "rigid",
+    "anisotropic",
+    "symmetry",
+    "low_signal_noise",
+    "nonuniform_sampling",
+    "partial_missing",
+    "low_rank"
+  ],
+  "development_seeds": [
+    2611099101,
+    2611099102,
+    2611099103
+  ],
+  "blind_seeds": [
+    2611099201,
+    2611099202,
+    2611099203,
+    2611099204,
+    2611099205,
+    2611099206,
+    2611099207,
+    2611099208,
+    2611099209,
+    2611099210,
+    2611099211,
+    2611099212
+  ],
+  "n_per_slice": 18,
+  "neighbors": 5,
+  "legacy_neighbors": 3,
+  "ridge": 0.00001,
+  "min_eigen_ratio": 0.0001,
+  "geometry_weight": 0.5,
+  "features": 10,
+  "expression_identity_sd": 0.17,
+  "expression_noise_sd": 0.17,
+  "low_signal_identity_sd": 0.025,
+  "low_signal_expression_sd": 0.28,
+  "low_signal_coordinate_sd": 0.13,
+  "mass_expression_rms_cutoff": 0.34,
+  "fgw_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "random_starts": 5,
+  "baseline_iteration_limit": 250,
+  "baseline_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-8,
+  "cost_tie_tolerance": 1e-10,
+  "symmetry_tolerance": 1e-8,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 2611099381,
+  "gate": {
+    "anisotropic_min_gate_coverage": 0.95,
+    "anisotropic_min_geometric_rank_gain": 0.02,
+    "anisotropic_min_f1_gain_vs_p10": 0.05,
+    "anisotropic_min_f1_gain_vs_strongest": 0.03,
+    "anisotropic_min_paired_ci_lower": 0,
+    "anisotropic_max_support_f1_loss": 0.03,
+    "rigid_max_f1_loss_vs_p10": 0.03
+  }
+}

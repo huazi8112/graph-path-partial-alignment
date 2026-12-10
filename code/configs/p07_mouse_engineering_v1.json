@@ -1,0 +1,17 @@
+{
+  "phase": "P07-MOUSE-DATA-ENGINEERING",
+  "data_directory": "data/raw/mouse_brain/section_1",
+  "graph_k": 12,
+  "neighbor_tie_tolerance": 1e-12,
+  "source_crop_upper": 0.75,
+  "target_crop_lower": 0.25,
+  "max_selected_genes": 2000,
+  "gw_iterations": 1000,
+  "gw_tolerance": 1e-09,
+  "expression_lp_iterations": 100000,
+  "official_inner_lp_iterations": 1000000,
+  "alpha": 0.1,
+  "relative_scale": 1.0,
+  "scope": "Frozen published Mouse Brain same-slice inputs; no fitting.",
+  "dependencies": "Python3.10 with declared input profile; no environment auto-discovery."
+}

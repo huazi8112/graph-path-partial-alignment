@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "self_excluded": true,
+  "scope": "Fixed current adapted-source identities; historical hashes document provenance and do not authorize changed current files.",
+  "adaptations": "Public resource roots and exact provider identities replace private acquisition/approval logs; numerical preprocessing/objectives and score definitions are retained.",
+  "groups": {
+    "dlpfc": {
+      "current_sources_sha256": {
+        "code/scripts/prepare_dlpfc_pair.py": "e378b6fd7041703e6de7607022e0000b83bc1bca5b78cb45b98685016058c116",
+        "code/scripts/public_input_provenance.py": "b3815557fff1d0bbc75b4bcdafe56f535b4587ce6c05d52a134f03b26fc2097e",
+        "code/configs/p08_dlpfc_reference_comparison_v1.json": "eb9c0fbd8f0ca818e9d3d8ef0521924a94ddb390d972ab81cd2345a82ff91100",
+        "code/src/paper2_alignment/dlpfc_inputs.py": "e97bafca44f1a431e63629243bb786753a5a5806825ff9cfe1fc5b5da5df55db",
+        "code/src/paper2_alignment/natural_pair_inputs.py": "e64026ca40e999ba56369f8bc263dd5f842307a3ca3c39e119cb2c7b1eebf1ad",
+        "code/src/paper2_alignment/p07_inputs.py": "833fe5460b10920e35d85ce46f0f9e443ef8f1bd904cab45e1ff9ebb558f81d7",
+        "code/tests/test_dlpfc_inputs.py": "7522b636fc2f0e20ffc8bd08086ba5a934215935d87accf53eb41e5b243bcdfa"
+      },
+      "historical_sources_sha256": {
+        "code/src/paper2_alignment/p07_prediction.py": "65c60448a48274215593643629a0e2824287aab84572055ac7917d1519dc89a7",
+        "code/src/paper2_alignment/p07_contracts.py": "5f55fc13afeb0ca955ae179edd26e046504f8350cdc9bd70665e0f46c1dd59ed",
+        "code/src/paper2_alignment/p07_inputs.py": "180df7c962d693132bd0b22dc0930d20801d0ec6902064090555438d50fe6f14",
+        "code/src/paper2_alignment/p07_baselines.py": "bec2b692e4f02b9ab5e13bbc78d3b18dffaea06fae3f56f9572d9136f0d76c90",
+        "code/src/paper2_alignment/p07_gw_budget.py": "15af2adc2b92418f535771387b4e1034827ee591c6427e771e34ba4a84d117ae",
+        "code/src/paper2_alignment/natural_pair_inputs.py": "20edfcf646b78991368650b4930e9e83236785d90ad9d4141e355bba8dddb7e3",
+        "code/scripts/run_p07_gw_budget.py": "9d0f6830433b78f07fee2062a9cc471b8c7bade78cdf2e767ed99b0a31f70db0",
+        "third_party/paste2/PASTE2.py": "09408273db996d617ed5c91baa46b2fa978092c9d10e2b9f3a5611051294235c",
+        "third_party/paste2/helper.py": "edd18cab09a55ba2a28c11951f4652ed9e547aa1785d4c8ddbbce6f8decfc532"
+      }
+    },
+    "merfish": {
+      "current_sources_sha256": {
+        "code/scripts/admit_merfish_expression.py": "ca6204027d836b5be35cc41964183c2085d160808265e57c4b2a2e9ac3766cbd",
+        "code/scripts/public_input_provenance.py": "b3815557fff1d0bbc75b4bcdafe56f535b4587ce6c05d52a134f03b26fc2097e",
+        "code/configs/merfish_expression_input_roles_v1.json": "4cfdda9e8c0aa66cd53664a42f610e228cc49969832e96c2eb32b31a2c394371",
+        "code/src/paper2_alignment/merfish_table.py": "7925e80bb1f7fbb6182379f3e67a288b79efa7688cf7be1ea90f8cc7b2425119",
+        "code/tests/test_merfish_table.py": "d8ed685ad366eed5232fd468b7417d9022502289add344d637afff8d34a0a140",
+        "code/tests/test_merfish_input_admission.py": "8bdbf252f4e85391d3e8e6d09118f8041abd1366fe05f3cf441add275bdd20e5"
+      }
+    },
+    "mosta": {
+      "current_sources_sha256": {
+        "code/scripts/run_mosta_path_diagnostic.py": "87d845122932b2a8da82f14ed88216fcca9adf9d22ce0ec7228fe191c10790d5",
+        "code/scripts/public_input_provenance.py": "b3815557fff1d0bbc75b4bcdafe56f535b4587ce6c05d52a134f03b26fc2097e",
+        "code/scripts/frozen/mosta_input_intake/verify_mosta_inputs.py": "45eb3f67d317cae49d9e2c9e75ed961eedad7d573556d0fde7a10fa47f859196",
+        "code/configs/mosta_path_diagnostic_v1.json": "157b922d98e0a2a5f72ba303bdd5b974561d305b1c1d061154449814c76818ec",
+        "code/configs/mosta_input_schema_v1.json": "6b77961d2b9d001d4fb3f24b6c0d15b3c2755173ca106cdea0d61afb1039ee10",
+        "code/src/paper2_alignment/observed_pgw.py": "682087125b6eaab7b5a32fa5695bfa9184bceb87389968d301a93813b292e4ac",
+        "code/src/paper2_alignment/p07_gw_budget.py": "15af2adc2b92418f535771387b4e1034827ee591c6427e771e34ba4a84d117ae"
+      }
+    }
+  }
+}

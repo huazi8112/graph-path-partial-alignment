@@ -1,0 +1,777 @@
+{
+  "A": {
+    "status": "completed",
+    "hard_minimum_exact": "0",
+    "hard_winner_indices": [
+      4844
+    ],
+    "enumerated_count": 5400,
+    "soft": {
+      "objective": 0.04562048931676875,
+      "residual": 0.0,
+      "fw_gap": 1.3877787807814457e-17,
+      "chosenstart": "fixed_first",
+      "start": "fixed_first",
+      "starts": [
+        {
+          "start": "product",
+          "objective": 0.10206234209661408,
+          "logged_objective_normalized": 0.10206234209661452,
+          "logged_objective_native": 1.6329974735458324,
+          "objective_difference": 4.440892098500626e-16,
+          "objective_trace_native_units": [
+            13.20516667488863,
+            1.6329974735458324,
+            1.6329974735458324
+          ],
+          "residual": 0.0,
+          "fw_gap": 2.7755575615628914e-17,
+          "iterations": 2,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 18.901684694391907,
+              "raw_dual_value": 18.90168469439191,
+              "dual_bound": 18.901684694391868,
+              "duality_gap": 3.907985046680551e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 5.329070518200751e-15
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 3.2659949470916505,
+              "raw_dual_value": 3.2659949470916434,
+              "dual_bound": 3.2659949470916434,
+              "duality_gap": 7.105427357601002e-15,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_first",
+          "objective": 0.04562048931676875,
+          "logged_objective_normalized": 0.045620489316768764,
+          "logged_objective_native": 0.7299278290683002,
+          "objective_difference": 1.3877787807814457e-17,
+          "objective_trace_native_units": [
+            4.7287675862799805,
+            2.2980502066275488,
+            0.7299278290683002,
+            0.7299278290683002
+          ],
+          "residual": 0.0,
+          "fw_gap": 1.3877787807814457e-17,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.819245768534789,
+              "raw_dual_value": 7.819245768534776,
+              "dual_bound": 7.819245768534769,
+              "duality_gap": 2.042810365310288e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 8.881784197001252e-16
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 3.744947054377846,
+              "raw_dual_value": 3.7449470543778425,
+              "dual_bound": 3.7449470543778425,
+              "duality_gap": 3.552713678800501e-15,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 1.4598556581366031,
+              "raw_dual_value": 1.4598556581366031,
+              "dual_bound": 1.4598556581365463,
+              "duality_gap": 5.684341886080802e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 7.105427357601002e-15
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_second",
+          "objective": 0.12345395055563614,
+          "logged_objective_normalized": 0.12345395055563611,
+          "logged_objective_native": 1.9752632088901778,
+          "objective_difference": 2.7755575615628914e-17,
+          "objective_trace_native_units": [
+            4.9244587828709445,
+            3.793562463220925,
+            1.9752632088901778,
+            1.9752632088901778
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.019313001110663,
+              "raw_dual_value": 7.019313001110663,
+              "dual_bound": 7.019313001110592,
+              "duality_gap": 7.105427357601002e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 8.881784197001252e-15
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 6.445376396994705,
+              "raw_dual_value": 6.445376396994704,
+              "dual_bound": 6.445376396994658,
+              "duality_gap": 4.707345624410664e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 5.773159728050814e-15
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 3.9505264177803614,
+              "raw_dual_value": 3.9505264177803765,
+              "dual_bound": 3.9505264177802557,
+              "duality_gap": 1.056932319443149e-13,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.509903313490213e-14
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        }
+      ],
+      "solver_called": true,
+      "provenance": {
+        "pot_version": "0.9.6.post1",
+        "source_sha256": {
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/optim.py": "5a20da1c0413b6711d3c2551816733ea5d81a0701bf0de97ee4569628672e27c",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/gromov/_partial.py": "8b2c9cb77bc83d85b64e9ce370b69cc429fe5ecf85d96acfe15af88c6746d134",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/lp/_network_simplex.py": "c90e1724a0f3e1cdc782ad80132a278b08be21cd4fb4f7a0ba016b25c2dff14b"
+        }
+      },
+      "plan": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "decoded_indices": [
+        4243
+      ]
+    }
+  },
+  "B": {
+    "status": "exact_duplicate",
+    "reuses": "A"
+  },
+  "E": {
+    "status": "completed",
+    "hard_minimum_exact": "0",
+    "hard_winner_indices": [
+      4844
+    ],
+    "enumerated_count": 5400,
+    "soft": {
+      "objective": 0.032064295142949506,
+      "residual": 0.0,
+      "fw_gap": 0.0,
+      "chosenstart": "fixed_first",
+      "start": "fixed_first",
+      "starts": [
+        {
+          "start": "product",
+          "objective": 0.0811881916076989,
+          "logged_objective_normalized": 0.08118819160769919,
+          "logged_objective_native": 1.299011065723187,
+          "objective_difference": 2.914335439641036e-16,
+          "objective_trace_native_units": [
+            11.646707000542447,
+            1.299011065723187,
+            1.299011065723187
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 2,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 16.282836074661468,
+              "raw_dual_value": 16.282836074661468,
+              "dual_bound": 16.28283607466141,
+              "duality_gap": 5.684341886080802e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 7.105427357601002e-15
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 2.5980221314463643,
+              "raw_dual_value": 2.598022131446351,
+              "dual_bound": 2.598022131446351,
+              "duality_gap": 1.3322676295501878e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_first",
+          "objective": 0.032064295142949506,
+          "logged_objective_normalized": 0.03206429514294945,
+          "logged_objective_native": 0.5130287222871912,
+          "objective_difference": 5.551115123125783e-17,
+          "objective_trace_native_units": [
+            4.3155766142729775,
+            2.1432990482452032,
+            0.5130287222871912,
+            0.5130287222871912
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.124515162045079,
+              "raw_dual_value": 7.124515162045068,
+              "dual_bound": 7.124515162045068,
+              "duality_gap": 1.1546319456101628e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 3.404594086435319,
+              "raw_dual_value": 3.404594086435333,
+              "dual_bound": 3.4045940864352193,
+              "duality_gap": 9.947598300641403e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.4210854715202004e-14
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 1.026057444574386,
+              "raw_dual_value": 1.0260574445743824,
+              "dual_bound": 1.0260574445742972,
+              "duality_gap": 8.881784197001252e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.0658141036401503e-14
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_second",
+          "objective": 0.10556605748994766,
+          "logged_objective_normalized": 0.10556605748994763,
+          "logged_objective_native": 1.689056919839162,
+          "objective_difference": 2.7755575615628914e-17,
+          "objective_trace_native_units": [
+            4.407029711278318,
+            3.2485629369982467,
+            1.689056919839162,
+            1.689056919839162
+          ],
+          "residual": 0.0,
+          "fw_gap": 2.7755575615628914e-17,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 6.140801139210246,
+              "raw_dual_value": 6.140801139210235,
+              "dual_bound": 6.140801139210221,
+              "duality_gap": 2.4868995751603507e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.7763568394002505e-15
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 5.526110644994985,
+              "raw_dual_value": 5.526110644994994,
+              "dual_bound": 5.526110644994895,
+              "duality_gap": 8.970602038971265e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.2434497875801753e-14
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 3.378113839678327,
+              "raw_dual_value": 3.378113839678341,
+              "dual_bound": 3.3781138396782273,
+              "duality_gap": 9.947598300641403e-14,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.4210854715202004e-14
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        }
+      ],
+      "solver_called": true,
+      "provenance": {
+        "pot_version": "0.9.6.post1",
+        "source_sha256": {
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/optim.py": "5a20da1c0413b6711d3c2551816733ea5d81a0701bf0de97ee4569628672e27c",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/gromov/_partial.py": "8b2c9cb77bc83d85b64e9ce370b69cc429fe5ecf85d96acfe15af88c6746d134",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/lp/_network_simplex.py": "c90e1724a0f3e1cdc782ad80132a278b08be21cd4fb4f7a0ba016b25c2dff14b"
+        }
+      },
+      "plan": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "decoded_indices": [
+        4243
+      ]
+    }
+  },
+  "F": {
+    "status": "completed",
+    "hard_minimum_exact": "0",
+    "hard_winner_indices": [
+      4844
+    ],
+    "enumerated_count": 5400
+  },
+  "G": {
+    "status": "completed",
+    "hard_minimum_exact": "26173045414427039/36028797018963968",
+    "hard_winner_indices": [
+      4817
+    ],
+    "enumerated_count": 5400
+  },
+  "H": {
+    "status": "completed",
+    "hard_minimum_exact": "26307239210272481/72057594037927936",
+    "hard_winner_indices": [
+      4844
+    ],
+    "enumerated_count": 5400,
+    "soft": {
+      "objective": 0.4342474531052859,
+      "residual": 0.0,
+      "fw_gap": 0.0,
+      "chosenstart": "product",
+      "start": "product",
+      "starts": [
+        {
+          "start": "product",
+          "objective": 0.4342474531052859,
+          "logged_objective_normalized": 0.43424745310528606,
+          "logged_objective_native": 6.947959249684577,
+          "objective_difference": 1.6653345369377348e-16,
+          "objective_trace_native_units": [
+            12.611079619226672,
+            7.244114129014344,
+            6.947959249684577,
+            6.947959249684577
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 14.709076861686402,
+              "raw_dual_value": 14.7090768616864,
+              "dual_bound": 14.7090768616864,
+              "duality_gap": 1.7763568394002505e-15,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 8.379633259939357,
+              "raw_dual_value": 8.379633259939173,
+              "dual_bound": 8.379633259939173,
+              "duality_gap": 1.8474111129762605e-13,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.867465231662109,
+              "raw_dual_value": 7.867465231662297,
+              "dual_bound": 7.867465231660799,
+              "duality_gap": 1.3100631690576847e-12,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.871836019518014e-13
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_first",
+          "objective": 0.4462084417083125,
+          "logged_objective_normalized": 0.4462084417083124,
+          "logged_objective_native": 7.139335067332999,
+          "objective_difference": 5.551115123125783e-17,
+          "objective_trace_native_units": [
+            9.135051677478504,
+            8.00344894690845,
+            7.304889466117407,
+            7.139335067332999,
+            7.139335067332999
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 4,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 10.49405700380839,
+              "raw_dual_value": 10.49405700380818,
+              "dual_bound": 10.49405700380818,
+              "duality_gap": 2.0961010704922955e-13,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 8.75067214819147,
+              "raw_dual_value": 8.75067214819135,
+              "dual_bound": 8.750672148190208,
+              "duality_gap": 1.2612133559741778e-12,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.4277468096679513e-13
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.503267442950513,
+              "raw_dual_value": 7.5032674429509,
+              "dual_bound": 7.5032674429491255,
+              "duality_gap": 1.3873346915715956e-12,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 2.2182256032010628e-13
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.406231000002132,
+              "raw_dual_value": 7.406231000002377,
+              "dual_bound": 7.406231000000753,
+              "duality_gap": 1.3784529073745944e-12,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 2.0294876890147862e-13
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        },
+        {
+          "start": "fixed_second",
+          "objective": 0.4415701281013892,
+          "logged_objective_normalized": 0.44157012810138896,
+          "logged_objective_native": 7.065122049622223,
+          "objective_difference": 2.220446049250313e-16,
+          "objective_trace_native_units": [
+            8.786829400004269,
+            8.71342250836519,
+            7.065122049622223,
+            7.065122049622223
+          ],
+          "residual": 0.0,
+          "fw_gap": 0.0,
+          "iterations": 3,
+          "hit_iteration_cap": false,
+          "warnings": [],
+          "inner_emd_iteration_limit": 200000,
+          "outer_iteration_limit": 1000,
+          "inner_lp_certificates": [
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 10.514513456251269,
+              "raw_dual_value": 10.514513456250995,
+              "dual_bound": 10.514513456250995,
+              "duality_gap": 2.7355895326763857e-13,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 0.0
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 10.248061810730924,
+              "raw_dual_value": 10.248061810730633,
+              "dual_bound": 10.248061810730114,
+              "duality_gap": 8.100187187665142e-13,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 6.483702463810914e-14
+            },
+            {
+              "warning": null,
+              "result_code": 1,
+              "objective": 7.466211298792606,
+              "raw_dual_value": 7.466211298792587,
+              "dual_bound": 7.466211298791045,
+              "duality_gap": 1.5614176618328202e-12,
+              "certificate_valid": true,
+              "residual": 0.0,
+              "dual_feasibility_residual": 1.9273471707492718e-13
+            }
+          ],
+          "native_stopThr": 1e-10,
+          "native_stopThr2": 0.0,
+          "nb_dummies": 1
+        }
+      ],
+      "solver_called": true,
+      "provenance": {
+        "pot_version": "0.9.6.post1",
+        "source_sha256": {
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/optim.py": "5a20da1c0413b6711d3c2551816733ea5d81a0701bf0de97ee4569628672e27c",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/gromov/_partial.py": "8b2c9cb77bc83d85b64e9ce370b69cc429fe5ecf85d96acfe15af88c6746d134",
+          ".local/baselines/paste2/.venv/Lib/site-packages/ot/lp/_network_simplex.py": "c90e1724a0f3e1cdc782ad80132a278b08be21cd4fb4f7a0ba016b25c2dff14b"
+        }
+      },
+      "plan": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.16666666666666666,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "decoded_indices": [
+        1348
+      ]
+    }
+  },
+  "C": {
+    "status": "exact_duplicate",
+    "reuses": "A"
+  },
+  "D": {
+    "status": "exact_duplicate",
+    "reuses": "B"
+  }
+}

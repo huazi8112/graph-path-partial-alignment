@@ -1,0 +1,74 @@
+{
+  "scope": "Additional public structural reference input identities; coordinates are not embedded or redistributed here. No network is performed by preparation.",
+  "files": [
+    {
+      "side": "target",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/target_structural_landmarks.npy",
+      "bytes": 984,
+      "sha256": "8ffa36fffd4969a9f2167f8c5417754445041005e9bea80729ff03588bd82f9b",
+      "git_blob_sha": "07bcd3dbe1ba0385280f6332b4895e78c4e30e9e",
+      "repository_path": "docs/merfish_data/Merfish_S2_R2_points.npy",
+      "source_url": "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/07bcd3dbe1ba0385280f6332b4895e78c4e30e9e",
+      "repository": "JEFworks-Lab/STalign",
+      "repository_tree_sha": "8a84bf1facc5173f7155400867a09c302125904e",
+      "role": "Provider-ordered structural evaluation reference only; not a fitting input.",
+      "file_history_commit": "8e8517b232286cd4a5dc2c1166a7fe504c184b8d",
+      "raw_source_url": "https://raw.githubusercontent.com/JEFworks-Lab/STalign/8e8517b232286cd4a5dc2c1166a7fe504c184b8d/docs/merfish_data/Merfish_S2_R2_points.npy",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode to original NPY bytes before hash verification."
+    },
+    {
+      "side": "source",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/source_structural_landmarks.npy",
+      "bytes": 984,
+      "sha256": "98c3f11f9dd89973f29e9ddabac7edc18baf12151c3379b70e61caa2562e195e",
+      "git_blob_sha": "f96a689049782d9fc0238b720ef5a96a58eb521a",
+      "repository_path": "docs/merfish_data/Merfish_S2_R3_points.npy",
+      "source_url": "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/f96a689049782d9fc0238b720ef5a96a58eb521a",
+      "repository": "JEFworks-Lab/STalign",
+      "repository_tree_sha": "8a84bf1facc5173f7155400867a09c302125904e",
+      "role": "Provider-ordered structural evaluation reference only; not a fitting input.",
+      "file_history_commit": "8e8517b232286cd4a5dc2c1166a7fe504c184b8d",
+      "raw_source_url": "https://raw.githubusercontent.com/JEFworks-Lab/STalign/8e8517b232286cd4a5dc2c1166a7fe504c184b8d/docs/merfish_data/Merfish_S2_R3_points.npy",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode to original NPY bytes before hash verification."
+    }
+  ],
+  "pairing_basis": "Provider S2R3 source and S2R2 target point lists, all13 in provider order; conditional structural reference, no cell identity or independently reannotated truth.",
+  "raster": {
+    "dx": 15.0,
+    "expand": 1.1,
+    "blur": 1.5,
+    "axis_atol": 1e-08,
+    "pixel_atol": 1e-10,
+    "relative_l2_atol": 1e-10
+  },
+  "density_files": [
+    {
+      "side": "target",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/target_density_frame.npz",
+      "bytes": 3573676,
+      "sha256": "30f26ef3040bfd960543e03337f19fd2bbf746d2ae4f0c708453b88c1a072e41",
+      "git_blob_sha": "f8bfedae0dba58b5b6f074f911582b6039006153",
+      "repository_path": "docs/merfish_data/Merfish_S2_R2.npz",
+      "source_url": "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/f8bfedae0dba58b5b6f074f911582b6039006153",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode original NPZ bytes before hash verification.",
+      "repository": "JEFworks-Lab/STalign",
+      "role": "Actual public native density-raster inputs adopted by the image-registration diagnostic; centroid reconstruction is a separate consistency check."
+    },
+    {
+      "side": "source",
+      "path": "runs/quality/biological_reference_admission_001/reference_quarantine/source_density_frame.npz",
+      "bytes": 2758604,
+      "sha256": "d82d15c4fce9f0a2ea4378f1606ff7ac00269005952723f11522e535dde58878",
+      "git_blob_sha": "3b73128483820255b80e13a68ed8a123b2682515",
+      "repository_path": "docs/merfish_data/Merfish_S2_R3.npz",
+      "source_url": "https://api.github.com/repos/JEFworks-Lab/STalign/git/blobs/3b73128483820255b80e13a68ed8a123b2682515",
+      "api_response_encoding": "GitHub blob API JSON content is base64; decode original NPZ bytes before hash verification.",
+      "repository": "JEFworks-Lab/STalign",
+      "role": "Actual public native density-raster inputs adopted by the image-registration diagnostic; centroid reconstruction is a separate consistency check."
+    }
+  ],
+  "native_density_modes": {
+    "provider": "Default: preserve exact adopted provider NPZ bytes after identity and centroid-bridge verification.",
+    "reconstruct": "Explicit bridge reproduction from centroids. Roundoff-level raster differences can change iterative optimizer endpoints; not exact historical input identity."
+  }
+}

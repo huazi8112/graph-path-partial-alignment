@@ -1,0 +1,56 @@
+{
+  "width_mm": 178,
+  "min_font_pt": 6.5,
+  "font_family": "Arial",
+  "preview_dpi": 450,
+  "palette": {
+    "ink": "#111827",
+    "secondary": "#4B5563",
+    "module": "#1E6B52",
+    "reference": "#0284C7",
+    "mismatch": "#E64B35",
+    "teal": "#0F766E",
+    "intervention": "#8B5CF6",
+    "badge": "#FDE047",
+    "grid": "#D1D5DB",
+    "frame": "#94A3B8"
+  },
+  "arms": {
+    "P/P": "#B46E95",
+    "S/P": "#D99A65",
+    "P/S": "#6F95B4",
+    "S/S": "#92A774"
+  },
+  "positive_cmap": [
+    "#FFFFFF",
+    "#BAE6FD",
+    "#0284C7",
+    "#0C4A6E"
+  ],
+  "loss_cmap": [
+    "#FFFFFF",
+    "#F6C4BC",
+    "#E64B35",
+    "#91352B"
+  ],
+  "correctness_cmap": [
+    "#E64B35",
+    "#F7F4EF",
+    "#0284C7"
+  ],
+  "source_coordinate_cmap": [
+    "#3B6E94",
+    "#F3ECE1",
+    "#D96B43"
+  ],
+  "cortical_layers": [
+    "#D5827F",
+    "#D6AD60",
+    "#83A58C",
+    "#8FAFBB",
+    "#AD95AF",
+    "#C88E7E",
+    "#D8BCA5"
+  ],
+  "layout_contract": "Preserve all evidence and comparable scales. Use figure-specific white layouts; group only related evidence. No neural networks, fake histology, decorative results, nonlinear recovery scales, or data filtering. Preserve panel IDs to ease caption binding."
+}

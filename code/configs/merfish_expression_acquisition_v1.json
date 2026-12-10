@@ -1,0 +1,35 @@
+{
+  "role": "Explicitly scoped acquisition into quarantine; not an expression input admission or an algorithm experiment",
+  "record": "Zenodo 8384019",
+  "total_expected_bytes": 29628126,
+  "transport": "HTTPS GET only, zenodo.org only, request-local ProxyHandler({}); no private content, credentials or uploads",
+  "maximum_attempts_per_resource": 2,
+  "read_timeout_seconds": 45,
+  "chunk_bytes": 65536,
+  "resources": [
+    {
+      "name": "STalign_S2R2.csv.gz",
+      "side": "target",
+      "url": "https://zenodo.org/api/records/8384019/files/STalign_S2R2.csv.gz/content",
+      "expected_bytes": 12517332,
+      "published_md5": "e104115bb371a92efc06f7a3b908efc2"
+    },
+    {
+      "name": "STalign_S2R3_to_S2R2.csv.gz",
+      "side": "source",
+      "url": "https://zenodo.org/api/records/8384019/files/STalign_S2R3_to_S2R2.csv.gz/content",
+      "expected_bytes": 17110794,
+      "published_md5": "73c1969dd2f52c12cbd4870b30f741d1"
+    }
+  ],
+  "safety_boundary": [
+    "No network until the user approves these two exact public resources and the execute-authorized flag is supplied",
+    "Retain original provider names, original bytes, failed partials, source record checksums and new SHA256",
+    "Published MD5 is a provenance/integrity check, not a cryptographic authenticity guarantee",
+    "Inspect gzip/CSV headers only; do not infer or use coordinate/feature roles automatically",
+    "S2R3 also contains STalign/affine-derived coordinates; these and transferred labels are forbidden prediction/evaluation inputs",
+    "Cell IDs must remain exact strings; do not coerce them through float or merge rows by guessed numeric identities",
+    "Original coordinate and gene-count column allowlists must be established before any algorithm run",
+    "The existing thirteen landmarks remain evaluation-only; no new optimization or re-scoring is performed by this acquisition"
+  ]
+}

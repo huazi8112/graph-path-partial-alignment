@@ -1,0 +1,9 @@
+{
+  "frame_run": "runs/quality/dlpfc_native_frame_001",
+  "neighbors": 5,
+  "finite_cohort_size": 192,
+  "sampling_seed": 61116,
+  "distance_change_tolerance": 1e-09,
+  "shortest_path_source_block": 64,
+  "contour_configuration": "code/configs/br8100_image_only_contours_v1.json"
+}

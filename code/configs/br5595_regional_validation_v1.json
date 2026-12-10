@@ -1,0 +1,52 @@
+{
+  "dataset": "br5595",
+  "samples": [
+    "151669",
+    "151670"
+  ],
+  "raw": "data/raw/dlpfc/pair_151669_151670",
+  "source_files": {
+    "151669_preprocessed.h5": "3cc6dc159199d88e038e7d038e81b3832700b3269b9ca8001a9ca8853f1d7a37",
+    "151670_preprocessed.h5": "f59e153daff4ae3595b62fb4bf03216f833d57db336266894857c45023156325"
+  },
+  "selection": {
+    "nodes_per_section": 300,
+    "in_tissue": 1,
+    "discard": false,
+    "selection_prefix": "p08-dlpfc-selection-v1",
+    "selection_key": "prefix|sample_id|original_spot_id",
+    "anonymous_order_prefix": "p08-dlpfc-anonymous-order-v1",
+    "digest": "sha256",
+    "direction": "ascending",
+    "replace_missing_classes": false
+  },
+  "genes": {
+    "join_key": "gene_ids",
+    "common_order": "lexicographic",
+    "expected_common_count": 9915,
+    "split_prefix": "p08-dlpfc-gene-split-v1",
+    "training_count_formula": "floor(4*g/5)",
+    "expected_training_count": 7932,
+    "expected_heldout_count": 1983,
+    "maximum_input_genes": 2000,
+    "variance_selector": "p07_inputs.source_gene_order",
+    "variance_side": "source_only",
+    "library_size_target": 10000.0,
+    "training_denominator": "entire_training_gene_universe",
+    "heldout_denominator": "entire_heldout_gene_universe",
+    "zero_training_library": "STOP",
+    "zero_heldout_library": "PRESERVE_AND_REPORT_UNDEFINED_METRIC"
+  },
+  "classes": [
+    "Layer3",
+    "Layer4",
+    "Layer5",
+    "Layer6",
+    "WM"
+  ],
+  "expected_mass": 0.75,
+  "candidate": "lac_ot",
+  "primary": "same_region_fraction",
+  "baseline_config": "code/configs/p11_real_alignment_v2.json",
+  "baseline_config_sha256": "5a6dab3c42ac1176051b6b089a02572047a315ff3242ec636b9a3ab3bcffb2e5"
+}

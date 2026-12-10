@@ -1,0 +1,53 @@
+{
+  "combined": {
+    "both_supports_change_among_strict_witnesses": 29,
+    "critical_weight_min_median_max": [
+      0.5065204051275101,
+      0.7655327252118992,
+      0.9923781494968441
+    ],
+    "fgw_decoded_f1_improves": 31,
+    "identical_plan": 18,
+    "only_pairing_changes_among_strict_witnesses": 0,
+    "panels": 52,
+    "source_only_support_change_among_strict_witnesses": 3,
+    "strict_exclusion_and_fgw_decoded_f1_improves": 20,
+    "strict_exclusions_at_half": 34,
+    "target_only_support_change_among_strict_witnesses": 2,
+    "ties_by_distinct_witness_at_half": 0
+  },
+  "phase2a_zero_exposure": {
+    "both_supports_change_among_strict_witnesses": 18,
+    "critical_weight_min_median_max": [
+      0.5065204051275101,
+      0.7446052873333874,
+      0.9923781494968441
+    ],
+    "fgw_decoded_f1_improves": 18,
+    "identical_plan": 12,
+    "only_pairing_changes_among_strict_witnesses": 0,
+    "panels": 32,
+    "source_only_support_change_among_strict_witnesses": 2,
+    "strict_exclusion_and_fgw_decoded_f1_improves": 11,
+    "strict_exclusions_at_half": 20,
+    "target_only_support_change_among_strict_witnesses": 0,
+    "ties_by_distinct_witness_at_half": 0
+  },
+  "phase2b_geometry_exposure": {
+    "both_supports_change_among_strict_witnesses": 11,
+    "critical_weight_min_median_max": [
+      0.5270165661954826,
+      0.7818824092512775,
+      0.9894653243608555
+    ],
+    "fgw_decoded_f1_improves": 13,
+    "identical_plan": 6,
+    "only_pairing_changes_among_strict_witnesses": 0,
+    "panels": 20,
+    "source_only_support_change_among_strict_witnesses": 1,
+    "strict_exclusion_and_fgw_decoded_f1_improves": 9,
+    "strict_exclusions_at_half": 14,
+    "target_only_support_change_among_strict_witnesses": 2,
+    "ties_by_distinct_witness_at_half": 0
+  }
+}

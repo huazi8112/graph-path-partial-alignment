@@ -1,0 +1,16 @@
+{
+  "run": "runs/research/merfish_complete_baselines_001",
+  "track": "supplied_100",
+  "prior": "geometry_positive",
+  "radii": [
+    0,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "sqrt_bits": 48
+}

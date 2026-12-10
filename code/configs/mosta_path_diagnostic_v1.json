@@ -1,0 +1,21 @@
+{
+  "axes": [
+    "x",
+    "y"
+  ],
+  "window_quantile": 0.5,
+  "neighbors": 5,
+  "endpoints_per_side": 192,
+  "transport_mass": 0.75,
+  "seed": 61116,
+  "random_starts": 2,
+  "iterations": 1000,
+  "inner_emd_iterations": 200000,
+  "solver_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-08,
+  "path_change_tolerance": 1e-09,
+  "plan_objective_tie_tolerance": 1e-09,
+  "label_vote_threshold": 0.5,
+  "recipient_capacity_threshold": 0.5,
+  "input_schema": "code/configs/mosta_input_schema_v1.json"
+}

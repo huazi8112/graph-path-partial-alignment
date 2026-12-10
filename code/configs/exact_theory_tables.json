@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "complete_rejection": {
+    "k": [2, 3, 4, 7],
+    "powers": [1, 2],
+    "hard_max_k": 3
+  },
+  "sparse_shortcut": {
+    "k": [3, 4, 7],
+    "powers": [1, 2],
+    "hard_max_k": 4,
+    "soft_weight_denominator": 17
+  },
+  "support_transition": {
+    "k": [3, 4, 7],
+    "powers": [1, 2],
+    "bisection_steps": 64,
+    "ordinary_distance_bracket": ["4", "6"],
+    "closed_legs": ["13/4", "7/2", "7"],
+    "mixed_weights": ["1/17", "1/2", "16/17"]
+  },
+  "table_s5": {
+    "bracket_significant_digits": 4,
+    "scale_significant_digits": 3
+  }
+}

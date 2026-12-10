@@ -1,0 +1,51 @@
+{
+  "datasets": {
+    "dlpfc": "runs/research/p08_dlpfc_reference_001/inputs/public/prediction.npz",
+    "mouse": "runs/research/p08_natural_pair_inputs_001/public/prediction.npz"
+  },
+  "tracks": [
+    "estimated",
+    "supplied_075"
+  ],
+  "supplied_mass": 0.75,
+  "oracle": "unavailable_no_independent_shared_mass_truth",
+  "methods": [
+    "expression_ot",
+    "p10_0",
+    "lac_ot",
+    "paste2_common",
+    "partial_fgw_025",
+    "partial_fgw_050",
+    "partial_fgw_075"
+  ],
+  "fgw_weights": {
+    "partial_fgw_025": 0.25,
+    "partial_fgw_050": 0.5,
+    "partial_fgw_075": 0.75
+  },
+  "paste2_weight": 0.5,
+  "initializations": [
+    "product",
+    "expression_ot",
+    "p10_0",
+    "lac_ot",
+    "random"
+  ],
+  "random_seed": 110111,
+  "baseline_iteration_limit": 250,
+  "baseline_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-08,
+  "stationarity_tolerance": 1e-08,
+  "block_size": 16,
+  "worker_timeout_seconds": 600,
+  "600_gate_max_seconds": 300,
+  "600_gate_max_rss_mib": 2048,
+  "600_methods": [
+    "lac_ot"
+  ],
+  "600_tracks": [
+    "estimated",
+    "supplied_075"
+  ],
+  "600_selection": "existing ID-hash prefix extended to first600 eligible rows; fixed original training universe and2000genes"
+}

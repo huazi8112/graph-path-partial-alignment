@@ -1,0 +1,73 @@
+{
+  "study": "P10-3 reliability and rejection",
+  "conditions": [
+    "rigid",
+    "stable_affine",
+    "member_change",
+    "nonuniform_sampling",
+    "near_singular",
+    "low_signal",
+    "partial_overlap",
+    "symmetry"
+  ],
+  "development_seeds": [
+    2611099601,
+    2611099602
+  ],
+  "blind_seeds": [
+    2611099701,
+    2611099702,
+    2611099703,
+    2611099704,
+    2611099705,
+    2611099706,
+    2611099707,
+    2611099708,
+    2611099709,
+    2611099710,
+    2611099711,
+    2611099712
+  ],
+  "n_per_slice": 18,
+  "features": 10,
+  "legacy_neighbors": 3,
+  "neighbors": 5,
+  "ridge": 0.00001,
+  "min_eigen_ratio": 0.0001,
+  "geometry_weight": 0.5,
+  "gap_scale": 0.15,
+  "spectrum_scale": 0.02,
+  "mutual_margin": 0.005,
+  "mass_expression_rms_cutoff": 0.34,
+  "diagnostic_neighbors": [
+    3,
+    6
+  ],
+  "diagnostic_ridges": [
+    1e-7,
+    0.001
+  ],
+  "fgw_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "random_starts": 5,
+  "baseline_iteration_limit": 250,
+  "baseline_tolerance": 1e-10,
+  "feasibility_tolerance": 1e-8,
+  "cost_tie_tolerance": 1e-10,
+  "symmetry_tolerance": 1e-8,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 2611099793,
+  "gate": {
+    "conditional_min_f1_gain": 0.05,
+    "adaptive_min_stress_gain": 0.03,
+    "adaptive_max_stable_loss": 0.03,
+    "rejection_min_mass_mae_gain": 0.05,
+    "rejection_min_recall_gain": 0.03,
+    "rejection_max_precision_loss": 0.03,
+    "rejection_max_pair_loss": 0.03,
+    "rejection_min_pair_ci_lower": -0.05
+  }
+}

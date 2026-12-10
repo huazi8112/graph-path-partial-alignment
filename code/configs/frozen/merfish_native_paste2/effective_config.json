@@ -1,0 +1,57 @@
+{
+  "role": "One fixed cached-native PASTE2 model baseline, not a new algorithm or exact original-cell/default-single-start reproduction",
+  "baseline_run": "runs/research/merfish_complete_baselines_001",
+  "reference_run": "runs/research/merfish_image_registration_001",
+  "atoms": 300,
+  "genes": 483,
+  "tracks": {
+    "supplied_100": 1.0,
+    "supplied_075": 0.75
+  },
+  "methods": [
+    "paste2_native_model"
+  ],
+  "starts": [
+    "product",
+    "expression_ot",
+    "geometry_positive",
+    "geometry_negative",
+    "random_ot"
+  ],
+  "initial_identity": "Copy product, geometry-positive/negative and randomOT arrays exactly from prior same-track weighted300-atom starts. Only expressionOT recomputed with nativeM. Never choose starts by references",
+  "capacity": "Identical prior300-atom cell-count capacities, separately normalized observed empirical measures; supplied masses are not Oracle/estimated overlap",
+  "glmpca_seed": 1112302,
+  "native_preprocessing": "Cached official partial_pairwise_align default glmpca/norm=True with alpha0.1; jointPoisson GLM-PCA latent50, penalty1, top2000UMI therefore all483 genes; actual library offsets/intercepts and source defaults recorded",
+  "feature_reuse": "Exactlyone GLM-PCA fit, same factors/M/spatial costs reused across allstarts andbothtracks. Preserve andrestore process RNGstate; no seed/rank/hyperparameter retries",
+  "capture": "Locally cloned official top/helper globals record originalGLM-PCA result and intercept solver through explicitcapture exception; this stage is only native input extraction, not a returned fitted plan or fakeobjective. Source files/global modules unchanged",
+  "native_spatial_scale": "Exact official normalization steps, equivalent to D/max(D)*max(M); not prior median scaling",
+  "native_objective": "0.9*<M,P>+0.1*Q(P), originalrawM, no m*M substitution or mass normalization for selection",
+  "native_solver_defaults": {
+    "alpha": 0.1,
+    "armijo": false,
+    "numItermax": 1000,
+    "tol": 1e-07,
+    "stopThr": 1e-09,
+    "stopThr2": 1e-09
+  },
+  "baseline_iteration_limit": 1000,
+  "inner_emd_iteration_limit": 1000000,
+  "baseline_tolerance": 1e-07,
+  "feasibility_tolerance": 1e-08,
+  "lp_duality_gap_tolerance": 1e-08,
+  "stationarity_tolerance": 1e-08,
+  "effective_mass_rule": "Numerical min(nominal,sum a,sum b) only within1e-12 elseFAIL",
+  "warm_start_inward_relative_slack": 1e-12,
+  "candidate_selection": "Alloriginal initials and allfinite/nonnegative/capacity-feasible native returns; absoluteown-objective tie1e-12, allties retained, first fixed-order record. No reference-selected plan",
+  "tie_atol": 1e-12,
+  "preprocess_timeout_seconds": 600,
+  "worker_timeout_seconds": 600,
+  "workers": 2,
+  "preprocess_failure": "Nonfinite/invalidcost or malformedfactor shape isFAIL; finite native maxiteration/no-clear-stop isWARNING, preserve output andrunfixedtransportwithoutchangingpreproc. SeparateGLMstop, nativeexit, feasibilityandFWstatus",
+  "row_mass_atol": 1e-12,
+  "abstention_loss": 1.0,
+  "truth_isolation": "Allpreprocessing, two-track raw/selected/initial/tied plans andstatuses hashed before reading old13coordinateCSV; no landmarkpickle. These13references are already-known developmentonly",
+  "evaluation": "Identical prior nearest-source-atom conditionalbarycenter, rowmass/rejection/dispersion, full13unitabstentionmean andcoveredmean; reportallties andall10initials",
+  "comparison": "Compare saved prior common-model results without rerunningthem. Representation/alpha/spatialnormalization/nativebudgetallchange, so do notcausallyattribute difference solelytoGLMPCA orclaimourinnovation",
+  "stop_rule": "Exactlyone sharedGLMPCA andtwo supplied-budget cases. NoKL/PCAalternatives, seed/rank/alpha/regularization/mass/iterationsearch, newdata/dependencies, oldresultsornewalgorithmclaim"
+}

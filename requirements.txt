@@ -1,0 +1,5 @@
+# Recorded core runtime; not the complete optional dependency set.
+numpy==1.26.4
+scipy==1.13.1
+POT==0.9.6.post1
+psutil==5.9.0
