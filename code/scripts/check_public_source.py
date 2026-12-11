@@ -52,6 +52,11 @@ PATTERNS = {
 }
 RESULT_KEYS = {"grid_scores", "calibration_scores", "observed_plan_mass", "slice_order"}
 EXAMPLE_MANIFEST_SHA256 = "1ba8ec142b2bb169dbfdfec96848f5608661497b38e6c84725fec06cc94311e0"
+REVIEWED_DOCUMENTATION_ASSETS = {
+    "docs/assets/graphical_abstract.png": (
+        "1221f71c2b0d5684d37334ca0f2256b348f36d63b5bcba4dece7c53e4c85a197"
+    ),
+}
 PUBLIC_DIRECTORIES = {"code", "docs", "data", "examples", "results"}
 
 
@@ -69,7 +74,9 @@ def _permitted_file(relative: Path) -> bool:
     if len(parts) == 1:
         return relative.name in ROOT_FILES
     if parts[0] == "docs":
-        return relative.suffix == ".md" and not any(p.startswith(".") for p in parts)
+        return relative.as_posix() in REVIEWED_DOCUMENTATION_ASSETS or (
+            relative.suffix == ".md" and not any(p.startswith(".") for p in parts)
+        )
     if parts[0] in {"data", "results", "examples"} and len(parts) == 2:
         return relative.name == "README.md"
     if len(parts) < 3 or parts[0] != "code":
@@ -172,6 +179,12 @@ def scan_source(root: Path) -> tuple[int, list[Finding]]:
             if not _permitted_file(relative) and not sealed:
                 findings.append(Finding(label, "non_source_file"))
             payload = path.read_bytes()
+            asset_hash = REVIEWED_DOCUMENTATION_ASSETS.get(label)
+            if asset_hash is not None:
+                if hashlib.sha256(payload).hexdigest() == asset_hash:
+                    # Only this exact, explicitly released figure is admitted as binary.
+                    continue
+                findings.append(Finding(label, "reviewed_documentation_asset_hash_mismatch"))
             if sealed and hashlib.sha256(payload).hexdigest() != reviewed_example[label]:
                 findings.append(Finding(label, "reviewed_example_hash_mismatch"))
                 sealed = False
