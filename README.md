@@ -10,7 +10,13 @@ Research code, fixed configurations, numerical checks, and figure- and table-gen
 >
 > **Software archive:** [Version 0.1.0 on Zenodo](https://doi.org/10.5281/zenodo.25039721).
 
-[Overview](#overview) · [Graphical abstract](#graphical-abstract) · [Quick start](#quick-start) · [Data](#data) · [Reproduction](#reproduction) · [Citation](#citation) · [License](#license)
+[Graphical abstract](#graphical-abstract) · [Overview](#overview) · [Quick start](#quick-start) · [Data](#data) · [Reproduction](#reproduction) · [Citation](#citation) · [License](#license)
+
+## Graphical abstract
+
+![Graphical abstract: path-domain interventions connect exact support-identifiability theory, controlled certification, and natural-tissue diagnostics.](docs/assets/graphical_abstract.png)
+
+Path-domain interventions connect exact theory, controlled certification, and natural-tissue diagnostics. The MERFISH comparison contrasts two feasible plans from different initializations, rather than successive points on one optimization trajectory.
 
 ## Overview
 
@@ -23,12 +29,6 @@ This study examines that dependence through three complementary components:
 - **Natural-tissue diagnostics.** MERFISH, DLPFC, MOSTA, and serial Xenium analyses examine objective values alongside feasibility, Frank–Wolfe gaps, variation across starts, common coverage, and reference error. In the MERFISH example, the comparison concerns two feasible plans obtained from different initializations.
 
 The repository provides the implementations and verification workflows for these analyses. It also includes a small offline example for checking saved-result scoring without downloading the external datasets.
-
-## Graphical abstract
-
-![Graphical abstract: path-domain interventions connect exact support-identifiability theory, controlled certification, and natural-tissue diagnostics.](docs/assets/graphical_abstract.png)
-
-Path-domain interventions connect exact theory, controlled certification, and natural-tissue diagnostics. The MERFISH comparison contrasts two feasible plans from different initializations, rather than successive points on one optimization trajectory.
 
 ## Quick start
 
