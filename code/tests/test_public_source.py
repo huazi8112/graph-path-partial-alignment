@@ -99,16 +99,72 @@ def test_unreviewed_binary_example_is_rejected(tmp_path: Path) -> None:
     assert any(item.path.endswith("unknown.npz") for item in findings)
 
 
+@pytest.fixture
+def graphical_abstract_payload() -> bytes:
+    """Read the actual released documentation figure rather than a synthetic stand-in."""
+    root = Path(__file__).resolve().parents[2]
+    return (root / "docs/assets/graphical_abstract.png").read_bytes()
+
+
+def test_reviewed_graphical_abstract_passes(
+    tmp_path: Path, graphical_abstract_payload: bytes
+) -> None:
+    target = tmp_path / "docs/assets/graphical_abstract.png"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(graphical_abstract_payload)
+    count, findings = scan_source(tmp_path)
+    assert count == 1 and not findings
+
+
+def test_changed_graphical_abstract_is_rejected(
+    tmp_path: Path, graphical_abstract_payload: bytes
+) -> None:
+    target = tmp_path / "docs/assets/graphical_abstract.png"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(graphical_abstract_payload + b"\x00changed")
+    _, findings = scan_source(tmp_path)
+    assert any(item.category == "reviewed_documentation_asset_hash_mismatch" for item in findings)
+
+
+def test_reviewed_asset_path_does_not_hide_credentials(tmp_path: Path) -> None:
+    target = tmp_path / "docs/assets/graphical_abstract.png"
+    target.parent.mkdir(parents=True)
+    target.write_text("ghp_" + "x" * 36, encoding="utf-8")
+    _, findings = scan_source(tmp_path)
+    categories = {item.category for item in findings}
+    assert {"reviewed_documentation_asset_hash_mismatch", "credential_token"} <= categories
+
+
+@pytest.mark.parametrize(
+    "relative",
+    ["docs/assets/other.png", "docs/assets/graphical_abstract.pdf", "docs/graphical_abstract.png"],
+)
+def test_reviewed_image_is_rejected_at_other_paths(
+    tmp_path: Path, graphical_abstract_payload: bytes, relative: str
+) -> None:
+    target = tmp_path / relative
+    target.parent.mkdir(parents=True)
+    target.write_bytes(graphical_abstract_payload)
+    _, findings = scan_source(tmp_path)
+    assert any(item.path == relative and item.category == "non_source_file" for item in findings)
+
+
+@pytest.mark.parametrize("relative", ["code/src/example.py", "docs/assets/graphical_abstract.png"])
 def test_multiple_link_metadata_is_rejected(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    graphical_abstract_payload: bytes,
+    relative: str,
 ) -> None:
     """Model filesystem link-count metadata without requiring link-creation rights."""
-    _source(tmp_path, "value = 1\n")
+    target = tmp_path / relative
+    target.parent.mkdir(parents=True)
+    target.write_bytes(graphical_abstract_payload if target.suffix == ".png" else b"value = 1\n")
     original_stat = Path.stat
 
     def linked_stat(path: Path, *, follow_symlinks: bool = True) -> os.stat_result:
         info = original_stat(path, follow_symlinks=follow_symlinks)
-        if path.name != "example.py":
+        if path != target:
             return info
         fields = list(info)
         fields[3] = 2  # The stat tuple's st_nlink field, supplied by the filesystem.
@@ -117,6 +173,23 @@ def test_multiple_link_metadata_is_rejected(
     monkeypatch.setattr(Path, "stat", linked_stat)
     _, findings = scan_source(tmp_path)
     assert sum(item.category == "hard_linked_file" for item in findings) == 1
+
+
+def test_reviewed_asset_symbolic_link_metadata_is_rejected(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, graphical_abstract_payload: bytes
+) -> None:
+    target = tmp_path / "docs/assets/graphical_abstract.png"
+    target.parent.mkdir(parents=True)
+    target.write_bytes(graphical_abstract_payload)
+    original_is_symlink = Path.is_symlink
+
+    def linked(path: Path) -> bool:
+        return path == target or original_is_symlink(path)
+
+    monkeypatch.setattr(Path, "is_symlink", linked)
+    _, findings = scan_source(tmp_path)
+    assert any(item.path == target.relative_to(tmp_path).as_posix() for item in findings)
+    assert any(item.category == "linked_file" for item in findings)
 
 
 def test_unreadable_file_does_not_return_pass(
